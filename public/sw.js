@@ -1,7 +1,7 @@
-const VERSION = 'alatoo-square-v1.0.0';
-const OFFLINE_FALLBACK = '/';
+const VERSION = 'alatoo-square-v2.0.0';
 
-self.addEventListener('install', (event) => {
+
+self.addEventListener('install', () => {
   self.skipWaiting();
 });
 
@@ -20,17 +20,17 @@ self.addEventListener('fetch', (event) => {
   const url = new URL(request.url);
   if (url.origin !== self.location.origin) return;
 
-  // Network-first for navigations, falling back to the cached page / offline copy of the app shell.
+  // Network-first for navigations, falling back only to the same successful cached page.
   if (request.mode === 'navigate') {
     event.respondWith(
       fetch(request)
         .then((response) => {
-          const copy = response.clone();
-          caches.open(VERSION).then((cache) => cache.put(request, copy));
+          if (response.ok) { const copy = response.clone();
+          caches.open(VERSION).then((cache) => cache.put(request, copy)); }
           return response;
         })
         .catch(() =>
-          caches.match(request).then((cached) => cached || caches.match(OFFLINE_FALLBACK))
+          caches.match(request).then((cached) => cached || new Response('Offline: this page is not available in the cache.', {status: 503, headers: {'Content-Type':'text/plain; charset=utf-8','Cache-Control':'no-store'}}))
         )
     );
     return;

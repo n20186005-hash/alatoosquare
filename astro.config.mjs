@@ -17,9 +17,17 @@ export default defineConfig({
   },
   integrations: [
     sitemap({
-      i18n: {
-        defaultLocale: 'ky',
-        locales: { ky: 'ky-KG', ru: 'ru-KG', en: 'en' },
+      filter: (url) => !/\/404\/?$/.test(url),
+      serialize(item) {
+        const groups = [
+          ['', 'ru', 'en'],
+          ['karuul-almashuu', 'ru/smena-karaula', 'en/guard-changing-ceremony'],
+          ['kantip-jetuu', 'ru/kak-dobratsya', 'en/how-to-get-there'],
+          ['jakynky-jerler', 'ru/chto-ryadom', 'en/nearby-attractions'],
+        ];
+        const group = groups.find(g => g.some(p => new URL(item.url).pathname === '/' + (p ? p + '/' : '')));
+        if (group) item.links = group.map((p, i) => ({lang: ['ky', 'ru', 'en'][i], url: siteUrl.replace(/\/$/, '') + '/' + (p ? p + '/' : '')}));
+        return item;
       },
     }),
   ],

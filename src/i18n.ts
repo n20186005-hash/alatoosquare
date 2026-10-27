@@ -12,17 +12,20 @@ export const localeMeta: Record<
   en: { htmlLang: 'en', ogLocale: 'en_US', hreflang: 'en', label: 'English', short: 'EN', prefix: '/en' },
 };
 
+const routeGroups: Record<Locale, string>[] = [
+  { ky: '', ru: '', en: '' },
+  { ky: 'karuul-almashuu', ru: 'smena-karaula', en: 'guard-changing-ceremony' },
+  { ky: 'kantip-jetuu', ru: 'kak-dobratsya', en: 'how-to-get-there' },
+  { ky: 'jakynky-jerler', ru: 'chto-ryadom', en: 'nearby-attractions' },
+];
 export function localizedPath(locale: Locale, path = '/'): string {
-  const clean = path === '/' || path === '' ? '' : `/${path.replace(/^\/+|\/+$/g, '')}`;
-  return `${localeMeta[locale].prefix}${clean}/`;
+  const clean = path.replace(/^\/+|\/+$/g, '').replace(/^(ru|en)\//, '');
+  const group = routeGroups.find(g => Object.values(g).includes(clean));
+  const slug = group ? group[locale] : clean;
+  return `${localeMeta[locale].prefix}${slug ? '/' + slug : ''}/`;
 }
-
-export function hreflangAlternates(site: string, path = '/'): { hreflang: string; href: string }[] {
+export function hreflangAlternates(site: string, path = '/') {
   const base = site.replace(/\/$/, '');
-  const list = locales.map((locale) => ({
-    hreflang: localeMeta[locale].hreflang,
-    href: `${base}${localizedPath(locale, path)}`,
-  }));
-  list.push({ hreflang: 'x-default', href: `${base}${localizedPath('en', path)}` });
-  return list;
+  return [...locales.map(l => ({ hreflang: localeMeta[l].hreflang, href: base + localizedPath(l, path) })),
+    { hreflang: 'x-default', href: base + localizedPath('en', path) }];
 }

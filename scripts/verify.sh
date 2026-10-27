@@ -22,9 +22,9 @@ CI=1 corepack pnpm install --frozen-lockfile
 pnpm check
 pnpm build
 
-OUT_DIR="dist/client"
+OUT_DIR="dist"
 if [[ ! -d "$OUT_DIR" ]]; then
-  echo 'ERROR: expected Astro+Cloudflare output under dist/client.' >&2
+  echo 'ERROR: expected static Astro output under dist.' >&2
   exit 1
 fi
 

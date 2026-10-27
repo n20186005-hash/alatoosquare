@@ -1,475 +1,439 @@
 import type { LocaleContent } from './types';
 
 export const en: LocaleContent = {
-  home: {
-    meta: {
-      title: 'Ala-Too Square Bishkek — Travel Guide, History, Map & Guard Change',
-      description:
-        'Ala-Too Square (Ала-Тоо аянты) is the central square of Bishkek, Kyrgyzstan: Manas statue, National History Museum, flagpole and fountains. Free, open 24/7 — exact map, guard change, how to get there, what is nearby.',
+  "home": {
+    "meta": {
+      "title": "Ala-Too Square Bishkek — Travel Guide, History, Map & Guard Change",
+      "description": "Ala-Too Square in central Bishkek: exact map, the 2024 reconstruction, museum visit planning and how to check guard ceremonies, access and nearby walking routes."
     },
-    skip: 'Skip to main content',
-    nav: [
-      { href: '#history', label: 'History' },
-      { href: '#monuments', label: 'Monuments' },
-      { href: '#guard', label: 'Guard' },
-      { href: '#route', label: 'Route' },
-      { href: '#map', label: 'Map' },
-      { href: '#faq', label: 'FAQ' },
+    "skip": "Skip to main content",
+    "nav": [
+      {
+        "href": "#history",
+        "label": "History"
+      },
+      {
+        "href": "#monuments",
+        "label": "Monuments"
+      },
+      {
+        "href": "#guard",
+        "label": "Guard"
+      },
+      {
+        "href": "#route",
+        "label": "Route"
+      },
+      {
+        "href": "#map",
+        "label": "Map"
+      },
+      {
+        "href": "#faq",
+        "label": "FAQ"
+      }
     ],
-    hero: {
-      eyebrow: 'Central square of Bishkek · Historical Landmark',
-      title: 'Ala-Too Square',
-      subtitle: 'Ала-Тоо аянты · Bishkek, Kyrgyzstan · Ala-Too Square Bishkek',
-      lead: 'The Manas statue, the National History Museum, fountains and the country biggest state ceremonies — the living heart of Bishkek.',
-      ctaMap: 'Open in Google Maps ↗',
-      ctaHistory: 'History and meaning',
-      coords: '42.8753°N',
-      facts: [
-        { label: 'Entry', value: 'Free' },
-        { label: 'Hours', value: '24 hours' },
-        { label: 'Rating', value: '4.5 / 5' },
-        { label: 'Address', value: '51 Razzakov St' },
+    "hero": {
+      "eyebrow": "Central square of Bishkek · Historical Landmark",
+      "title": "Ala-Too Square",
+      "subtitle": "Ала-Тоо аянты · Bishkek, Kyrgyzstan · Ala-Too Square Bishkek",
+      "lead": "Start with the square, then decide whether to add the National Historical Museum or another central Bishkek stop. Use the reviewed map point and check arrangements for the particular place you want to enter.",
+      "ctaMap": "Open in Google Maps ↗",
+      "ctaHistory": "History and meaning",
+      "coords": "42.8757° N · 74.6037° E",
+      "facts": [
+        {
+          "label": "Entry",
+          "value": "Confirm locally"
+        },
+        {
+          "label": "Hours",
+          "value": "24h listing only"
+        },
+        {
+          "label": "Rating",
+          "value": "4.5 / 5"
+        },
+        {
+          "label": "Address",
+          "value": "51 Razzakov St"
+        }
+      ]
+    },
+    "intro": {
+      "eyebrow": "Why visit?",
+      "title": "About Ala-Too Square",
+      "subtitle": "Ala-Too Square · Bishkek · Kyrgyzstan · Ala-Too Square Bishkek",
+      "paras": [
+        "Ala-Too Square is a useful starting point for reading central Bishkek’s public architecture. The square, the museum and any organised ceremony are different visiting experiences; one place listing cannot confirm access to all three.",
+        "Use this guide for orientation, sourced reconstruction history and questions to settle before departure. The map identifies the square; the museum website deals with its own entrance and timetable."
+      ]
+    },
+    "history": {
+      "eyebrow": "History and meaning · History",
+      "title": "History of Ala-Too Square",
+      "note": "Sources and visit planning checked 26 October 2026. Operational information can change; confirm directly before travelling.",
+      "timeline": [
+        {
+          "year": "1984",
+          "title": "Construction of the square",
+          "text": "The Bishkek municipality dates construction to 1984, marking the 60th anniversary of the Kyrgyz SSR."
+        },
+        {
+          "year": "2024",
+          "title": "Reopening after reconstruction",
+          "text": "The municipality reported the reopening on 21 September 2024. Its account describes renewed fountains and paving, as well as a new 100-metre flagpole; these are dated changes, not a daily operating schedule."
+        }
       ],
+      "featureEyebrow": "Access planning",
+      "featureTitle": "Ramps are not the whole route",
+      "featureText": "The city reported new ramps during the 2024 works. For a wheelchair or pushchair visit, still check your particular crossings, surfaces, barriers and intended entrance; the report does not certify a continuous accessible route today."
     },
-    intro: {
-      eyebrow: 'Why visit?',
-      title: 'About Ala-Too Square',
-      subtitle: 'Ala-Too Square · Bishkek · Kyrgyzstan · Ala-Too Square Bishkek',
-      paras: [
-        'Ala-Too Square — Ala-Too Ayanty in Kyrgyz (Ала-Тоо аянты) — is the main public square and a historical landmark in the heart of Bishkek, the capital of Kyrgyzstan. State ceremonies, the Manas monument, the National History Museum and the fountains all come together here.',
-        'Ala-Too Square is more than a wide open space. The state symbols of Kyrgyzstan, the large-scale architecture of the Soviet period and the everyday public life of today are layered here on top of each other.',
-        'The broad central axis, the monumental statue of Manas, the white stone facade of the State History Museum, the tall flagpole and the fountains make the square the most convenient starting point for understanding the city.',
-        'Oak Park and Erkindik Boulevard are within walking distance of Ala-Too Square — together with them you can cover central Bishkek in a single day.',
+    "monuments": {
+      "eyebrow": "What to see · Monuments",
+      "title": "Read the square and its surroundings",
+      "note": "Separate historical features from the services you need to confirm for your date.",
+      "items": [
+        {
+          "title": "National Historical Museum",
+          "text": "The National Historical Museum is a separate visit. Its website, read 26 October 2026, lists Tuesday–Sunday 09:00–18:00, ticket office to 17:30 and Monday closed; it also mentions sanitary closures. Confirm the date-specific schedule and applicable ticket on the museum website."
+        },
+        {
+          "title": "Flagpole",
+          "text": "The September 2024 municipal report describes a new 100-metre flagpole. Its presence does not establish when a guard ceremony will take place."
+        },
+        {
+          "title": "Fountains",
+          "text": "Renewed fountain groups formed part of the 2024 reopening report. For an evening or fountain-focused visit, check current operation rather than relying on an older photograph."
+        }
+      ]
+    },
+    "guard": {
+      "eyebrow": "Guard changing · Guard Changing Ceremony",
+      "title": "The changing of the guard by the flag",
+      "intro": "A current official guard-changing timetable has not been verified. If a ceremony is the purpose of your visit, confirm the day’s arrangements with the city or staff first.",
+      "facts": [],
+      "tips": [
+        "Ask whether a ceremony will take place on your date, where viewing is permitted and whether access restrictions apply.",
+        "Choose a viewing position that leaves pedestrian passages clear and follow instructions on site."
       ],
+      "note": "The linked guide lists the questions to confirm; it does not publish an assumed time or fee.",
+      "linkLabel": "Full guide to the guard changing ceremony →"
     },
-    history: {
-      eyebrow: 'History and meaning · History',
-      title: 'History of Ala-Too Square',
-      note: 'Every time the monuments on the square changed, the political and cultural symbolism of the country changed with them.',
-      timeline: [
+    "route": {
+      "eyebrow": "Walking route",
+      "title": "Plan your own pace",
+      "note": "An optional sequence, not a measured or guaranteed accessible circuit. Add only the stops that suit the day’s open areas and your mobility.",
+      "steps": [
         {
-          year: '1984',
-          title: 'Opening of the central square',
-          text: 'The square was laid out for the 60th anniversary of the Kyrgyz SSR and became the new venue for central state ceremonies. A statue of Lenin originally stood at its centre.',
+          "title": "Orient yourself at the square",
+          "text": "Use the map point before setting out. Choose your starting side according to your arrival route and the crossings available that day."
         },
         {
-          year: '2003',
-          title: 'Symbol of freedom',
-          text: 'After the Lenin statue was moved elsewhere, the Erkindik (Freedom) composition took its place and the symbolic language of the square moved into a new era.',
+          "title": "Decide on the museum separately",
+          "text": "If you want to enter the museum, check its own opening day, ticket and entrance before adding it to the plan."
         },
         {
-          year: '2011',
-          title: 'Manas becomes the main accent',
-          text: 'For the 20th anniversary of independence the Manas monument was installed, becoming the best known vertical landmark of the present ensemble.',
-        },
+          "title": "Choose one onward stop",
+          "text": "Compare Oak Park or Erkindik Boulevard with your remaining time and return route. Do not assume every nearby place forms one uninterrupted walk."
+        }
+      ]
+    },
+    "photos": {
+      "eyebrow": "Photography",
+      "title": "Historical photographs · before 2024",
+      "shots": [
+        "The gallery records earlier views: the museum photograph is from 2015, the wider square view from 2017 and the hero photograph from 2021. All predate the 2024 reconstruction.",
+        "Compare architectural forms in these images, rather than using them to locate today’s entrance, temporary stalls or operating fountains."
       ],
-      featureEyebrow: 'Architectural character',
-      featureTitle: 'Monumental, yet open',
-      featureText:
-        'The broad scale and symmetry typical of Soviet modernism are combined here with a contemporary public landscape. The geometric volumes of the History Museum, stone cladding, the tall flagpole and water elements break the huge empty space down to a human scale.',
+      "note": "Each image has its own photographer, capture date, source and licence link. Resizing, compression and display cropping are disclosed with the credits."
     },
-    monuments: {
-      eyebrow: 'What to see · Monuments',
-      title: 'The main monuments on the square',
-      note: 'Everything stands in the open space, a 2–5 minute walk from one another.',
-      items: [
+    "visit": {
+      "eyebrow": "Practical information · Location",
+      "title": "Visiting Ala-Too Square",
+      "cards": [
         {
-          title: 'Manas monument',
-          text: 'Installed in 2011 for the 20th anniversary of independence. The most recognisable vertical symbol of the square and the main photo point.',
+          "label": "01 · Hours",
+          "title": "24h listing only",
+          "text": "Google Maps lists 24-hour access (checked 26 October 2026). This is a third-party listing for the square, not a guarantee for events, fountains, the guard or the museum."
         },
         {
-          title: 'National History Museum',
-          text: 'The white stone facade on the north side of the square — the architectural backdrop itself and the most logical next step after your walk.',
+          "label": "02 · Cost",
+          "title": "Confirm locally",
+          "text": "We have not confirmed a current general admission policy for the square or ceremonies. The museum and separately organised events have their own ticket conditions; confirm before paying."
         },
         {
-          title: 'State flagpole',
-          text: 'The tall flagpole is the official core of the square: the guard of honour serves here and ceremonial events take place in this area.',
+          "label": "03 · Conditions",
+          "title": "Choose a suitable time",
+          "text": "Check the current forecast and allow for exposure in the open square. Choose clothing, water and a visit length suited to the actual conditions."
         },
         {
-          title: 'Fountains',
-          text: 'In summer the central fountains become the liveliest part of the square, and in the evening the lighting adds atmosphere to every frame.',
+          "label": "04 · Duration",
+          "title": "Set your own scope",
+          "text": "A square stop and a museum visit need different plans. Decide which you want, then leave time for crossings and your onward journey."
+        }
+      ]
+    },
+    "transport": {
+      "eyebrow": "Getting there · How to get there",
+      "title": "How to get to Ala-Too Square",
+      "modes": [
+        {
+          "title": "On foot",
+          "text": "Check a current walking route from your actual starting point. Cross streets at permitted crossings and allow for luggage, mobility needs and any temporary barriers; no universal walking time is promised."
         },
+        {
+          "title": "Public transport",
+          "text": "Check current city transport routes and stops for Ala-Too Square before departure. A nearby stop, fare, service frequency or direct airport connection has not been verified here."
+        },
+        {
+          "title": "Taxi",
+          "text": "Use the exact reviewed destination: Ala-Too Square, 51 Razzakov St, Bishkek; point 42.8757128, 74.6036696. Agree a permitted drop-off with the driver and leave a margin for traffic or closures."
+        }
       ],
+      "parkingEyebrow": "Parking",
+      "parkingTitle": "If you come by car",
+      "parkingText": "This guide has not verified current dedicated visitor parking or a legal drop-off point. Check signs and current arrangements before driving; do not assume space is available beside the square.",
+      "parkingNote": "The city reported new ramps in the September 2024 reconstruction. This does not confirm a continuous accessible route today: check crossings, barriers, surfaces and the entrance you need, especially with a wheelchair or pushchair.",
+      "linkLabel": "Full transport guide →"
     },
-    guard: {
-      eyebrow: 'Guard changing · Guard Changing Ceremony',
-      title: 'The changing of the guard by the flag',
-      intro:
-        'One of the most asked-about sights at Ala-Too Square is the changing of the guard by the state flag. It usually takes place during daytime hours on an official schedule, and watching it is free.',
-      facts: [
-        { label: 'When', value: 'Mostly daytime' },
-        { label: 'Where', value: 'By the state flag' },
-        { label: 'Duration', value: 'A few minutes' },
-        { label: 'Cost', value: 'Free' },
-      ],
-      tips: [
-        'Exact times depend on the season and the official schedule — check the current information before your visit.',
-        'Crowds gather quickly, so arrive 10–15 minutes early for a good view.',
-        'On public holidays and official event days the schedule may change or the ceremony may not take place.',
-        'Do not obstruct the servicemen and stay inside the marked walkways.',
-      ],
-      note: 'This site is not an official state resource: confirm the exact guard changing schedule on site or in official sources.',
-      linkLabel: 'Full guide to the guard changing ceremony →',
+    "map": {
+      "eyebrow": "Map and location · Map",
+      "title": "Ala-Too Square — right in the centre of Bishkek",
+      "officialLabel": "For official information:",
+      "officialName": "National Historical Museum of the Kyrgyz Republic — official site"
     },
-    events: {
-      eyebrow: 'Events · Events',
-      title: 'Events held on the square',
-      intro:
-        'Ala-Too Square is the main public stage of Bishkek. State holidays, concerts and city festivals take place here throughout the year.',
-      items: [
+    "nearby": {
+      "eyebrow": "Nearby · Nearby Landmarks",
+      "title": "Landmarks around Ala-Too Square",
+      "items": [
         {
-          title: 'Nooruz (21 March)',
-          text: 'The spring festival: open-air concerts, national games and a fair. One of the liveliest days of the year.',
+          "title": "National Historical Museum",
+          "text": "A separate indoor visit beside the square. Its own website is the source for opening arrangements and visitor information."
         },
         {
-          title: 'Independence Day (31 August)',
-          text: 'The main square for official ceremonies and parades. Access and traffic may be restricted on this day.',
+          "title": "Oak Park",
+          "text": "The municipality’s 2021 Erkindik history describes tree planting at Oak Park in 1898. Treat it as a separate candidate stop and check the walking route."
         },
         {
-          title: 'New Year and winter holidays',
-          text: 'The main New Year tree and evening lights are installed here, turning the square into the centre of winter walks.',
+          "title": "Erkindik Boulevard",
+          "text": "The same municipal account traces the boulevard through earlier street names to Erkindik, meaning freedom. Select the part that fits your onward route."
+        }
+      ],
+      "note": "The nearby guide separates museum planning from an optional outdoor continuation.",
+      "linkLabel": "Full guide to nearby places →"
+    },
+    "food": {
+      "eyebrow": "Food nearby",
+      "title": "What to try in the centre",
+      "text": "If you need a meal, search for a currently open venue along your chosen route and check its menu, dietary needs, price and access directly. This guide has not verified a current restaurant list or available services.",
+      "tags": [
+        "beshbarmak",
+        "lagman",
+        "manty",
+        "boorsok",
+        "kymyz"
+      ],
+      "note": "Confirm locally"
+    },
+    "stay": {
+      "eyebrow": "Where to stay?",
+      "title": "Compare accommodation with your route",
+      "text": "Choose accommodation by checking the actual route to the square, accessibility, noise and arrival arrangements with the property. No named hotel, vacancy, walking duration or guaranteed quiet location has been verified.",
+      "tips": [
+        "Check the actual property address and arrival arrangements before booking.",
+        "Compare the route for your luggage and mobility needs; a map distance alone does not establish a convenient walk."
+      ]
+    },
+    "faq": {
+      "eyebrow": "FAQ",
+      "title": "Frequently asked questions",
+      "items": [
+        {
+          "q": "Is entry to the square or ceremony free?",
+          "a": "We have not confirmed a current general admission policy for the square or ceremonies. The museum and separately organised events have their own ticket conditions; confirm before paying."
         },
         {
-          title: 'Concerts and city festivals',
-          text: 'In summer and autumn the square hosts open-air concerts as well as sports and cultural events.',
-        },
-      ],
-      note: 'On event days traffic, parking and access rules may change temporarily.',
-    },
-    route: {
-      eyebrow: 'Walking route',
-      title: 'Read the square in 60–90 minutes',
-      note: 'The route does not make a big circle: the main symbols are gathered along one central axis. Add 1–2 hours if you go inside the museum.',
-      steps: [
-        {
-          title: 'Start at the Manas monument',
-          text: 'Keep the monument in the foreground and take in the scale of the square and its visual axis towards the museum.',
+          "q": "Is the square always open?",
+          "a": "Google Maps lists 24-hour access (checked 26 October 2026). This is a third-party listing for the square, not a guarantee for events, fountains, the guard or the museum."
         },
         {
-          title: 'Museum facade and fountains',
-          text: 'Compare the straight lines of the white stone facade with the moving water of the fountains. In summer this is the liveliest zone of the square.',
+          "q": "When does the guard change?",
+          "a": "No current official timetable has been verified. Confirm the date and permitted viewing area before making a ceremony-specific trip."
         },
         {
-          title: 'The flag and the open panorama',
-          text: 'The tall flagpole is the vertical centre of the square. From the open space you also read the urban rhythm towards Chuy Avenue.',
+          "q": "Can I use a wheelchair route?",
+          "a": "The city reported ramps in 2024. Ask about the crossings, surfaces and entrance needed for your particular route."
         },
         {
-          title: 'Continue to Erkindik Boulevard',
-          text: 'After the square, walk on to the tree-lined Erkindik Boulevard or Oak Park and you will feel a different scale of central Bishkek.',
-        },
-      ],
-    },
-    photos: {
-      eyebrow: 'Photography',
-      title: 'Fitting the scale into a frame',
-      shots: [
-        'Put a fountain in the foreground and take Manas and the museum on one axis.',
-        'Shoot the flag against open sky in a minimalist composition.',
-        'In the evening blue hour use the light reflections on the water and stone.',
-      ],
-      note: 'A wide-angle lens helps. During state events there may be barriers and security zones — follow the instructions of the staff.',
-    },
-    visit: {
-      eyebrow: 'Practical information · Location',
-      title: 'Visiting Ala-Too Square',
-      cards: [
-        { label: '01 · Hours', title: 'Open 24 hours', text: 'An open public square. During major events some sectors may be temporarily closed.' },
-        { label: '02 · Cost', title: 'Free entry', text: 'There is no ticket for the square. The museum and special events are priced separately.' },
-        { label: '03 · Best time', title: 'Morning or evening', text: 'Summer midday sun can be strong. Early morning and pre-sunset light are more comfortable and photogenic.' },
-        { label: '04 · Duration', title: '45–90 minutes', text: 'Add the museum, Oak Park and the boulevard and plan 2–4 hours for the centre.' },
-      ],
-    },
-    transport: {
-      eyebrow: 'Getting there · How to get there',
-      title: 'How to get to Ala-Too Square',
-      modes: [
-        {
-          title: 'On foot',
-          text: 'If you are in central Bishkek, the square fits easily into a walking route along Chuy Avenue, Erkindik Boulevard and Oak Park.',
+          "q": "Where can I park?",
+          "a": "This guide has not verified current dedicated visitor parking or a legal drop-off point. Check signs and current arrangements before driving; do not assume space is available beside the square."
         },
         {
-          title: 'Public transport',
-          text: 'Buses and minibuses (marshrutka) crossing the centre stop close to Chuy Avenue. Routes can change, so check the Ala-Too Square direction on the current city transport map.',
+          "q": "Do the photos show the present square?",
+          "a": "No. The photographs were taken in 2015, 2017 and 2021, before the 2024 reconstruction; see the individual credits."
         },
         {
-          title: 'Taxi',
-          text: 'Telling the driver "Ala-Too Square, 51 Razzakov St" is enough. During events nearby streets may be closed; be ready to walk the last stretch.',
+          "q": "What can I combine with the square?",
+          "a": "Consider the National Historical Museum, Oak Park or Erkindik Boulevard, checking each entrance or route separately."
         },
+        {
+          "q": "How long should I allow?",
+          "a": "Choose the square alone or add a separate stop according to your interests, mobility and onward journey; no fixed duration is promised."
+        }
+      ]
+    },
+    "sources": {
+      "eyebrow": "Sources · Sources",
+      "title": "Official and reliable sources",
+      "note": "Sources and visit planning checked 26 October 2026. Operational information can change; confirm directly before travelling.",
+      "disclaimer": "Independent, unofficial, nonprofit educational travel guide. Not the city administration, museum, ceremony organiser or a booking service."
+    },
+    "footer": {
+      "tagline": "Start understanding central Bishkek at Ala-Too Square: history, scale and everyday city life in one place.",
+      "links": [
+        {
+          "label": "Guard changing ceremony",
+          "href": "/en/guard-changing-ceremony/"
+        },
+        {
+          "label": "How to get there",
+          "href": "/en/how-to-get-there/"
+        },
+        {
+          "label": "Nearby attractions",
+          "href": "/en/nearby-attractions/"
+        }
       ],
-      parkingEyebrow: 'Parking',
-      parkingTitle: 'If you come by car',
-      parkingText:
-        'There is no large dedicated tourist car park on the square itself. Use the marked street parking in the centre or paid parking at nearby commercial buildings.',
-      parkingNote: 'Important: on public holidays, concert days and official events, traffic and parking rules may change temporarily.',
-      linkLabel: 'Full transport guide →',
+      "credits": "Photographers, historical dates and individual licences:"
     },
-    map: {
-      eyebrow: 'Map and location · Map',
-      title: 'Ala-Too Square — right in the centre of Bishkek',
-      officialLabel: 'For official information:',
-      officialName: 'National Historical Museum of the Kyrgyz Republic — official site',
+    "breadcrumb": {
+      "home": "Ala-Too Square",
+      "city": "Bishkek",
+      "country": "Kyrgyzstan"
     },
-    nearby: {
-      eyebrow: 'Nearby · Nearby Landmarks',
-      title: 'Landmarks around Ala-Too Square',
-      items: [
-        { title: 'National History Museum', text: 'The architectural backdrop of the square itself and the most logical next step for learning about the history of Kyrgyzstan.' },
-        { title: 'Oak Park', text: 'Shady alleys, sculptures and a calm atmosphere — a good contrast after the open space of the square.' },
-        { title: 'Erkindik Boulevard', text: 'A tree-lined pedestrian axis that continues the centre southwards and makes an easy direction for a city walk.' },
-        { title: 'Panfilov Park', text: 'A green recreation area in the centre, convenient for a family walk or a short break.' },
-      ],
-      note: 'All four places are a 5–20 minute walk from the square.',
-      linkLabel: 'Full guide to nearby places →',
-    },
-    food: {
-      eyebrow: 'Food nearby',
-      title: 'What to try in the centre',
-      text: 'Around Chuy Avenue and Erkindik Boulevard there are many places serving Kyrgyz cuisine, coffee and light meals.',
-      tags: ['beshbarmak', 'lagman', 'manty', 'boorsok', 'kymyz'],
-      note: 'For a quick bite choose the cafes on Chuy Avenue; for a slower dinner, the central Kyrgyz restaurants.',
-    },
-    stay: {
-      eyebrow: 'Where to stay?',
-      title: 'Pick somewhere within walking distance',
-      text: 'If you want to see the square in the morning and in the evening, hotels near Chuy Avenue, Erkindik Boulevard or Razzakov Street are convenient. If quiet matters more, choose streets one or two blocks away from the main avenue.',
-      tips: [
-        'A 5–15 minute walk to the square is the most practical option.',
-        'Close to Erkindik Boulevard is good for morning walks.',
-        'On event days keep road closures in the centre in mind.',
-      ],
-    },
-    faq: {
-      eyebrow: 'FAQ',
-      title: 'Frequently asked questions',
-      items: [
-        { q: 'Is there an entrance fee for Ala-Too Square?', a: 'No. The square is public space, so entry is free on ordinary days. Conditions for the museum or separate events may differ.' },
-        { q: 'What are the opening hours of the square?', a: 'The open public square is accessible around the clock. During public holidays, concerts or security measures, some parts may be temporarily closed.' },
-        { q: 'Where exactly is Ala-Too Square located?', a: 'In the centre of Bishkek at 51 Razzakov St, Bishkek, Kyrgyzstan. Plus Code: VJG3+7F.' },
-        { q: 'When can I watch the changing of the guard?', a: 'The guard changing ceremony takes place mostly during daytime hours by the state flag and lasts a few minutes. The exact schedule depends on the season and the official timetable — check before your visit.' },
-        { q: 'How do I get to the square from the airport?', a: 'Manas International Airport (FRU) is roughly 30 km north-west of the city. Most travellers use a taxi or a pre-booked transfer; travel time depends on traffic.' },
-        { q: 'How much time should I allow?', a: '45–90 minutes is enough for the square itself. Add the National History Museum, Oak Park and Erkindik Boulevard and a central route takes 2–4 hours.' },
-        { q: 'When is the best time for photos?', a: 'Mornings are quieter with fewer people. In the evening the light softens and the lighting of the fountains and buildings adds atmosphere.' },
-        { q: 'Is it suitable for children?', a: 'Yes. The wide open space, fountains and pedestrian paths work well for a family walk; in hot weather choose the shady areas.' },
-        { q: 'Is the square accessible for wheelchairs?', a: 'The main walkways are flat and wide, but during events barriers and temporary restrictions may appear. Check specific conditions on site.' },
-        { q: 'What other sights are near the square?', a: 'On the square itself: the National History Museum, the Manas monument and the fountains. Nearby are Oak Park, Erkindik Boulevard and Panfilov Park.' },
-        { q: 'Where can I park a car?', a: 'There is no large dedicated tourist car park on the square. Use marked street parking in the centre or paid parking at nearby commercial buildings; restrictions may apply on event days.' },
-        { q: 'Which season is best for a visit?', a: 'Spring and autumn are the most comfortable seasons. In summer go early or late in the day; in winter the lights and holiday decoration create the atmosphere.' },
-      ],
-    },
-    sources: {
-      eyebrow: 'Sources · Sources',
-      title: 'Official and reliable sources',
-      note: 'Information about Ala-Too Square is based on the official museum site, the government portal, Wikipedia and Google Maps. Check current conditions in official sources before your trip.',
-      disclaimer:
-        'This site is not the official website of Ala-Too Square, the Bishkek city administration or any state body of the Kyrgyz Republic.',
-    },
-    footer: {
-      tagline: 'Start understanding central Bishkek at Ala-Too Square: history, scale and everyday city life in one place.',
-      links: [
-        { label: 'Guard changing ceremony', href: '/en/guard-changing-ceremony/' },
-        { label: 'How to get there', href: '/en/how-to-get-there/' },
-        { label: 'Nearby attractions', href: '/en/nearby-attractions/' },
-      ],
-      credits: 'All photos shown on this site belong to their original photographers. Full attribution:',
-    },
-    breadcrumb: { home: 'Ala-Too Square', city: 'Bishkek', country: 'Kyrgyzstan' },
-    labels: {
-      openMap: 'Open in Google Maps ↗',
-      open: 'Open ↗',
-      top: 'Back to top ↑',
-      updated: 'Information last updated:',
-      readMore: 'Full article',
-    },
+    "labels": {
+      "openMap": "Open in Google Maps ↗",
+      "open": "Open ↗",
+      "top": "Back to top ↑",
+      "updated": "Information last updated:",
+      "readMore": "Full article"
+    }
   },
-  articles: {
-    guard: {
-      slug: 'guard-changing-ceremony',
-      title: 'Ala-Too Square guard changing ceremony — when, where and what to expect',
-      description:
-        'Guard changing ceremony at Ala-Too Square in Bishkek: where it takes place, the best time to arrive, how long it lasts and practical tips for watching it.',
-      h1: 'Guard changing ceremony at Ala-Too Square',
-      lead:
-        'The changing of the guard by the state flag is one of the most asked-about sights at Ala-Too Square. This page explains where it happens, when it is convenient to arrive and what to keep in mind while watching.',
-      sections: [
+  "articles": {
+    "guard": {
+      "slug": "guard-changing-ceremony",
+      "title": "Checking a guard ceremony visit · Bishkek",
+      "description": "No current official guard-changing timetable, duration or viewing fee was verified. If this is your main reason for visiting, ask the city or staff about that day’s arrangements before travelling; a flagpole does not guarantee a ceremony.",
+      "h1": "Checking a guard ceremony visit",
+      "lead": "Plan a ceremony-focused visit only after confirming that a guard change is taking place on your date.",
+      "sections": [
         {
-          heading: 'What is the changing of the guard?',
-          paragraphs: [
-            'The changing of the guard is the handover between the servicemen on duty by the state flag. Short but precisely performed, the ceremony is one of the clearest expressions of the state character of the square.',
-            'Because the square itself is open public space, no ticket is needed to watch it.',
-          ],
+          "heading": "What the sources establish",
+          "paragraphs": [
+            "The municipal reopening report describes the new flagpole in September 2024. It does not provide a current guard-changing timetable, duration or viewing tariff."
+          ]
         },
         {
-          heading: 'When and where does it take place?',
-          paragraphs: [
-            'The ceremony takes place mainly during daytime hours in the area of the flagpole and lasts a few minutes. Exact times depend on the official schedule, the season and events held on the square.',
-            'So when planning your visit it is worth confirming the current information on site or in official sources.',
-          ],
-          bullets: [
-            'When: mostly during daytime hours, according to the official schedule.',
-            'Where: by the state flag, in the central part of the square.',
-            'Duration: a few minutes.',
-            'Cost: free — open public space.',
-          ],
+          "heading": "Questions to settle before departure",
+          "paragraphs": [
+            "Ask the city or staff for the date, time, permitted viewing position and any temporary restrictions. If no arrangement can be confirmed, plan a square visit without promising a ceremony."
+          ]
         },
         {
-          heading: 'Practical tips for watching',
-          paragraphs: [
-            'Crowds gather for the ceremony, so arriving early matters for a good view. In the hot season bring a hat and water.',
-          ],
-          bullets: [
-            'Arrive 10–15 minutes early to take a spot with a view.',
-            'Put children at the front without blocking the view of others.',
-            'Do not obstruct the servicemen and stay inside the marked walkways.',
-            'Spring and autumn are comfortable; in winter dress warmly.',
-          ],
-        },
-        {
-          heading: 'Photo and video',
-          paragraphs: [
-            'Because the square is open public space, filming is generally allowed. During official ceremonies and inside security zones, however, restrictions can apply.',
-            'A wide-angle lens helps to show the scale of the square; a short lens captures details of the guard.',
-          ],
-        },
-        {
-          heading: 'Specifics on event days',
-          paragraphs: [
-            'On public holidays, during parades and large concerts the regime of the square changes: barriers are installed and some sectors may be closed. On such days the guard changing schedule may differ as well.',
-            'If the ceremony is the main goal of your visit, choose an ordinary day without events.',
-          ],
-        },
+          "heading": "Keep other visits separate",
+          "paragraphs": [
+            "A Maps 24-hour listing for the square does not establish museum admission or ceremony access. Check any museum or organised-event conditions with the responsible provider."
+          ]
+        }
       ],
-      faqTitle: 'Questions about the guard ceremony',
-      faq: [
-        { q: 'Is the guard changing ceremony free to watch?', a: 'Yes. The square is open public space and no ticket is required.' },
-        { q: 'At what exact time does the guard change?', a: 'Times depend on the official schedule and the season; this site cannot state a fixed time. Check current information before your visit.' },
-        { q: 'How long does the ceremony last?', a: 'A few minutes. Planning 45–90 minutes together with the rest of the square is comfortable.' },
-        { q: 'Where is the best place to watch from?', a: 'From the open area by the state flag. Because many people gather, take a front-row spot early.' },
-      ],
+      "faqTitle": "Questions about the guard ceremony",
+      "faq": [
+        {
+          "q": "Does the flagpole guarantee a ceremony?",
+          "a": "No. A historical description of the flagpole is not a current ceremony programme."
+        },
+        {
+          "q": "Can I use an old timetable?",
+          "a": "Treat it as historical information until the responsible staff confirm your date."
+        }
+      ]
     },
-    transport: {
-      slug: 'how-to-get-there',
-      title: 'How to get to Ala-Too Square — airport, public transport, taxi and walking routes',
-      description:
-        'How to get to Ala-Too Square in Bishkek: transfer from Manas Airport, buses and marshrutka, taxi, walking routes from the centre and parking tips.',
-      h1: 'How to get to Ala-Too Square',
-      lead:
-        'Ala-Too Square sits right in the centre of Bishkek, so it is easy to reach from anywhere in the city. Below are the practical options: from the airport, by public transport, by taxi and on foot.',
-      sections: [
+    "transport": {
+      "slug": "how-to-get-there",
+      "title": "Getting to Ala-Too Square · Bishkek",
+      "description": "Use the exact reviewed destination: Ala-Too Square, 51 Razzakov St, Bishkek; point 42.8757128, 74.6036696. Agree a permitted drop-off with the driver and leave a margin for traffic or closures.",
+      "h1": "Getting to Ala-Too Square",
+      "lead": "Use the reviewed square point 42.8757128, 74.6036696 and 51 Razzakov St, Bishkek, to identify your destination before choosing transport.",
+      "sections": [
         {
-          heading: 'From Manas International Airport (FRU)',
-          paragraphs: [
-            'Manas International Airport lies roughly 30 km north-west of the city. The most common way into the centre is a taxi or a pre-booked transfer.',
-            'Travel time depends on traffic; allow extra time during morning and evening rush hours.',
-          ],
-          bullets: [
-            'Taxi or transfer: the fastest and most convenient option.',
-            'Transfer arranged through your hotel: convenient, confirm the pickup time in advance.',
-            'Public transport: cheaper, but routes change — check the current timetable.',
-          ],
+          "heading": "Choose the correct destination",
+          "paragraphs": [
+            "The square and the National Historical Museum are different destinations for access planning. If entering the museum, check its own entrance rather than treating the square’s map pin as an entrance instruction."
+          ]
         },
         {
-          heading: 'By public transport',
-          paragraphs: [
-            'Buses, trolleybuses and minibuses crossing the centre stop close to Chuy Avenue. From the nearest stop it is a 5–10 minute walk to the square.',
-            'Routes and stops change from time to time, so check the Ala-Too Square direction on the current city transport map before you travel.',
-          ],
+          "heading": "Walking and road crossings",
+          "paragraphs": [
+            "Plan from your actual starting point using current crossings. Consider luggage, surface conditions and barriers; the 2024 ramp report does not establish an uninterrupted wheelchair route."
+          ]
         },
         {
-          heading: 'Taxi and ride-hailing apps',
-          paragraphs: [
-            'Telling the driver "Ala-Too Square, 51 Razzakov St" is enough — the square is one of the best known points in the city. The Plus Code VJG3+7F also works as a precise address.',
-            'On event days and public holidays streets in the centre may be closed, so be ready to walk the last stretch.',
-          ],
-        },
-        {
-          heading: 'On foot or by bicycle',
-          paragraphs: [
-            'From hotels in the centre it is usually a 5–15 minute walk to the square. The route runs along Chuy Avenue, Erkindik Boulevard and Oak Park — all pleasant for walking.',
-          ],
-          bullets: [
-            'Chuy Avenue — the main axis of the centre with wide pavements.',
-            'Erkindik Boulevard — a shady, slower walking route.',
-            'Oak Park — a green alternative right next to the square.',
-          ],
-        },
-        {
-          heading: 'By car: parking',
-          paragraphs: [
-            'There is no large dedicated tourist car park on the square itself. Use the marked street parking in the centre or paid parking at nearby commercial buildings.',
-            'On public holidays, concert days and official events, traffic and parking rules may change temporarily.',
-          ],
-        },
+          "heading": "Public transport, taxi and return",
+          "paragraphs": [
+            "No current stop, frequency, fare, airport connection or dedicated visitor parking has been verified here. Check the final leg and return with the transport operator; agree a lawful drop-off with a driver."
+          ]
+        }
       ],
-      faqTitle: 'Questions about getting there',
-      faq: [
-        { q: 'How long does the trip from the airport to the centre take?', a: 'The distance is about 30 km; time depends on traffic, so leave a margin during rush hours.' },
-        { q: 'Which public transport is most convenient?', a: 'Buses, trolleybuses and minibuses stopping near Chuy Avenue. Routes change, so check the current timetable.' },
-        { q: 'What address should I give the taxi driver?', a: '"Ala-Too Square, 51 Razzakov St" or the Plus Code VJG3+7F — both give an exact direction.' },
-        { q: 'Is it convenient to come by car?', a: 'There is no large tourist car park on the square; use street parking in the centre. Restrictions may apply on event days.' },
-      ],
+      "faqTitle": "Questions about getting there",
+      "faq": [
+        {
+          "q": "Is a direct airport service confirmed?",
+          "a": "No current direct connection is verified in this guide. Check the operator’s route and the onward leg to the square."
+        },
+        {
+          "q": "Can a taxi stop beside the square?",
+          "a": "A map pin is not permission to stop. Agree a lawful drop-off according to the current street arrangements."
+        }
+      ]
     },
-    nearby: {
-      slug: 'nearby-attractions',
-      title: 'Nearby attractions of Ala-Too Square — central Bishkek in one day',
-      description:
-        'Places to see near Ala-Too Square in Bishkek: National History Museum, Oak Park, Erkindik Boulevard, Panfilov Park, Chuy Avenue plus ready-made half-day and full-day routes.',
-      h1: 'Nearby attractions of Ala-Too Square',
-      lead:
-        'Ala-Too Square is the most convenient starting point for a walk around central Bishkek. Below are the main places within walking distance and two ready-made routes that connect them.',
-      sections: [
+    "nearby": {
+      "slug": "nearby-attractions",
+      "title": "Nearby visits and museum planning · Bishkek",
+      "description": "The National Historical Museum is a separate visit. Its website, read 26 October 2026, lists Tuesday–Sunday 09:00–18:00, ticket office to 17:30 and Monday closed; it also mentions sanitary closures. Confirm the date-specific schedule and applicable ticket on the museum website.",
+      "h1": "Nearby visits and museum planning",
+      "lead": "Choose between a separate museum visit and an outdoor continuation through central Bishkek; they need different checks.",
+      "sections": [
         {
-          heading: 'National History Museum',
-          paragraphs: [
-            'The white stone facade on the north side of the square is its architectural backdrop. The museum is the most logical continuation of your walk if you want to learn about the history, archaeology and culture of the country.',
-            'The opening hours and ticket conditions of the museum differ from those of the square — check them on the official site in advance.',
-          ],
+          "heading": "National Historical Museum",
+          "paragraphs": [
+            "The museum website read on 26 October 2026 lists Tuesday–Sunday 09:00–18:00, ticket office until 17:30 and Monday closed, and also mentions sanitary closures. Confirm your date and applicable ticket directly; these hours do not describe the square."
+          ]
         },
         {
-          heading: 'Oak Park',
-          paragraphs: [
-            'A shady park a few minutes from the square with alleys, sculptures and a calm atmosphere. A good contrast after the wide open space.',
-            'In summer and for a family break it is the most convenient place to pause.',
-          ],
+          "heading": "Oak Park and Erkindik Boulevard",
+          "paragraphs": [
+            "The municipality’s 2021 account describes Oak Park tree planting in 1898 and the boulevard’s earlier names. These provide historical context for two possible stops, not proof of a currently open continuous route."
+          ]
         },
         {
-          heading: 'Erkindik Boulevard',
-          paragraphs: [
-            'A tree-lined pedestrian axis that continues the centre southwards and gives an easy direction for a city walk. Cafes and small exhibition areas appear along the way.',
-            'Walking from the square along this boulevard is the easiest way to feel a different scale of central Bishkek.',
-          ],
-        },
-        {
-          heading: 'Panfilov Park',
-          paragraphs: [
-            'A green recreation area in the centre, convenient for a family walk or a short break. About 15–20 minutes on foot from the square.',
-          ],
-        },
-        {
-          heading: 'Chuy Avenue and the central streets',
-          paragraphs: [
-            'Chuy Avenue, running next to the square, is the main axis of the city: shops, cafes and Soviet-period buildings are concentrated here.',
-            'A 20–30 minute walk along the avenue is enough to feel the rhythm of the centre.',
-          ],
-        },
-        {
-          heading: 'Ready-made routes',
-          paragraphs: [
-            'The two routes below connect the square with other points in the centre. Shorten or extend them depending on your pace and interests.',
-          ],
-          bullets: [
-            'Half day (2–3 hours): Ala-Too Square → National History Museum → Oak Park → Erkindik Boulevard.',
-            'Full day (4–6 hours): Ala-Too Square → museum → Oak Park → Erkindik Boulevard → Chuy Avenue → Panfilov Park → back to the square in the evening (lights and fountains).',
-            'Short option (45–90 minutes): the square only — Manas monument, the flag and the fountains.',
-          ],
-        },
+          "heading": "Build a manageable continuation",
+          "paragraphs": [
+            "Choose one stop according to your interests, mobility and return journey. Check the actual entrance or crossings before adding more; no fixed walking time, current venue list or complete accessible loop is certified."
+          ]
+        }
       ],
-      faqTitle: 'Questions about the neighbourhood',
-      faq: [
-        { q: 'Are all the nearby places free?', a: 'The square and the parks are open public spaces with free entry. The museum and some exhibitions are priced separately.' },
-        { q: 'Can I see everything in one day?', a: 'Yes. The square, museum, Oak Park, Erkindik Boulevard and Panfilov Park are close to each other; 4–6 hours is enough.' },
-        { q: 'What are the museum opening hours?', a: 'Unlike the square, the museum has its own schedule. Check the days and hours on the official museum site before visiting.' },
-        { q: 'Where is best to go with children?', a: 'Oak Park and Panfilov Park are shady and calm; the open space of the square also works well for children.' },
-      ],
-    },
-  },
+      "faqTitle": "Questions about the neighbourhood",
+      "faq": [
+        {
+          "q": "Does the museum follow the square’s 24-hour listing?",
+          "a": "No. Use the museum’s own schedule and confirm any date-specific closure."
+        },
+        {
+          "q": "Can I combine all nearby places in one walk?",
+          "a": "That depends on your starting point, open routes and mobility. Select the stops individually rather than assuming a complete circuit."
+        }
+      ]
+    }
+  }
 };

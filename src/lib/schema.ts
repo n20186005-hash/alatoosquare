@@ -27,8 +27,6 @@ export function attractionSchema(locale: Locale, site: string, path = '/'): Reco
     description: c.meta.description,
     url,
     image: imageSources.map((img) => absUrl(site, img.src)),
-    isAccessibleForFree: true,
-    publicAccess: true,
     address: {
       '@type': 'PostalAddress',
       streetAddress: attraction.address.streetAddressEn,
@@ -46,18 +44,8 @@ export function attractionSchema(locale: Locale, site: string, path = '/'): Reco
       '@type': 'City',
       name: attraction.address.addressLocalityEn,
     },
-    openingHoursSpecification: {
-      '@type': 'OpeningHoursSpecification',
-      dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'],
-      opens: '00:00',
-      closes: '23:59',
-    },
-    aggregateRating: {
-      '@type': 'AggregateRating',
-      ratingValue: attraction.rating.value,
-      reviewCount: attraction.rating.count,
-    },
-    sameAs: sources.map((s) => s.url),
+    sameAs: [attraction.mapsUrl],
+    subjectOf: sources.filter(s => s.url !== attraction.mapsUrl).map(s => ({ '@type': 'WebPage', url: s.url, name: s.label })),
   };
 }
 
@@ -94,7 +82,7 @@ export function websiteSchema(locale: Locale, site: string): Record<string, unkn
 }
 
 export function breadcrumbSchema(
-  site: string,
+  _site: string,
   crumbs: { name: string; url: string }[],
 ): Record<string, unknown> {
   return {

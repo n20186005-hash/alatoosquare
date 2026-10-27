@@ -26,6 +26,7 @@ body {
 a { color: inherit; }
 
 .display {
+  overflow-wrap: anywhere;
   font-family: Georgia, "Times New Roman", serif;
   letter-spacing: -0.035em;
   line-height: .96;
@@ -73,4 +74,12 @@ a { color: inherit; }
 .map-frame iframe { filter: saturate(.88) contrast(1.03); }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
+}
+
+.site-header-inner > *, main .grid > *, footer .grid > * { min-width: 0; }
+iframe { max-width: 100%; }
+@media(max-width: 767px) {
+  .site-header-inner { flex-wrap: wrap; gap: 1rem; }
+  .site-header-inner > div { width: 100%; justify-content: flex-end; }
+  #top > .relative { padding-top: 190px; }
 }

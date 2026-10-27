@@ -1,6 +1,6 @@
 import { readFileSync } from 'node:fs';
 
-const h = readFileSync('dist/client/index.html', 'utf8');
+const h = readFileSync('dist/index.html', 'utf8');
 
 const checks = {
   canonical: h.includes('rel="canonical" href="https://alatoosquare.com/"'),
@@ -15,10 +15,10 @@ const checks = {
   napEn: h.includes('51 Razzakov St, Bishkek, Kyrgyzstan'),
   museumAuthority: h.includes('historymuseum.kg'),
   sourcesSection: h.includes('id="sources"'),
-  photoRights: h.includes('түпнуска фотографтарына'),
+  photoRights: h.includes('IMAGE_CREDITS.txt'),
   plusCode: h.includes('VJG3+7F'),
   breadcrumbVisible: h.includes('aria-label="Breadcrumb"'),
-  lastUpdated: h.includes('2026-09-09'),
+  lastUpdated: h.includes('2026-10-26'),
   noCaPub: !h.includes('ca-pub'),
   noLocalhostLiteral: !h.includes('localhost'),
   swHttpsOnly: h.includes("location.protocol !== 'https:'"),
@@ -34,7 +34,7 @@ for (const j of blocks) {
     if (t === 'FAQPage') console.log(`  FAQPage questions=${o.mainEntity.length}`);
     if (t === 'TouristAttraction') {
       console.log(`  TouristAttraction @id=${o['@id']} name=${o.name} alt=[${o.alternateName.join('|')}]`);
-      console.log(`    image=${o.image.length} hasMap=${o.hasMap} sameAs=${o.sameAs.length} rating=${o.aggregateRating.ratingValue}x${o.aggregateRating.reviewCount}`);
+      console.log(`    image=${o.image.length} hasMap=${o.hasMap} sameAs=${o.sameAs.length} noOwnRating=${!o.aggregateRating}`);
       console.log(`    address=${o.address.streetAddress}, ${o.address.addressLocality}, ${o.address.addressCountry} | geo=${o.geo.latitude},${o.geo.longitude}`);
     }
   } catch (e) {

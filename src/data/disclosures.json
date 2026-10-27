@@ -1,0 +1,17 @@
+{
+  "en": {
+    "privacy": "This site loads Google Analytics (G-HXM22WWPKP) without an on-site analytics preference control. Google may process device and usage data. The embedded Google map connects to Google when loaded; opening an external link uses that provider’s service. The service worker may store successful same-origin pages and assets in your browser for offline reuse; clear site data to remove them. Hosting may add Cloudflare performance analytics independently. Script presence alone does not establish successful data delivery.",
+    "checked": "Sources and visit planning checked 26 October 2026. Operational information can change; confirm directly before travelling.",
+    "photo": "The three photographs on this site date from 2015, 2017 and 2021, before the 2024 reconstruction. They document earlier views, not today’s layout, fountain operation or monument placement. Follow current staff instructions and photography restrictions."
+  },
+  "ru": {
+    "privacy": "Сайт загружает Google Analytics (G-HXM22WWPKP) без собственного переключателя аналитики. Google может обрабатывать данные устройства и использования. Встроенная карта подключается к Google при загрузке; внешние ссылки ведут к услугам соответствующих провайдеров. Service worker может хранить успешно загруженные страницы и ресурсы в браузере; удалить их можно очисткой данных сайта. Хостинг может независимо добавлять аналитику производительности Cloudflare. Само наличие скрипта не доказывает успешную передачу данных.",
+    "checked": "Источники и рекомендации проверены 26 октября 2026 года. Условия могут меняться; уточняйте их непосредственно перед поездкой.",
+    "photo": "Три фотографии сайта сняты в 2015, 2017 и 2021 годах, до реконструкции 2024 года. Это исторические виды, а не подтверждение сегодняшней планировки, работы фонтанов или расположения памятников. Соблюдайте текущие указания и правила съёмки."
+  },
+  "ky": {
+    "privacy": "Сайт Google Analytics (G-HXM22WWPKP) кызматын өзүнчө тандоо баскычысыз жүктөйт. Google түзмөк жана колдонуу маалыматтарын иштетиши мүмкүн. Камтылган карта жүктөлгөндө Google менен байланышат; тышкы шилтемелер тиешелүү кызматка алып барат. Service worker ийгиликтүү жүктөлгөн барактарды жана ресурстарды браузерде сакташы мүмкүн; аларды сайт маалыматын тазалоо менен өчүрүүгө болот. Хостинг Cloudflare өндүрүмдүүлүк аналитикасын өзүнчө кошушу мүмкүн. Скрипттин болушу маалымат ийгиликтүү жөнөтүлгөнүн далилдебейт.",
+    "checked": "Булактар жана сапар сунуштары 2026-жылдын 26-октябрында текшерилди. Шарттар өзгөрүшү мүмкүн; сапар алдында түздөн-түз тактаңыз.",
+    "photo": "Сайттагы үч сүрөт 2015, 2017 жана 2021-жылдары, 2024-жылкы жаңылануудан мурун тартылган. Алар бүгүнкү түзүлүштү, фонтандын иштешин же эстеликтердин ордун ырастабайт. Учурдагы көрсөтмөлөрдү жана сүрөткө тартуу эрежелерин сактаңыз."
+  }
+}

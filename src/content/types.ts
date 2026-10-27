@@ -1,5 +1,3 @@
-import type { Locale } from '../i18n';
-
 export interface FaqItem {
   q: string;
   a: string;
@@ -49,7 +47,6 @@ export interface HomeContent {
     note: string;
     linkLabel: string;
   };
-  events: { eyebrow: string; title: string; intro: string; items: NamedItem[]; note: string };
   route: { eyebrow: string; title: string; note: string; steps: NamedItem[] };
   photos: { eyebrow: string; title: string; shots: string[]; note: string };
   visit: { eyebrow: string; title: string; cards: { label: string; title: string; text: string }[] };
