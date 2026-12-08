@@ -1,5 +1,6 @@
 ---
 import ArticleLayout from '../layouts/ArticleLayout.astro';
+import { walkCopy, walkPath, walkStops } from '../content/half-day-walk';
 import { content } from '../content';
 import { guideCopy, type GuideCopy } from '../content/nearby';
 import { places, visitorFacts, type Place } from '../data/nearby';
@@ -88,6 +89,9 @@ const article = {
     <ul class="mt-5 flex flex-wrap gap-x-6 gap-y-2 font-bold">
       <li><a class="underline" href={map}>{copy.reviews}</a></li>
       <li><a class="underline" href={record.source}>{copy.details}</a></li>
+      {walkStops.some((stop) => stop.slug === record.slug) && (
+        <li><a class="underline" href={localizedPath(locale, walkPath) + '#' + record.slug}>{walkCopy[locale].title}</a></li>
+      )}
       <li><a class="underline" href={nearby}>{copy.fullGuide}</a></li>
     </ul>
     <figure class="mt-8">

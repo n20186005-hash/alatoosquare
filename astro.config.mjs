@@ -26,10 +26,10 @@ export default defineConfig({
           ['jakynky-jerler', 'ru/chto-ryadom', 'en/nearby-attractions'],
         ];
         const group = groups.find(g => g.some(p => new URL(item.url).pathname === '/' + (p ? p + '/' : '')));
-        const place = new URL(item.url).pathname.match(/^\/(?:ru\/|en\/)?(places\/[a-z0-9-]+)\/$/)?.[1];
-        if (place) item.links = ['', 'ru/', 'en/'].map((prefix, i) => ({
+        const sharedSlug = new URL(item.url).pathname.match(/^\/(?:ru\/|en\/)?((?:places|routes)\/[a-z0-9-]+)\/$/)?.[1];
+        if (sharedSlug) item.links = ['', 'ru/', 'en/'].map((prefix, i) => ({
           lang: ['ky', 'ru', 'en'][i],
-          url: siteUrl.replace(/\/$/, '') + '/' + prefix + place + '/',
+          url: siteUrl.replace(/\/$/, '') + '/' + prefix + sharedSlug + '/',
         }));
         if (group) item.links = group.map((p, i) => ({lang: ['ky', 'ru', 'en'][i], url: siteUrl.replace(/\/$/, '') + '/' + (p ? p + '/' : '')}));
         return item;
