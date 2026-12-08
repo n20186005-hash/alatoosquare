@@ -1,0 +1,642 @@
+{
+  "state-history-museum": {
+    "en": {
+      "history": "The late Soviet museum faces the ceremonial square. Its broad stone mass and entrance steps frame the public plaza.",
+      "walk": "Start at the entrance from Ala-Too Square, then choose the archaeological or ethnographic galleries before circling back to the plaza.",
+      "photo": "From the square, step back to fit the façade and its steps in one frame.",
+      "tip": "Allow more time if you want both archaeology and textiles."
+    },
+    "ky": {
+      "history": "Кеч совет мезгилиндеги музей салтанат аянтын карайт. Кең таш имарат менен тепкичтер аянтты алкакка алат.",
+      "walk": "Ала-Тоо жактан кирип, археология же этнография залдарын тандаңыз. Андан соң аянтка кайтыңыз.",
+      "photo": "Аянттан артка чегинип, фасад менен тепкичтерди бир кадрга батырыңыз.",
+      "tip": "Археологияны да, кездемелерди да көрүүгө көбүрөөк убакыт бөлүңүз."
+    },
+    "ru": {
+      "history": "Музей позднесоветского периода выходит на церемониальную площадь. Широкий каменный объём и лестница обрамляют её.",
+      "walk": "Войдите со стороны Ала-Тоо, выберите археологический или этнографический зал и вернитесь на площадь.",
+      "photo": "Отойдите по площади, чтобы снять фасад со ступенями.",
+      "tip": "Заложите больше времени, если хотите увидеть и археологию, и текстиль."
+    }
+  },
+  "osh-bazaar": {
+    "en": {
+      "history": "The bazaar developed as a major trading hub in western Bishkek. Produce aisles, covered stalls and delivery lanes show how a working market fits into the city.",
+      "walk": "Enter by a marked market entrance, make a loop through the food aisles and return to the same gate.",
+      "photo": "Frame stacks of dried fruit from the edge of an aisle and ask before photographing vendors.",
+      "tip": "Bring small som notes and keep the main aisle clear."
+    },
+    "ky": {
+      "history": "Ош базары Бишкектин батышындагы ири соода борборуна айланган. Азык-түлүк катарлары, жабык күркөлөр жана жүк өтмөктөрү базардын күнүмдүк ишин көрсөтөт.",
+      "walk": "Белгиленген дарбазадан кирип, азык-түлүк катарларын айланып, ошол эле жерден чыгыңыз.",
+      "photo": "Өтмөктүн четинен кургатылган мөмөлөрдү тартып, сатуучудан уруксат сураңыз.",
+      "tip": "Майда сом ала келиңиз жана негизги жолду тоспоңуз."
+    },
+    "ru": {
+      "history": "Рынок вырос в крупный торговый узел на западе Бишкека. Продуктовые ряды, навесы и грузовые проходы показывают его повседневную работу.",
+      "walk": "Войдите через обозначенный вход, обойдите продуктовые ряды и вернитесь к тем же воротам.",
+      "photo": "Снимайте горки сухофруктов с края ряда и спросите разрешения у продавца.",
+      "tip": "Возьмите мелкие сомы и оставляйте центральный проход свободным."
+    }
+  },
+  "dordoy-bazaar": {
+    "en": {
+      "history": "At Dordoy, shipping containers became shops and stockrooms. Look down the straight rows to see the layout of a wholesale market.",
+      "walk": "Pin your entrance, choose a section and count cross-aisles on the way in. Return by the same row.",
+      "photo": "Look along an aisle from the edge of a junction, outside trolley traffic.",
+      "tip": "Ask whether the seller offers single items before comparing prices."
+    },
+    "ky": {
+      "history": "Дордойдо жүк контейнерлери дүкөн жана кампа болуп калган. Түз катарлар дүң базардын түзүлүшүн көрсөтөт.",
+      "walk": "Кире беришти картага сактап, бир бөлүмдү тандаңыз. Кесилиштерди санап барып, ошол катар менен кайтыңыз.",
+      "photo": "Арабаларга тоскоол болбой, кесилиштин четинен катарды тартыңыз.",
+      "tip": "Баа салыштырганга чейин товарды дааналап сатабы деп сураңыз."
+    },
+    "ru": {
+      "history": "В Дордое грузовые контейнеры превратились в магазины и склады. Прямые ряды показывают устройство оптового рынка.",
+      "walk": "Отметьте вход, выберите отдел и считайте поперечные проходы. Возвращайтесь тем же рядом.",
+      "photo": "Снимайте перспективу с края перекрёстка вдали от тележек.",
+      "tip": "Спросите о продаже поштучно, прежде чем сравнивать цены."
+    }
+  },
+  "panfilov-park": {
+    "en": {
+      "history": "Panfilov Park was laid out as a Soviet-era place for culture and recreation. Its paths link planted areas and amusement rides on a compact site.",
+      "walk": "Start on the Frunze Street side and follow the park paths around the rides. Return to the street for onward travel.",
+      "photo": "Photograph a ride from the edge of the main walk with tree branches in the frame.",
+      "tip": "Budget rides separately from a short stroll through the paths."
+    },
+    "ky": {
+      "history": "Панфилов паркы совет мезгилинде маданият жана эс алуу жайы болуп түзүлгөн. Жолдор бактарды жана аттракциондорду бириктирет.",
+      "walk": "Фрунзе көчөсү тараптан кирип, аттракциондордун айланасындагы жолдор менен басыңыз. Андан кийин көчөгө кайтыңыз.",
+      "photo": "Негизги жолдун четинен аттракционду бактын бутактары менен тартыңыз.",
+      "tip": "Аттракционго кетчү убакытты сейилге кошумча эсептеңиз."
+    },
+    "ru": {
+      "history": "Парк Панфилова формировался как советский парк культуры и отдыха. Дорожки связывают озеленение и аттракционы на компактной территории.",
+      "walk": "Зайдите со стороны улицы Фрунзе, обойдите аттракционы по дорожкам и вернитесь к улице.",
+      "photo": "С края главной дорожки снимите аттракцион в обрамлении ветвей.",
+      "tip": "Выделите отдельное время на аттракционы."
+    }
+  },
+  "victory-square": {
+    "en": {
+      "history": "The memorial was built for the fortieth anniversary of the end of World War II. Its three curved ribs evoke a yurt around the Eternal Flame.",
+      "walk": "Approach across the open plaza, circle the memorial once and continue east or return toward the Opera and Ballet Theatre.",
+      "photo": "Align two of the ribs with the flame from the paved plaza edge.",
+      "tip": "During ceremonies, leave the central approach free."
+    },
+    "ky": {
+      "history": "Мемориал Экинчи дүйнөлүк согуштун аяктаганынын кырк жылдыгына арналган. Өчпөс оттун тегерегиндеги үч ийри тирөөч боз үйдү элестетет.",
+      "walk": "Ачык аянттан келип, мемориалды бир айланып, чыгышка же опера театры тарапка улантыңыз.",
+      "photo": "Аянттын четинен эки тирөөч менен отту бир сызыкка келтирип тартыңыз.",
+      "tip": "Азем учурунда борбордук өтмөктү бош калтырыңыз."
+    },
+    "ru": {
+      "history": "Мемориал построили к сорокалетию окончания Второй мировой войны. Три изогнутые опоры напоминают юрту вокруг Вечного огня.",
+      "walk": "Выйдите на открытую площадь, обойдите мемориал и продолжите на восток или к театру оперы.",
+      "photo": "С края мощёной площадки совместите в кадре две опоры и огонь.",
+      "tip": "На церемониях оставляйте центральный подход свободным."
+    }
+  },
+  "erkindik-boulevard": {
+    "en": {
+      "history": "The boulevard shows Bishkek’s tree-lined street planning in a continuous central promenade. Notice how the street crossings divide the planting into successive blocks.",
+      "walk": "Start at Chüy Avenue and walk south along the planted median. Turn back early or continue to Bishkek II.",
+      "photo": "Shoot down the central path from a bench bay so pedestrians can pass.",
+      "tip": "For the shorter outing, turn at the first cross street rather than walking to the railway station."
+    },
+    "ky": {
+      "history": "Бульвар Бишкектеги бактуу көчө пландоосун борбордук сейил жолунда көрсөтөт. Кесилиштер жашыл тилкени бөлүктөргө бөлөт.",
+      "walk": "Чүй проспектисинен баштап, ортодогу аллея менен түштүккө басыңыз. Эрте кайтыңыз же Бишкек II бекетине чейин барыңыз.",
+      "photo": "Жөө адамдарга жол берип, отургучтун четинен түз жолду тартыңыз.",
+      "tip": "Кыска сейил үчүн бекетке жетпей, биринчи кесилиштен кайтыңыз."
+    },
+    "ru": {
+      "history": "Бульвар показывает, как в Бишкеке устроена непрерывная зелёная прогулочная ось. Перекрёстки делят посадки на отдельные кварталы.",
+      "walk": "Начните у проспекта Чуй и двигайтесь на юг по центральной аллее. Развернитесь раньше или дойдите до Бишкек II.",
+      "photo": "Снимите перспективу с площадки у скамейки, оставив проход свободным.",
+      "tip": "Для короткой прогулки развернитесь у первого перекрёстка."
+    }
+  },
+  "old-square": {
+    "en": {
+      "history": "Old Square predates the Ala-Too ensemble and was once the city’s main civic space. Its long colonnade and open foreground make the scale of the former center easy to read.",
+      "walk": "View the square from the public pavement, cross at a marked crossing and continue toward Panfilov Park.",
+      "photo": "Frame the colonnade from across the open square instead of standing at the government entrance.",
+      "tip": "Plan a public exterior stop and follow posted access restrictions."
+    },
+    "ky": {
+      "history": "Эски аянт Ала-Тоо ансамблинен мурда курулуп, бир кезде башкы шаар аянты болгон. Узун мамычалар жана ачык мейкиндик мурунку борбордун көлөмүн көрсөтөт.",
+      "walk": "Аянтты тротуардан көрүп, белгиленген өтмөктөн өтүңүз да, Панфилов паркы тарапка жөнөңүз.",
+      "photo": "Мамычаларды өкмөт имаратынын кире беришинен эмес, аянттын аркы четинен тартыңыз.",
+      "tip": "Сырттан көрүп, жердеги өтүү эрежелерин сактаңыз."
+    },
+    "ru": {
+      "history": "Старая площадь появилась раньше ансамбля Ала-Тоо и была главным городским пространством. Длинная колоннада и открытая площадка перед ней показывают масштаб прежнего центра.",
+      "walk": "Осмотрите площадь с тротуара, воспользуйтесь переходом и продолжите к парку Панфилова.",
+      "photo": "Снимите колоннаду с противоположного края площади, не задерживаясь у входа в здание.",
+      "tip": "Планируйте осмотр снаружи и следуйте указателям об ограничениях."
+    }
+  },
+  "national-philharmonic": {
+    "en": {
+      "history": "The building honours the Kyrgyz musician Toktogul Satylganov. The forecourt combines a broad concert-hall façade with the equestrian Manas ensemble.",
+      "walk": "Begin at the Manas group, walk toward the colonnade and return to Chüy Avenue. If attending a concert, use the entrance shown on your ticket.",
+      "photo": "Shoot across the forecourt to include both sculpture and façade.",
+      "tip": "Allow additional time for ticket collection if you are attending a concert."
+    },
+    "ky": {
+      "history": "Имарат кыргыз музыканты Токтогул Сатылгановдун атын алып жүрөт. Алдыңкы аянтта концерт залы менен атчан Манас тобу бир көрүнүш түзөт.",
+      "walk": "Манас тобунан баштап, мамычаларга чейин басып, Чүй проспектисине кайтыңыз. Концертке билеттеги кире беришти колдонуңуз.",
+      "photo": "Айкелдер менен фасадды аянттын аркы четинен бир кадрга алыңыз.",
+      "tip": "Концертке билет алуу үчүн кошумча убакыт бөлүңүз."
+    },
+    "ru": {
+      "history": "Здание носит имя кыргызского музыканта Токтогула Сатылганова. Перед широким фасадом концертного зала расположен конный ансамбль Манаса.",
+      "walk": "Начните у скульптур, пройдите к колоннаде и вернитесь к проспекту Чуй. На концерт идите через вход, указанный в билете.",
+      "photo": "Снимите скульптуры и фасад с противоположной стороны площадки.",
+      "tip": "На получение билета оставьте дополнительное время."
+    }
+  },
+  "opera-ballet-theatre": {
+    "en": {
+      "history": "Named for composer Abdylas Maldybaev, the opera house presents a formal street front with a classical portico. Read the façade from the forecourt before looking at the details above the doorway.",
+      "walk": "From the fine arts museum, cross Abdrakhmanov Street at a marked crossing and approach the theatre at No. 167.",
+      "photo": "Use an angled view from the forecourt to show the depth of the columns.",
+      "tip": "Book a performance separately from the daytime exterior visit."
+    },
+    "ky": {
+      "history": "Композитор Абдылас Малдыбаев атындагы театрдын көчөгө караган бетинде классикалык мамычалуу кире бериш бар. Адегенде аны аянттан бүтүндөй көрүңүз.",
+      "walk": "Көркөм сүрөт музейинен Абдрахманов көчөсүн белгиленген жерден өтүп, 167-үйгө барыңыз.",
+      "photo": "Мамычалардын тереңдигин көрсөтүү үчүн аянттын кыйгач тарабынан тартыңыз.",
+      "tip": "Күндүз фасадды көрүүдөн өзүнчө спектаклге билет алыңыз."
+    },
+    "ru": {
+      "history": "Театр имени композитора Абдыласа Малдыбаева обращён к улице классическим портиком. С площадки перед входом хорошо читается его композиция.",
+      "walk": "От музея перейдите улицу Абдрахманова по переходу и подойдите к дому 167.",
+      "photo": "Снимите портик под углом, чтобы показать глубину колоннады.",
+      "tip": "Билет на спектакль планируйте отдельно от дневного осмотра фасада."
+    }
+  },
+  "fine-arts-museum": {
+    "en": {
+      "history": "The collection traces Kyrgyz painting and decorative arts alongside work by Russian artists. Compare felt, embroidery and woven textiles to see how the same motif changes with the technique.",
+      "walk": "Enter at 196 Abdrakhmanov Street. Pick one collection first, then walk across to the opera house.",
+      "photo": "If gallery photography is allowed, frame a textile detail without flash. For an exterior shot use the opposite pavement.",
+      "tip": "With little time, choose one collection instead of rushing through every gallery."
+    },
+    "ky": {
+      "history": "Музейде кыргыз живописи жана жасалга өнөрү орус сүрөтчүлөрүнүн эмгектери менен катар коюлган. Кийиз, сайма жана токулган буюмдардагы окшош оймону салыштырыңыз.",
+      "walk": "Абдрахманов көчөсү 196 дарегинен кирип, адегенде бир коллекцияны тандаңыз. Андан кийин опера театрына өтүңүз.",
+      "photo": "Уруксат болсо, кездеменин бөлүгүн жаркылдаткычсыз тартыңыз. Фасадды каршы тротуардан тартыңыз.",
+      "tip": "Убакыт аз болсо, залдарды шашпай, бир коллекцияны тандаңыз."
+    },
+    "ru": {
+      "history": "Коллекция показывает кыргызскую живопись и декоративное искусство вместе с работами русских художников. Сравните, как один мотив меняется в войлоке, вышивке и ткачестве.",
+      "walk": "Войдите с улицы Абдрахманова, 196, выберите один раздел и после музея перейдите к театру.",
+      "photo": "Если съёмка разрешена, снимите деталь текстиля без вспышки. Фасад снимайте с противоположного тротуара.",
+      "tip": "При коротком визите выберите одну коллекцию."
+    }
+  },
+  "oak-park": {
+    "en": {
+      "history": "Oak Park is one of Bishkek’s oldest green spaces. Its open-air sculpture collection gives the historic paths a second role as a gallery.",
+      "walk": "Enter on the Erkindik side, pass the sculptures and leave toward the art museum.",
+      "photo": "Use tree trunks to frame a sculpture from the side of the path.",
+      "tip": "Pair it with the fine arts museum for an outdoor and indoor art stop."
+    },
+    "ky": {
+      "history": "Эмен багы Бишкектин эң эски жашыл жайларынын бири. Ачык асмандагы айкелдер тарыхый жолдорду көргөзмөгө айлантат.",
+      "walk": "Эркиндик тараптан кирип, айкелдердин жанынан өтүңүз да, көркөм сүрөт музейи тараптан чыгыңыз.",
+      "photo": "Жолдун четинен айкелди бактын сөңгөктөрү менен алкакка алыңыз.",
+      "tip": "Сейилди көркөм сүрөт музейи менен айкалыштырыңыз."
+    },
+    "ru": {
+      "history": "Дубовый парк — одна из старейших зелёных зон Бишкека. Скульптуры под открытым небом превращают исторические дорожки в галерею.",
+      "walk": "Войдите со стороны Эркиндика, пройдите вдоль скульптур и выйдите к музею искусств.",
+      "photo": "С края дорожки обрамите скульптуру стволами деревьев.",
+      "tip": "Совместите прогулку с посещением музея искусств."
+    }
+  },
+  "frunze-museum": {
+    "en": {
+      "history": "The museum preserves a small house inside a larger building devoted to Mikhail Frunze. The contrast between the domestic rooms and the surrounding museum is the most telling feature.",
+      "walk": "Start at 364 Frunze Street and look for the house first, then continue to the exhibits.",
+      "photo": "If permitted, photograph the scale of a doorway or window without flash.",
+      "tip": "Choose the house first if you have time for only one part of the collection."
+    },
+    "ky": {
+      "history": "Музей чоң имараттын ичинде Михаил Фрунзеге байланышкан чакан үйдү сактайт. Үйдүн бөлмөлөрү менен музей залынын айырмасы өзгөчө көрүнөт.",
+      "walk": "Фрунзе көчөсү 364төн кирип, адегенде үйдү, андан кийин экспозицияны көрүңүз.",
+      "photo": "Уруксат болсо, эшик же терезе менен үйдүн көлөмүн көрсөтүп, жаркылдаткычсыз тартыңыз.",
+      "tip": "Бир гана бөлүмгө убакыт болсо, үйдөн баштаңыз."
+    },
+    "ru": {
+      "history": "Музей сохраняет небольшой дом внутри большого здания, посвящённого Михаилу Фрунзе. Особенно заметен контраст домашних комнат и музейных залов.",
+      "walk": "Войдите с улицы Фрунзе, 364, начните с дома и затем поднимитесь к экспозиции.",
+      "photo": "Если съёмка разрешена, покажите масштаб дома через дверь или окно, без вспышки.",
+      "tip": "При коротком визите начните с дома."
+    }
+  },
+  "kyrgyz-state-circus": {
+    "en": {
+      "history": "The circular circus hall is a landmark of Bishkek’s Soviet modernism. Its saucer-like roof is best understood by walking around the outside.",
+      "walk": "Approach from Jumabek Street, stop where the roofline is clear and continue toward Victory Square.",
+      "photo": "Shoot from off-centre to show the projecting rim of the roof.",
+      "tip": "For a show, check the programme and ticketed entrance in advance."
+    },
+    "ky": {
+      "history": "Тегерек цирк Бишкектин советтик модернизминин белгиси. Табак сымал чатыр сыртынан айланып көргөндө жакшы байкалат.",
+      "walk": "Жумабек көчөсүнөн келип, чатыр толук көрүнгөн жерге токтоңуз да, Жеңиш аянты тарапка жөнөңүз.",
+      "photo": "Чатырдын чыгып турган четин көрсөтүү үчүн кыйгачтан тартыңыз.",
+      "tip": "Спектакль үчүн афишаны жана билеттеги кире беришти алдын ала караңыз."
+    },
+    "ru": {
+      "history": "Круглый цирк — ориентир советского модернизма Бишкека. Дискообразную кровлю лучше рассматривать снаружи с разных сторон.",
+      "walk": "Подойдите с улицы Жумабека, найдите точку с открытым видом на крышу и продолжите к площади Победы.",
+      "photo": "Снимайте под углом, чтобы показать выступающий край кровли.",
+      "tip": "Для представления заранее проверьте афишу и вход по билету."
+    }
+  },
+  "russian-drama-theatre": {
+    "en": {
+      "history": "The Russian-language theatre bears Chingiz Aitmatov’s name. Its angular modern façade provides a contrast to the nearby opera portico.",
+      "walk": "Approach at 122 Tynystanov Street and connect the stop to the sculpture paths in Oak Park.",
+      "photo": "Use the opposite public pavement to include the façade and theatre lettering.",
+      "tip": "Before buying a ticket, check the performance language and duration."
+    },
+    "ky": {
+      "history": "Орус драма театры Чыңгыз Айтматовдун атын алып жүрөт. Анын бурчтуу заманбап фасады жакынкы опера театрынын мамычаларынан айырмаланат.",
+      "walk": "Тыныстанов көчөсү 122ге келип, андан соң Эмен багындагы айкелдерге өтүңүз.",
+      "photo": "Фасад менен жазууну каршы тротуардан бир кадрга алыңыз.",
+      "tip": "Билет аларда спектаклдин тилин жана узактыгын караңыз."
+    },
+    "ru": {
+      "history": "Русский драмтеатр носит имя Чингиза Айтматова. Угловатый современный фасад контрастирует с портиком соседнего оперного театра.",
+      "walk": "Подойдите к улице Тыныстанова, 122, затем продолжите к скульптурам Дубового парка.",
+      "photo": "С противоположного тротуара включите в кадр фасад и вывеску.",
+      "tip": "До покупки билета проверьте язык и длительность спектакля."
+    }
+  },
+  "bishkek-ii-station": {
+    "en": {
+      "history": "The main passenger station anchors the southern end of the central Erkindik walk. Its stepped front and symmetrical station façade face the forecourt.",
+      "walk": "Walk south along Erkindik to the station forecourt, then follow platform signage if departing by train.",
+      "photo": "From the public forecourt, centre the entrance without obstructing passengers.",
+      "tip": "Check the station number on your ticket before setting out."
+    },
+    "ky": {
+      "history": "Башкы жүргүнчү бекети Эркиндик сейил жолунун түштүк четинде. Симметриялуу фасад жана тепкичтер алдыңкы аянтты карайт.",
+      "walk": "Эркиндик менен түштүккө басып, бекеттин аянтына жеткенде поездге барчу белгилерди караңыз.",
+      "photo": "Жүргүнчүлөргө тоскоол болбой, аянттан кире беришти ортого алып тартыңыз.",
+      "tip": "Жолго чыгаарда билеттеги бекеттин номерин караңыз."
+    },
+    "ru": {
+      "history": "Главный пассажирский вокзал завершает прогулочную ось Эркиндика с юга. Симметричный фасад со ступенями обращён к привокзальной площади.",
+      "walk": "Идите на юг по Эркиндику к площади, затем ориентируйтесь по указателям платформ, если уезжаете поездом.",
+      "photo": "Снимите вход с общей площади, не мешая пассажирам.",
+      "tip": "Сверьте номер вокзала в билете до выезда."
+    }
+  },
+  "bishkek-city-hall": {
+    "en": {
+      "history": "The long civic façade on Chüy Avenue shows the scale of the city’s administrative architecture. Compare its street frontage with the open forecourt of the philharmonic farther west.",
+      "walk": "View the building from the public pavement on Chüy Avenue and walk west to the philharmonic.",
+      "photo": "Use the opposite pavement after crossing at a marked crossing.",
+      "tip": "Plan the façade as a short exterior stop on a longer city walk."
+    },
+    "ky": {
+      "history": "Чүй проспектисиндеги узун фасад шаардык башкаруу имараттарынын көлөмүн көрсөтөт. Аны батыштагы филармониянын ачык аянты менен салыштырыңыз.",
+      "walk": "Имаратты Чүй проспектисинин тротуарынан көрүп, батышка филармонияга басыңыз.",
+      "photo": "Белгиленген өтмөктөн өтүп, каршы тротуардан тартыңыз.",
+      "tip": "Фасадды узагыраак шаар сейилиндеги кыска аялдама катары көрүңүз."
+    },
+    "ru": {
+      "history": "Протяжённый фасад на проспекте Чуй показывает масштаб административной архитектуры города. Сравните его с открытой площадью филармонии западнее.",
+      "walk": "Осмотрите здание с тротуара проспекта Чуй и идите на запад к филармонии.",
+      "photo": "Перейдите по разметке и снимайте с противоположного тротуара.",
+      "tip": "Оставьте короткую остановку на фасад в рамках городской прогулки."
+    }
+  },
+  "ala-archa-national-park": {
+    "en": {
+      "history": "Ala-Archa protects a mountain valley carved by ice and water. Near the river, compare the broad valley floor with the steep side slopes.",
+      "walk": "Enter through the park checkpoint, reach the visitor area and make a short out-and-back on the lower riverside route.",
+      "photo": "Use a safe trail-side opening to frame river and peaks together.",
+      "tip": "For a short trip, turn back on the lower route before starting the Ak-Sai climb."
+    },
+    "ky": {
+      "history": "Ала-Арча муз жана суу калыптандырган тоо өрөөнүн коргойт. Дарыя жанында кең өрөөндү тик капталдар менен салыштырыңыз.",
+      "walk": "Өткөрмө бекеттен кирип, келүүчүлөр аймагына жетиңиз да, төмөнкү дарыя жээги менен барып кайтыңыз.",
+      "photo": "Сокмоктун коопсуз ачык жеринен дарыя менен чокуларды чогуу тартыңыз.",
+      "tip": "Кыска сапарда Ак-Сайга көтөрүлө электе төмөнкү жолдон кайтыңыз."
+    },
+    "ru": {
+      "history": "Ала-Арча охраняет горную долину, сформированную льдом и водой. У реки сравните широкое дно долины с крутыми склонами.",
+      "walk": "Проедьте через КПП к зоне для посетителей и пройдите по нижней тропе вдоль реки туда и обратно.",
+      "photo": "С безопасной открытой точки на тропе снимите реку и вершины вместе.",
+      "tip": "Для короткого визита развернитесь на нижней тропе до подъёма в Ак-Сай."
+    }
+  },
+  "burana-tower": {
+    "en": {
+      "history": "The brick minaret marks medieval Balasagun, a Silk Roads site. Look for decorative brick bands and compare the tower with the carved stone figures nearby.",
+      "walk": "Enter the archaeological grounds, walk past the stone figures to the tower and finish at the museum if it is open.",
+      "photo": "Frame the full tower from the grounds with a stone figure in the foreground.",
+      "tip": "Visitors who skip the narrow tower stairs can still see the exterior and the stone collection."
+    },
+    "ky": {
+      "history": "Кыш мунара Жибек жолундагы орто кылымдык Баласагун шаарын эске салат. Кыш оймолорун жана жанындагы таш айкелдерди салыштырыңыз.",
+      "walk": "Археологиялык аймакка кирип, таш айкелдерден мунарага басыңыз да, музей ачык болсо, ошол жерден бүтүрүңүз.",
+      "photo": "Таш айкелди алдыга коюп, мунараны толук тартыңыз.",
+      "tip": "Тар тепкичтен чыкпай деле мунаранын сыртын жана таш айкелдерди көрө аласыз."
+    },
+    "ru": {
+      "history": "Кирпичный минарет отмечает средневековый Баласагун на Шёлковом пути. Рассмотрите кирпичные орнаменты и сравните их с резьбой на каменных изваяниях.",
+      "walk": "Войдите на территорию, пройдите от изваяний к башне и закончите в музее, если он открыт.",
+      "photo": "Снимите башню целиком, оставив изваяние на переднем плане.",
+      "tip": "Без подъёма по узкой лестнице можно осмотреть фасад и коллекцию камней."
+    }
+  },
+  "issyk-ata-gorge": {
+    "en": {
+      "history": "Mineral springs shaped the history of the Issyk-Ata resort. In the gorge, look for the river channel below the slopes and the contrast with the built-up resort zone.",
+      "walk": "Use the resort approach as the arrival point, then follow the walking route toward the waterfall and return to your pickup point.",
+      "photo": "Photograph from a firm viewpoint above the river without descending onto wet rocks.",
+      "tip": "A resort stop and a waterfall walk require separate time. Save time for the walk back."
+    },
+    "ky": {
+      "history": "Минералдык булактар Ысык-Ата курортунун тарыхын калыптандырган. Капчыгайдагы дарыя нугу менен курорттун курулуштарын салыштырыңыз.",
+      "walk": "Курортко келчү жерден баштап, шаркыратма тарапка жөө барыңыз да, унаа күтчү жерге кайтыңыз.",
+      "photo": "Суу болгон таштарга түшпөй, дарыянын үстүндөгү бекем жерден тартыңыз.",
+      "tip": "Курортко жана шаркыратмага өзүнчө убакыт бөлүп, кайра басууга убакыт калтырыңыз."
+    },
+    "ru": {
+      "history": "Минеральные источники определили историю курорта Иссык-Ата. Сравните речное русло в ущелье с застройкой курортной зоны.",
+      "walk": "Начните с подъезда к курорту, пройдите к водопаду и вернитесь к точке встречи с водителем.",
+      "photo": "Снимайте с устойчивой площадки над рекой, не спускаясь на мокрые камни.",
+      "tip": "Выделите время отдельно на курорт, водопад и обратный путь."
+    }
+  },
+  "kegeti-gorge": {
+    "en": {
+      "history": "The valley changes from wooded lower slopes to narrower, steeper terrain. The roadside waterfall and the Kel-Tor trail are separate outings within the gorge.",
+      "walk": "Begin on the lower approach road and park off the traffic lane. For a short outing use the lower valley and turn back the same way.",
+      "photo": "Frame the water and conifers from a stable roadside clearing.",
+      "tip": "Treat Kel-Tor as a separate hike rather than adding it to a short waterfall stop."
+    },
+    "ky": {
+      "history": "Төмөнкү токойлуу капталдар бара-бара тар жана тик жерлерге өтөт. Жол боюндагы шаркыратма менен Көл-Төр сокмогу капчыгайдагы өзүнчө сапарлар.",
+      "walk": "Төмөнкү жолдон келип, машинаны өтмөктөн тышкары калтырыңыз. Кыска сапарда төмөнкү өрөөндү көрүп, ошол жол менен кайтыңыз.",
+      "photo": "Сууну жана ийне жалбырактуу бактарды бекем ачык жерден тартыңыз.",
+      "tip": "Көл-Төргө чыгууну шаркыратмадагы кыска аялдамадан өзүнчө пландаңыз."
+    },
+    "ru": {
+      "history": "Лесистое нижнее ущелье постепенно становится уже и круче. Придорожный водопад и тропа к Кель-Тору — разные варианты внутри долины.",
+      "walk": "Подъезжайте по нижней дороге и оставьте машину вне полосы движения. Для короткой поездки осмотрите нижнюю часть и вернитесь тем же путём.",
+      "photo": "Снимите воду и хвойный склон с устойчивой открытой площадки.",
+      "tip": "Оставьте Кель-Тор на отдельный поход."
+    }
+  },
+  "ata-beyit": {
+    "en": {
+      "history": "The memorial commemorates victims of political repression and is also the burial place of Chingiz Aitmatov. Read the inscriptions and observe how the separate memorials relate to the hillside.",
+      "walk": "Start at the complex entrance, follow the paths between memorials and return without crossing gathering areas.",
+      "photo": "Use a wide view of the hillside and paths, keeping ceremonies out of the frame.",
+      "tip": "Allow quiet time to read the names and inscriptions."
+    },
+    "ky": {
+      "history": "Мемориал саясий куугунтуктун курмандыктарын эскерет жана Чыңгыз Айтматовдун сөөгү коюлган жер. Жазууларды окуп, эстеликтердин боорго жайгашышын байкаңыз.",
+      "walk": "Комплекстин кире беришинен баштап, эстеликтердин ортосундагы жолдор менен өтүп, эл чогулган жерди кесип өтпөй кайтыңыз.",
+      "photo": "Аземди кадрга кошпой, боорду жана жолдорду кең тартыңыз.",
+      "tip": "Ысымдар менен жазууларды шашпай окууга убакыт бөлүңүз."
+    },
+    "ru": {
+      "history": "Мемориал посвящён жертвам политических репрессий. Здесь также похоронен Чингиз Айтматов. Обратите внимание на надписи и расположение памятников на склоне.",
+      "walk": "Начните у входа, пройдите по дорожкам между мемориалами и вернитесь в обход мест собраний.",
+      "photo": "Снимите общий вид склона и дорожек, оставляя церемонии вне кадра.",
+      "tip": "Оставьте время, чтобы спокойно прочесть имена и надписи."
+    }
+  },
+  "resurrection-cathedral": {
+    "en": {
+      "history": "The cathedral belongs to the Orthodox Diocese of Bishkek. Domes, crosses and the bell tower distinguish it from the low street frontage on Jibek Jolu.",
+      "walk": "Approach on the pavement of Jibek Jolu Avenue, find the visitor entrance and make an exterior visit if services are under way.",
+      "photo": "From the public pavement, look for a three-quarter angle on the domes and tower.",
+      "tip": "Ask before photographing inside the church."
+    },
+    "ky": {
+      "history": "Собор Бишкек православ епархиясына карайт. Күмбөздөр, кресттер жана коңгуроо мунарасы Жибек Жолунун жапыз курулуштарынан айырмаланат.",
+      "walk": "Жибек Жолу проспектисинин тротуарынан келип, кире беришти табыңыз. Кызмат жүрүп жатса, сыртын көрүңүз.",
+      "photo": "Тротуардан күмбөздөр менен мунаранын кыйгач көрүнүшүн тартыңыз.",
+      "tip": "Чиркөөнүн ичинде сүрөткө тартардан мурда сураңыз."
+    },
+    "ru": {
+      "history": "Собор относится к Бишкекской православной епархии. Купола, кресты и колокольня выделяются среди невысокой застройки Жибек-Жолу.",
+      "walk": "Подойдите по тротуару проспекта, найдите вход и при богослужении ограничьтесь внешним осмотром.",
+      "photo": "С тротуара выберите ракурс в три четверти на купола и колокольню.",
+      "tip": "Спросите разрешение на съёмку внутри."
+    }
+  },
+  "bishkek-central-mosque": {
+    "en": {
+      "history": "The Imam Sarakhsi mosque has an Ottoman-inspired composition of cascading domes and slim minarets. The open approach makes the symmetry easy to see.",
+      "walk": "Start on the public side of the forecourt and use only the entrance signed for visitors if you enter.",
+      "photo": "Step back along the edge of the forecourt to include the full height of the minarets.",
+      "tip": "Choose an exterior visit during busy prayer periods and respect dress and photography rules."
+    },
+    "ky": {
+      "history": "Имам Сарахси мечитинде Осмон үлгүсүндөгү баскычтуу күмбөздөр жана сымбаттуу мунаралар бар. Ачык аянттан симметрия жакшы көрүнөт.",
+      "walk": "Алдыңкы аянттын коомдук тарабынан баштаңыз. Ичке кирсеңиз, келүүчүлөр үчүн белгиленген эшикти колдонуңуз.",
+      "photo": "Мунараларды толук алуу үчүн аянттын чети боюнча артка чегиниңиз.",
+      "tip": "Намаз маалында сыртын көрүп, кийим жана сүрөт эрежелерин сактаңыз."
+    },
+    "ru": {
+      "history": "В мечети имени Имама Сарахси каскад куполов и тонкие минареты отсылают к османской архитектуре. С открытого подхода читается симметрия здания.",
+      "walk": "Начните с общедоступной площадки и пользуйтесь входом с указателем для посетителей.",
+      "photo": "Отойдите по краю площади, чтобы уместить минареты целиком.",
+      "tip": "Во время многолюдной молитвы осматривайте фасад и соблюдайте правила одежды и съёмки."
+    }
+  },
+  "karagach-grove": {
+    "en": {
+      "history": "The historic grove developed from a wooded tract into a recreational landscape with paths and ponds near the canal. Its long shaded routes differ from the smaller central parks.",
+      "walk": "Enter through a signed path and follow a short loop near the gate before exploring farther.",
+      "photo": "Frame a straight shaded stretch from the side of the path.",
+      "tip": "Keep the entry point pinned if you plan to take a taxi back."
+    },
+    "ky": {
+      "history": "Тарыхый токойчо канал жанындагы көлмөлөрү жана жолдору бар эс алуу аймагына айланган. Узун көлөкөлүү жолдору борбордук чакан парктардан айырмаланат.",
+      "walk": "Белгиленген жолдон кирип, алгач дарбазага жакын айлампаны басыңыз.",
+      "photo": "Жолдун четинен көлөкөлүү түз бөлүктү тартыңыз.",
+      "tip": "Такси менен кайтсаңыз, кире беришти картага сактаңыз."
+    },
+    "ru": {
+      "history": "Историческая роща выросла из лесного массива в рекреационную зону с дорожками и водоёмами у канала. Длинные тенистые аллеи отличают её от небольших центральных парков.",
+      "walk": "Войдите по обозначенной дорожке и сначала сделайте короткий круг у входа.",
+      "photo": "С края дорожки снимите прямой тенистый участок.",
+      "tip": "Сохраните точку входа для обратного такси."
+    }
+  },
+  "national-library": {
+    "en": {
+      "history": "The library bears the name of Kyrgyz poet Alykul Osmonov. Its formal civic entrance offers a contrast to the theatre façades along the same corridor.",
+      "walk": "Approach at 208 Abdrakhmanov Street and continue south toward the opera house after an exterior stop.",
+      "photo": "Frame the entrance from the public approach without blocking readers.",
+      "tip": "Ask the library about reader registration if you want to use the collections."
+    },
+    "ky": {
+      "history": "Китепкана кыргыз акыны Алыкул Осмоновдун атын алып жүрөт. Салтанаттуу кире бериш ошол көчөдөгү театр фасаддарынан айырмаланат.",
+      "walk": "Абдрахманов көчөсү 208ге келип, сыртынан көргөн соң түштүккө, опера театры тарапка барыңыз.",
+      "photo": "Окурмандарга жолтоо болбой, коомдук жолдон кире беришти тартыңыз.",
+      "tip": "Фонддорду колдонгуңуз келсе, окурман катары катталуу тууралуу сураңыз."
+    },
+    "ru": {
+      "history": "Библиотека носит имя кыргызского поэта Алыкула Осмонова. Парадный вход отличается от театральных фасадов на той же улице.",
+      "walk": "Подойдите к улице Абдрахманова, 208, и после осмотра продолжите на юг к опере.",
+      "photo": "Снимите вход с общедоступного подхода, не мешая читателям.",
+      "tip": "Для работы с фондами заранее узнайте порядок регистрации."
+    }
+  },
+  "alley-of-youth": {
+    "en": {
+      "history": "The alley forms a planted pedestrian connection beside the university quarter. Look for the rhythm of tree rows and the transition to busy surrounding streets.",
+      "walk": "Join the alley beside the university district and step out at Ryskulov Street for a short loop.",
+      "photo": "Use the central perspective from an edge bay where people can pass.",
+      "tip": "Combine this short walk with the philharmonic for a longer western-centre outing."
+    },
+    "ky": {
+      "history": "Аллея университет кварталы жанындагы жашыл жөө өтмөк. Катар бактардан кыймылдуу көчөлөргө өткөн жерлерди байкаңыз.",
+      "walk": "Университет кварталы тараптан аллеяга кирип, кыска айлампа үчүн Рыскулов көчөсүнө чыгыңыз.",
+      "photo": "Өткөндөргө жол берип, четтеги коопсуз жерден түз көрүнүштү тартыңыз.",
+      "tip": "Борбордун батышын кыдырууда аллеяны филармония менен айкалыштырыңыз."
+    },
+    "ru": {
+      "history": "Аллея образует зелёную пешеходную связь рядом с университетским кварталом. Обратите внимание на ритм деревьев и переход к оживлённым улицам.",
+      "walk": "Войдите со стороны университетского квартала и для короткого круга выйдите на улицу Рыскулова.",
+      "photo": "Снимите центральную перспективу с боковой площадки.",
+      "tip": "Совместите аллею с филармонией для более длинной прогулки по западной части центра."
+    }
+  },
+  "ala-too-cinema": {
+    "en": {
+      "history": "The cinema is a landmark of twentieth-century central Bishkek. The sculptural relief above the entrance is the most distinctive detail at pavement level.",
+      "walk": "Approach from the Chüy and Erkindik corner, look up at the entrance relief and continue north toward Oak Park.",
+      "photo": "Use an oblique view from the public pavement for the relief and entrance together.",
+      "tip": "For a screening, check the same-day programme and language at the cinema."
+    },
+    "ky": {
+      "history": "Кинотеатр Бишкектин XX кылымдагы борборунун белгиси. Кире бериштин үстүндөгү бедер тротуардан жакшы көрүнөт.",
+      "walk": "Чүй менен Эркиндиктин бурчунан келип, бедерди көргөндөн кийин түндүккө Эмен багына барыңыз.",
+      "photo": "Бедер менен кире беришти тротуардан кыйгач тартыңыз.",
+      "tip": "Тасма үчүн ошол күнкү афишаны жана тилин кинотеатрдан караңыз."
+    },
+    "ru": {
+      "history": "Кинотеатр — ориентир Бишкека XX века. Над входом с тротуара хорошо виден скульптурный рельеф.",
+      "walk": "Подойдите от угла Чуй и Эркиндика, осмотрите рельеф и продолжите на север к Дубовому парку.",
+      "photo": "Снимите рельеф и вход с тротуара под углом.",
+      "tip": "Для сеанса проверьте афишу на день визита и язык показа."
+    }
+  },
+  "bishkek-i-station": {
+    "en": {
+      "history": "Bishkek I is a separate western railway station with a modest historic station building. Compare its smaller scale with the forecourt at Bishkek II.",
+      "walk": "Arrive at the western station’s public forecourt. Use the address from your ticket for any onward trip.",
+      "photo": "Shoot the building frontage from the public approach while staying outside railway areas.",
+      "tip": "Match the Roman numeral on your ticket and map before leaving."
+    },
+    "ky": {
+      "history": "Бишкек I — батыштагы өзүнчө темир жол бекети жана чакан тарыхый имарат. Анын көлөмүн Бишкек II менен салыштырыңыз.",
+      "walk": "Батыш бекеттин коомдук аянтына келиңиз. Поездге барсаңыз, билеттеги даректи колдонуңуз.",
+      "photo": "Темир жол аймагына кирбей, коомдук өтмөктөн фасадды тартыңыз.",
+      "tip": "Жолго чыгарда билеттеги жана картадагы рим санын салыштырыңыз."
+    },
+    "ru": {
+      "history": "Бишкек I — отдельная западная станция с небольшим историческим вокзалом. Сравните его масштаб с Бишкек II.",
+      "walk": "Подъезжайте к общедоступной привокзальной площадке. Для поездки пользуйтесь адресом из билета.",
+      "photo": "Снимите фасад с общественного подхода, оставаясь вне железнодорожной зоны.",
+      "tip": "Сверьте номер станции в билете и карте перед отправлением."
+    }
+  },
+  "chon-kemin-valley": {
+    "en": {
+      "history": "The Chon-Kemin River shaped a long inhabited valley of pastures, villages and forested side slopes. The state nature park lies within the valley.",
+      "walk": "Use the Shabdan approach for a village-based outing, arrange your return and walk locally on a route agreed with your host.",
+      "photo": "From a public path, frame the meadows against the wooded slopes.",
+      "tip": "For a first visit choose a single village base rather than trying to cross the whole valley."
+    },
+    "ky": {
+      "history": "Чоң-Кемин дарыясы жайыты, айылдары жана токойлуу капталдары бар узун өрөөндү калыптандырган. Мамлекеттик парк өрөөндүн ичинде жайгашкан.",
+      "walk": "Айылдык сейил үчүн Шабдан тараптан келип, кайтууну уюштуруп, кожоюн менен сүйлөшкөн жолдо басыңыз.",
+      "photo": "Жалпы жолдон шалбааны токойлуу капталдардын фонунда тартыңыз.",
+      "tip": "Биринчи сапарда бүт өрөөндү кесип өтүүнүн ордуна бир айылды тандаңыз."
+    },
+    "ru": {
+      "history": "Река Чон-Кемин сформировала длинную обжитую долину с пастбищами, сёлами и лесными склонами. Внутри долины находится государственный природный парк.",
+      "walk": "Для первого визита подъезжайте через Шабдан, договоритесь об отъезде и выберите местный маршрут с хозяином гостевого дома.",
+      "photo": "С общедоступной дорожки снимите луга на фоне лесных склонов.",
+      "tip": "Выберите одно село как базу вместо поездки через всю долину."
+    }
+  },
+  "bishkek-botanical-garden": {
+    "en": {
+      "history": "The Academy’s botanical garden combines research collections with planted walks. Notice the labels, contrasts between collection beds and the structure of the tree plantings.",
+      "walk": "Start at the mapped public entrance and follow the paths around one or two collection areas.",
+      "photo": "Photograph labels and leaves from the path without touching specimens.",
+      "tip": "A slower visit focused on one collection works better than trying to cover the entire garden."
+    },
+    "ky": {
+      "history": "Академиянын ботаникалык багында изилдөө коллекциялары менен сейил жолдору айкалышат. Белгилерди жана ар башка көчөттөрдүн жайгашышын байкаңыз.",
+      "walk": "Картадагы коомдук кире бериштен баштап, бир же эки коллекциянын жолдорун айланыңыз.",
+      "photo": "Үлгүлөргө тийбей, жолдон жалбырактарды жана белгилерди тартыңыз.",
+      "tip": "Бүт бакты айланып чыккандан көрө бир коллекцияга убакыт бөлүңүз."
+    },
+    "ru": {
+      "history": "Ботанический сад Академии сочетает научные коллекции и прогулочные дорожки. Рассмотрите таблички, различия коллекционных участков и посадки деревьев.",
+      "walk": "Войдите через отмеченный на карте вход и обойдите один или два коллекционных участка по дорожкам.",
+      "photo": "Снимите листья и подписи с дорожки, не трогая растения.",
+      "tip": "Выделите время на одну коллекцию вместо спешного обхода всего сада."
+    }
+  },
+  "kyrgyzstan-azerbaijan-friendship-park": {
+    "en": {
+      "history": "The park opened as a symbol of Kyrgyzstan–Azerbaijan friendship. Its designed entrance and formal walks give the southern site a distinct civic character.",
+      "walk": "Approach from the Baitik Baatyr side, follow the main walk and return to the same pickup point.",
+      "photo": "Use a frontal frame of the entrance with the first stretch of the walk visible.",
+      "tip": "Allow travel time from the centre and plan a separate ride for the return."
+    },
+    "ky": {
+      "history": "Парк Кыргызстан менен Азербайжандын достугунун белгиси катары ачылган. Жасалгалуу кире бериш жана аллеялар түштүктөгү жайды өзгөчө кылат.",
+      "walk": "Байтик Баатыр тараптан кирип, негизги аллея менен басыңыз да, унаа күтчү жерге кайтыңыз.",
+      "photo": "Кире бериш менен аллеянын башын түз карап тартыңыз.",
+      "tip": "Борбордон жолго жана кайра унаага убакыт бөлүңүз."
+    },
+    "ru": {
+      "history": "Парк открылся как символ дружбы Кыргызстана и Азербайджана. Оформленный вход и парадные аллеи выделяют его среди парков южной части города.",
+      "walk": "Войдите со стороны Байтик Баатыра, пройдите по главной аллее и вернитесь к точке посадки.",
+      "photo": "Снимите вход прямо, включив начало аллеи.",
+      "tip": "Заложите время на дорогу из центра и обратный транспорт."
+    }
+  },
+  "fuchik-park": {
+    "en": {
+      "history": "Fučík Park belongs to the historic network of green spaces in western Bishkek. Its broad paths and mature plantings make it a neighbourhood walk away from the civic squares.",
+      "walk": "Start on Fuchik Street, walk one loop on the main paths and leave through the same entrance.",
+      "photo": "From the side of a path use the trees to frame the retreating walkway.",
+      "tip": "A short loop is practical if you also plan to visit Osh Bazaar."
+    },
+    "ky": {
+      "history": "Фучик паркы Батыш Бишкектеги тарыхый жашыл жайлардын катарына кирет. Кең жолдор жана чоң бактар борбордук аянттардан тышкары сейилге шарт түзөт.",
+      "walk": "Фучик көчөсүнөн кирип, негизги жолдор менен бир айланып, ошол эле кире бериштен чыгыңыз.",
+      "photo": "Жолдун четинен алыстаган аллеяны бактар менен алкакка алыңыз.",
+      "tip": "Ош базарына да бара турган болсоңуз, кыска айлампа жетиштүү."
+    },
+    "ru": {
+      "history": "Парк Фучика входит в историческую систему зелёных зон западного Бишкека. Широкие дорожки и взрослые деревья подходят для районной прогулки вдали от главных площадей.",
+      "walk": "Войдите с улицы Фучика, сделайте круг по основным дорожкам и вернитесь к входу.",
+      "photo": "С края дорожки обрамите уходящую аллею деревьями.",
+      "tip": "Короткий круг удобно совместить с поездкой на Ошский базар."
+    }
+  }
+}

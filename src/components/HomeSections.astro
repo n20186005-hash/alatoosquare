@@ -1,4 +1,6 @@
 ---
+import { places } from '../data/nearby';
+import { placeGuideLabels } from '../content/place-guide';
 import { attraction, imageSources, sources, contentUpdated } from '../data/site';
 import { content } from '../content';
 import { localizedPath, type Locale } from '../i18n';
@@ -11,6 +13,9 @@ const { locale } = Astro.props;
 const c = content[locale].home;
 const guardHref = localizedPath(locale, content[locale].articles.guard.slug);
 const transportHref = localizedPath(locale, content[locale].articles.transport.slug);
+const featuredSlugs = ['state-history-museum', 'oak-park', 'fine-arts-museum', 'opera-ballet-theatre', 'victory-square', 'osh-bazaar'];
+const featuredPlaces = featuredSlugs.map((slug) => places.find((place) => place.slug === slug)!);
+const nearbyGuide = placeGuideLabels[locale];
 const nearbyHref = localizedPath(locale, content[locale].articles.nearby.slug);
 const ratingLine = `${attraction.rating.value} / 5`;
 const ratingCountLine = `${attraction.rating.count.toLocaleString('en-US')}`;
@@ -299,6 +304,15 @@ const ratingCountLine = `${attraction.rating.count.toLocaleString('en-US')}`;
       </div>
     </div>
     <p class="mt-6 text-sm text-black/55">{c.nearby.note}</p>
+    <div class="mt-10 border-t border-black/10 pt-8">
+      <h3 class="display text-3xl font-bold">{nearbyGuide.homeHeading}</h3>
+      <ul class="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+        {featuredPlaces.map((place) => (
+          <li><a class="card-stone block h-full rounded-2xl px-4 py-3 font-bold underline underline-offset-4" href={localizedPath(locale, 'places/' + place.slug)}>{place.name[locale]}</a></li>
+        ))}
+      </ul>
+      <a href={nearbyHref + '#places'} class="mt-5 inline-block font-bold text-[var(--red)] underline underline-offset-4">{nearbyGuide.directory}</a>
+    </div>
   </div>
 </section>
 
