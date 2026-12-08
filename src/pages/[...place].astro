@@ -1,0 +1,98 @@
+---
+import ArticleLayout from '../layouts/ArticleLayout.astro';
+import { content } from '../content';
+import { guideCopy, type GuideCopy } from '../content/nearby';
+import { places, visitorFacts, type Place } from '../data/nearby';
+import { attraction } from '../data/site';
+import { locales, localizedPath, type Locale } from '../i18n';
+
+export const prerender = true;
+
+export function getStaticPaths() {
+  return locales.flatMap((locale) => places.map((record) => ({
+    params: { place: localizedPath(locale, 'places/' + record.slug).slice(1, -1) },
+    props: { record, locale },
+  })));
+}
+
+interface Props { record: Place; locale: Locale }
+const { record, locale } = Astro.props;
+const copy = guideCopy[locale];
+const name = record.name[locale];
+const intro = record.intro[locale];
+const zone = record.zone as keyof GuideCopy['zones'];
+const kind = record.kind as keyof GuideCopy['kinds'];
+const facts = visitorFacts[record.slug];
+const location = zone === 'chuy' ? 'Chüy Region, Kyrgyzstan' : 'Bishkek, Kyrgyzstan';
+const target = [name, facts?.address?.[locale], location].filter(Boolean).join(', ');
+const map = 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(target);
+const directions = 'https://www.google.com/maps/dir/?api=1&origin=' +
+  encodeURIComponent(`${attraction.geo.latitude},${attraction.geo.longitude}`) + '&destination=' + encodeURIComponent(target);
+const nearby = localizedPath(locale, content[locale].articles.nearby.slug);
+const duration = record.minutes + ' ' + copy.minutes;
+const site = Astro.site?.origin ?? 'https://alatoosquare.com';
+const place = {
+  '@context': 'https://schema.org',
+  '@type': 'TouristAttraction',
+  '@id': site + '/places/' + record.slug + '/#place',
+  name,
+  description: intro,
+  image: new URL(record.image, site).href,
+  hasMap: map,
+  address: {
+    '@type': 'PostalAddress',
+    ...(zone === 'chuy' ? { addressRegion: copy.zones[zone] } : { addressLocality: content[locale].home.breadcrumb.city }),
+    ...(facts?.address ? { streetAddress: facts.address[locale] } : {}),
+    addressCountry: 'KG',
+  },
+};
+const article = {
+  slug: 'places/' + record.slug,
+  title: name + ' · ' + copy.zones[zone],
+  description: intro.split(/(?<=[.!?])\s/)[0],
+  h1: name,
+  lead: copy.kinds[kind] + ' · ' + copy.zones[zone] + ' · ' + duration,
+  sections: [
+    { heading: copy.standout, paragraphs: [intro] },
+    { heading: copy.access, paragraphs: [copy.transit[zone]] },
+  ],
+  faqTitle: copy.faq,
+  faq: [
+    { q: copy.when, a: duration },
+    { q: copy.where, a: copy.transit[zone] },
+    { q: copy.ticket, a: copy.ticketing[kind] },
+    { q: copy.standout, a: intro },
+  ],
+};
+---
+<ArticleLayout {locale} {article} {place} heroImage={record.image} heroAlt={name} updated="2026-12-08">
+  <a slot="hero-extra" href={map} class="mt-6 inline-block font-bold text-[#e6b95f] underline underline-offset-4">{content[locale].home.labels.openMap}</a>
+  <section slot="before-sections">
+    <h2 class="display text-3xl font-bold md:text-4xl">{copy.facts}</h2>
+    <dl class="mt-5 divide-y divide-black/15 border-y border-black/15">
+      <div class="grid grid-cols-2 gap-3 py-3"><dt>{copy.area}</dt><dd>{copy.zones[zone]}</dd></div>
+      <div class="grid grid-cols-2 gap-3 py-3"><dt>{copy.kind}</dt><dd>{copy.kinds[kind]}</dd></div>
+      <div class="grid grid-cols-2 gap-3 py-3"><dt>{copy.duration}</dt><dd>{duration}</dd></div>
+      {facts?.address && <div class="grid grid-cols-2 gap-3 py-3"><dt>{copy.address}</dt><dd>{facts.address[locale]}</dd></div>}
+      {facts?.organization && <div class="grid grid-cols-2 gap-3 py-3"><dt>{copy.management}</dt><dd><a class="underline" href={facts.organizationSource ?? record.source}>{facts.organization[locale]}</a></dd></div>}
+      {facts?.rating && <div class="grid grid-cols-2 gap-3 py-3"><dt>{copy.rating}</dt><dd><a class="underline" href={facts.rating.source}>Yandex Maps · {facts.rating.value.toFixed(1)}/5 ({facts.rating.count}) · {facts.rating.date}</a></dd></div>}
+    </dl>
+  </section>
+  <section slot="after-sections">
+    <h2 class="display text-3xl font-bold md:text-4xl">{copy.route}</h2>
+    <ol class="mt-4 list-decimal space-y-3 pl-6 text-lg text-black/75">
+      <li><a class="underline" href={directions}>{copy.first}</a></li>
+      <li>{copy.transit[zone]}</li>
+      <li>{copy.ticketing[kind]}</li>
+    </ol>
+    <ul class="mt-5 flex flex-wrap gap-x-6 gap-y-2 font-bold">
+      <li><a class="underline" href={map}>{copy.reviews}</a></li>
+      <li><a class="underline" href={record.source}>{copy.details}</a></li>
+      <li><a class="underline" href={nearby}>{copy.fullGuide}</a></li>
+    </ul>
+    <figure class="mt-8">
+      <img src={record.image} alt={name} class="max-h-[540px] w-full rounded-3xl object-contain" loading="lazy" decoding="async" />
+      <figcaption class="mt-2 text-sm"><a class="underline" href={record.photo}>{copy.photo} · Wikimedia Commons</a></figcaption>
+    </figure>
+  </section>
+</ArticleLayout>

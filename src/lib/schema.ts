@@ -101,6 +101,9 @@ export function articleSchema(
   locale: Locale,
   site: string,
   article: ArticleContent,
+  image = imageSources[0].src as string,
+  aboutId = `${site}/#attraction`,
+  modified = contentUpdated,
 ): Record<string, unknown> {
   const url = pageUrl(site, locale, article.slug);
   return {
@@ -110,8 +113,8 @@ export function articleSchema(
     headline: article.h1,
     description: article.description,
     inLanguage: localeMeta[locale].htmlLang,
-    dateModified: contentUpdated,
-    image: [absUrl(site, imageSources[0].src)],
+    dateModified: modified,
+    image: [absUrl(site, image)],
     author: {
       '@type': 'Organization',
       name: SITE_NAME[locale],
@@ -128,7 +131,7 @@ export function articleSchema(
       '@id': url,
     },
     about: {
-      '@id': `${site}/#attraction`,
+      '@id': aboutId,
     },
   };
 }

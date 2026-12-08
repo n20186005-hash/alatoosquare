@@ -1,0 +1,610 @@
+[
+  {
+    "slug": "state-history-museum",
+    "kind": "museum",
+    "zone": "central",
+    "minutes": "75–120",
+    "name": {
+      "en": "Kyrgyz State Historical Museum",
+      "ky": "Кыргыз мамлекеттик тарых музейи",
+      "ru": "Национальный исторический музей Кыргызстана"
+    },
+    "intro": {
+      "en": "From the square, enter the museum to connect the outdoor monuments with Kyrgyz history. Start with the archaeological collections and leave time for the ethnographic displays and traditional objects.",
+      "ky": "Аянттан музейге кирип, сырттагы эстеликтерди Кыргызстандын тарыхы менен байланыштырыңыз. Сапарды археологиялык коллекциядан баштап, этнографиялык экспозицияга жана салттуу буюмдарга убакыт калтырыңыз.",
+      "ru": "Зайдите в музей с площади, чтобы связать увиденные снаружи памятники с историей Кыргызстана. Начните с археологических коллекций и оставьте время на этнографию и предметы традиционного быта."
+    },
+    "image": "/images/state-history-museum.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Kyrgyz_State_Historical_Museum,_Ala_Too_Square,_Bishkek,_Kyrgyzstan.jpg",
+    "source": "https://historymuseum.kg/"
+  },
+  {
+    "slug": "osh-bazaar",
+    "kind": "market",
+    "zone": "west",
+    "minutes": "60–120",
+    "name": {
+      "en": "Osh Bazaar",
+      "ky": "Ош базары",
+      "ru": "Ошский базар"
+    },
+    "intro": {
+      "en": "Start with the food stalls: compare dried fruit, spices and kurut, then look for felt goods beyond the produce aisles. Ask before photographing vendors and bring small notes for snacks.",
+      "ky": "Адегенде азык-түлүк катарында как, татымал жана курутту карап, андан кийин кийиз буюмдарын издеңиз. Сатуучуларды сүрөткө тартуудан мурда уруксат сурап, жеңил тамакка майда акча алыңыз.",
+      "ru": "Начните с продуктовых рядов: присмотритесь к сухофруктам, специям и куруту, затем поищите войлочные изделия. Перед съёмкой продавцов спросите разрешения, а для перекуса возьмите мелкие купюры."
+    },
+    "image": "/images/nearby/osh-bazaar.webp",
+    "photo": "https://commons.wikimedia.org/wiki/File:Osh_bazaar_Bishkek.jpg",
+    "source": "https://www.visitkyrgyzstan.org/things-to-do-bishkek/"
+  },
+  {
+    "slug": "dordoy-bazaar",
+    "kind": "market",
+    "zone": "north",
+    "minutes": "60–120",
+    "name": {
+      "en": "Dordoy Bazaar",
+      "ky": "Дордой базары",
+      "ru": "Рынок Дордой"
+    },
+    "intro": {
+      "en": "The container aisles make Dordoy a destination for wholesale clothing and household goods. Pick a category before you enter, note your entrance on the map and ask whether a stall sells single items.",
+      "ky": "Контейнер катарлары Дордойду кийим-кече жана үй буюмдарынын дүң соода жайына айлантат. Кирерде товар түрүн тандап, кире беришти картада белгилеп, товар дааналап сатылабы деп сураңыз.",
+      "ru": "Ряды контейнеров Дордоя специализируются на оптовой торговле одеждой и товарами для дома. Выберите нужную категорию, отметьте вход на карте и уточняйте, продают ли товар поштучно."
+    },
+    "image": "/images/nearby/dordoy-bazaar.webp",
+    "photo": "https://commons.wikimedia.org/wiki/File:Center_of_the_dordoy.jpg",
+    "source": "https://commons.wikimedia.org/wiki/Category:Dordoy_Bazaar"
+  },
+  {
+    "slug": "panfilov-park",
+    "kind": "park",
+    "zone": "central",
+    "minutes": "30–60",
+    "name": {
+      "en": "Panfilov Park",
+      "ky": "Панфилов паркы",
+      "ru": "Парк Панфилова"
+    },
+    "intro": {
+      "en": "Use the park for a break between the history museum and Old Square. Walk the shaded paths first and leave time for the amusement rides if travelling with children.",
+      "ky": "Тарых музейи менен Эски аянттын ортосунда ушул паркта эс алыңыз. Адегенде көлөкөлүү жолдор менен басып, балдар менен келсеңиз, аттракциондорго убакыт калтырыңыз.",
+      "ru": "Сделайте здесь паузу между Историческим музеем и Старой площадью. Сначала пройдите по тенистым дорожкам, а затем выделите время на аттракционы, если вы с детьми."
+    },
+    "image": "/images/nearby/panfilov-park.webp",
+    "photo": "https://commons.wikimedia.org/wiki/File:Bishkek-kyrgyzstan-panfilov_park.jpg",
+    "source": "https://ilovekg.com/en/routes/citytour/"
+  },
+  {
+    "slug": "victory-square",
+    "kind": "square",
+    "zone": "east",
+    "minutes": "20–35",
+    "name": {
+      "en": "Victory Square",
+      "ky": "Жеңиш аянты",
+      "ru": "Площадь Победы"
+    },
+    "intro": {
+      "en": "Walk around the memorial to see how the curved supports evoke a yurt frame. Then approach the eternal flame on the paved plaza and leave the ceremonial space clear.",
+      "ky": "Мемориалды айланып, ийилген тирөөчтөр боз үйдүн түзүлүшүн кандай элестетерин караңыз. Анан төшөлгөн аянт аркылуу Өчпөс отко жакындап, азем өтчү жерди бош калтырыңыз.",
+      "ru": "Обойдите мемориал, чтобы увидеть, как изогнутые опоры напоминают каркас юрты. Затем подойдите к Вечному огню по мощёной площади и оставьте свободным пространство для церемоний."
+    },
+    "image": "/images/nearby/victory-square.webp",
+    "photo": "https://commons.wikimedia.org/wiki/File:Victory_Square%2C_Bishkek_01.jpg",
+    "source": "https://ilovekg.com/en/routes/citytour/"
+  },
+  {
+    "slug": "erkindik-boulevard",
+    "kind": "park",
+    "zone": "central",
+    "minutes": "25–60",
+    "name": {
+      "en": "Erkindik Boulevard",
+      "ky": "Эркиндик бульвары",
+      "ru": "Бульвар Эркиндик"
+    },
+    "intro": {
+      "en": "From Chüy Avenue, follow the tree-lined promenade south. Turn back at a cross street for a short stroll or continue toward Bishkek II railway station for a longer walk.",
+      "ky": "Чүй проспектисинен бак-дарактуу бульвар менен түштүккө басыңыз. Кыска сейил үчүн кесилиштен кайтыңыз же жолду Бишкек II темир жол бекетине чейин улантыңыз.",
+      "ru": "От проспекта Чуй идите на юг по аллее под деревьями. Для короткой прогулки развернитесь на перекрёстке, а если есть время, продолжайте до вокзала Бишкек II."
+    },
+    "image": "/images/nearby/erkindik-boulevard.webp",
+    "photo": "https://commons.wikimedia.org/wiki/File:Bishkek_03-2016_img13_Freedom_Boulevard.jpg",
+    "source": "https://www.bishkek.gov.kg/ru/post/22593"
+  },
+  {
+    "slug": "old-square",
+    "kind": "square",
+    "zone": "central",
+    "minutes": "15–30",
+    "name": {
+      "en": "Old Square",
+      "ky": "Эски аянт",
+      "ru": "Старая площадь"
+    },
+    "intro": {
+      "en": "View the long, columned facade from across the open square. The contrast with the newer ceremonial space at Ala-Too makes this a worthwhile stop on the way to Panfilov Park.",
+      "ky": "Ачык аянттын аркы тарабынан мамычалуу узун маңдайкы бетти караңыз. Ала-Тоодогу кийинки мезгилдин салтанат аянты менен айырмасын Панфилов паркына баратып байкоого болот.",
+      "ru": "Посмотрите на длинный фасад с колоннами с противоположной стороны площади. Его удобно сравнить с более поздним ансамблем Ала-Тоо по дороге в парк Панфилова."
+    },
+    "image": "/images/nearby/old-square.webp",
+    "photo": "https://commons.wikimedia.org/wiki/File:Old_Square_Facade_2018_%28cropped%29.jpg",
+    "source": "https://ilovekg.com/en/routes/citytour/"
+  },
+  {
+    "slug": "national-philharmonic",
+    "kind": "theatre",
+    "zone": "west",
+    "minutes": "20–40",
+    "name": {
+      "en": "Toktogul Satylganov Kyrgyz National Philharmonic",
+      "ky": "Токтогул Сатылганов атындагы Кыргыз улуттук филармониясы",
+      "ru": "Кыргызская национальная филармония имени Токтогула Сатылганова"
+    },
+    "intro": {
+      "en": "Start on the forecourt to see the relationship between the concert hall and the epic-themed sculpture ensemble. Look up the performance programme before making the visit an evening outing.",
+      "ky": "Концерт залы менен эпоско арналган айкелдер ансамблин чогуу көрүү үчүн алдындагы аянттан баштаңыз. Кечки сапарды пландаарда концерттердин программасын караңыз.",
+      "ru": "Начните с площади перед зданием, чтобы увидеть концертный зал и скульптурный ансамбль на тему эпоса. Для вечернего визита заранее посмотрите афишу."
+    },
+    "image": "/images/nearby/national-philharmonic.webp",
+    "photo": "https://commons.wikimedia.org/wiki/File:Philharmonic%2C_Bishkek_01.jpg",
+    "source": "https://www.auca.kg/en/entertainment/"
+  },
+  {
+    "slug": "opera-ballet-theatre",
+    "kind": "theatre",
+    "zone": "east",
+    "minutes": "20–40",
+    "name": {
+      "en": "Abdylas Maldybaev Opera and Ballet Theatre",
+      "ky": "Абдылас Малдыбаев атындагы опера жана балет театры",
+      "ru": "Театр оперы и балета имени Абдыласа Малдыбаева"
+    },
+    "intro": {
+      "en": "Take in the colonnade from the front before crossing to the fine arts museum. For a performance, choose a specific date and check the programme, ticket office and entry time.",
+      "ky": "Мамычалуу маңдайкы бетти алдынан карап, андан кийин көркөм өнөр музейине өтүңүз. Спектаклге баруу үчүн күндү тандап, афишаны, кассаны жана кирүү убактысын караңыз.",
+      "ru": "Осмотрите колоннаду с площади перед театром, затем перейдите к музею изобразительных искусств. Для спектакля выберите дату и проверьте афишу, кассу и время входа."
+    },
+    "image": "/images/nearby/opera-ballet-theatre.webp",
+    "photo": "https://commons.wikimedia.org/wiki/File:Kyrgyz_Opera_and_Ballet_Theatre%2C_Bishkek.jpg",
+    "source": "https://www.auca.kg/en/entertainment/"
+  },
+  {
+    "slug": "fine-arts-museum",
+    "kind": "museum",
+    "zone": "east",
+    "minutes": "60–90",
+    "name": {
+      "en": "Gapar Aitiev National Museum of Fine Arts",
+      "ky": "Гапар Айтиев атындагы Кыргыз улуттук көркөм сүрөт өнөр музейи",
+      "ru": "Кыргызский национальный музей изобразительных искусств имени Гапара Айтиева"
+    },
+    "intro": {
+      "en": "Set aside an hour for Kyrgyz painting, sculpture and decorative arts. Pick one gallery to explore closely before walking to the opera house or Victory Square.",
+      "ky": "Кыргыз живописи, айкелдери жана жасалга өнөрү үчүн бир саат бөлүңүз. Опера театрына же Жеңиш аянтына өтөрдөн мурда бир залды шашпай көрүңүз.",
+      "ru": "Выделите час на кыргызскую живопись, скульптуру и декоративное искусство. Подробно осмотрите один зал, прежде чем идти к Оперному театру или на площадь Победы."
+    },
+    "image": "/images/nearby/fine-arts-museum.webp",
+    "photo": "https://commons.wikimedia.org/wiki/File:B%C3%BCb%C3%BCsara-Beyshenalieva_%D0%91%D1%8E%D0%B1%D1%8E%D1%81%D0%B0%D1%80%D0%B0-%D0%91%D0%B5%D0%B9%D1%88%D0%B5%D0%BD%D0%B0%D0%BB%D0%B8%D0%B5%D0%B2%D0%B0_1957_Usubaliev-Altymysh_%D0%A3%D1%81%D1%83%D0%B1%D0%B0%D0%BB%D0%B8%D0%B5%D0%B2-%D0%90%D0%BB%D1%82%D1%8B%D0%BC%D1%8B%D1%88_inBishkek-MuseumKunstGaparAitiev_20240411.jpg",
+    "source": "https://www.artmuseum.kg/"
+  },
+  {
+    "slug": "oak-park",
+    "kind": "park",
+    "zone": "central",
+    "minutes": "25–45",
+    "name": {
+      "en": "Oak Park",
+      "ky": "Эмен багы",
+      "ru": "Дубовый парк"
+    },
+    "intro": {
+      "en": "Follow the shaded paths between the open-air sculptures. Try viewing the bronzes from the side as well as from the path, then continue toward the fine arts museum.",
+      "ky": "Ачык асмандагы айкелдердин арасындагы көлөкөлүү жолдор менен басыңыз. Коло айкелдерди капталынан да карап, андан соң көркөм өнөр музейине өтүңүз.",
+      "ru": "Пройдите по тенистым дорожкам между скульптурами под открытым небом. Посмотрите на бронзовые работы сбоку и продолжите путь к музею изобразительных искусств."
+    },
+    "image": "/images/nearby/oak-park.webp",
+    "photo": "https://commons.wikimedia.org/wiki/File:Oak_Park_in_Bishkek.jpg",
+    "source": "https://ilovekg.com/en/routes/citytour/"
+  },
+  {
+    "slug": "frunze-museum",
+    "kind": "museum",
+    "zone": "central",
+    "minutes": "40–70",
+    "name": {
+      "en": "Mikhail Frunze House Museum",
+      "ky": "Михаил Фрунзенин үй-музейи",
+      "ru": "Дом-музей Михаила Фрунзе"
+    },
+    "intro": {
+      "en": "Start with the small furnished house preserved inside the museum building. Then use the upstairs exhibitions to place its domestic rooms in the wider history of Frunze and the city.",
+      "ky": "Музей имаратынын ичинде сакталып калган эмеректүү чакан үйдөн баштаңыз. Андан соң үстүңкү кабаттагы экспозициялардан Фрунзенин жана шаардын тарыхын караңыз.",
+      "ru": "Начните с обставленного небольшого дома, который сохранили внутри музейного здания. Затем поднимитесь к экспозиции, чтобы связать бытовые комнаты с историей Фрунзе и города."
+    },
+    "image": "/images/nearby/frunze-museum.webp",
+    "photo": "https://commons.wikimedia.org/wiki/File:%D0%91%D0%B8%D1%88%D0%BA%D0%B5%D0%BA._%D0%94%D0%BE%D0%BC-%D0%BC%D1%83%D0%B7%D0%B5%D0%B9_%D0%9C._%D0%92._%D0%A4%D1%80%D1%83%D0%BD%D0%B7%D0%B5.jpg",
+    "source": "https://www.auca.kg/en/entertainment/"
+  },
+  {
+    "slug": "kyrgyz-state-circus",
+    "kind": "theatre",
+    "zone": "east",
+    "minutes": "15–30",
+    "name": {
+      "en": "Kyrgyz State Circus",
+      "ky": "Кыргыз мамлекеттик цирки",
+      "ru": "Кыргызский государственный цирк"
+    },
+    "intro": {
+      "en": "Look back from the open approach to see the full circular roof of the circus. For an indoor visit, pick a scheduled performance and leave time to find the correct entrance.",
+      "ky": "Цирктин тегерек чатырын толук көрүү үчүн алдындагы ачык жерден караңыз. Ичкери кирүү үчүн афишадан көрсөтүүнү тандап, кире беришин табууга убакыт калтырыңыз.",
+      "ru": "Отойдите на открытую площадку, чтобы увидеть круглую крышу цирка целиком. Для посещения зала выберите представление по афише и оставьте время на поиск входа."
+    },
+    "image": "/images/nearby/kyrgyz-state-circus.webp",
+    "photo": "https://commons.wikimedia.org/wiki/File:Kyrgyz_State_Circus_in_Bishkek.jpg",
+    "source": "https://commons.wikimedia.org/wiki/Category:Kyrgyz_State_Circus"
+  },
+  {
+    "slug": "russian-drama-theatre",
+    "kind": "theatre",
+    "zone": "east",
+    "minutes": "15–30",
+    "name": {
+      "en": "Chingiz Aitmatov Russian Drama Theatre",
+      "ky": "Чыңгыз Айтматов атындагы орус драма театры",
+      "ru": "Русский театр драмы имени Чингиза Айтматова"
+    },
+    "intro": {
+      "en": "Pair an exterior stop with a walk through Oak Park. If you are staying for a show, use the theatre schedule to pick the date and check the performance language when booking.",
+      "ky": "Имаратты сыртынан көрүүнү Эмен багындагы сейил менен кошуңуз. Спектаклге калсаңыз, театрдын афишасынан күндү тандап, билет алууда спектаклдин тилин караңыз.",
+      "ru": "Совместите осмотр фасада с прогулкой по Дубовому парку. Для спектакля выберите день по афише театра и уточните язык постановки при покупке билета."
+    },
+    "image": "/images/nearby/russian-drama-theatre.webp",
+    "photo": "https://commons.wikimedia.org/wiki/File:Gnrtd_fasad_2024_09.jpg",
+    "source": "https://rusteatr.kg/"
+  },
+  {
+    "slug": "bishkek-ii-station",
+    "kind": "station",
+    "zone": "central",
+    "minutes": "15–25",
+    "name": {
+      "en": "Bishkek II Railway Station",
+      "ky": "Бишкек II темир жол бекети",
+      "ru": "Вокзал Бишкек II"
+    },
+    "intro": {
+      "en": "Walk south along Erkindik to end at the station forecourt. Frame the station from the public approach and allow extra time for ticketing if this is also your departure point.",
+      "ky": "Эркиндик бульвары менен түштүккө басып, бекет алдындагы аянтка жетиңиз. Бекетти жалпы өтмөктөн сүрөткө тартып, поездге түшсөңүз, билетке кошумча убакыт бөлүңүз.",
+      "ru": "Пройдите по Эркиндику на юг до привокзальной площади. Снимайте здание с общедоступного подхода и оставьте время на билет, если отсюда отправляется ваш поезд."
+    },
+    "image": "/images/nearby/bishkek-ii-station.webp",
+    "photo": "https://commons.wikimedia.org/wiki/File:%D0%91%D0%B8%D1%88%D0%BA%D0%B5%D0%BA-2_%D1%81%D0%B2%D0%B5%D1%80%D1%85%D1%83_%281%29.jpg",
+    "source": "https://railway.kg/"
+  },
+  {
+    "slug": "bishkek-city-hall",
+    "kind": "square",
+    "zone": "west",
+    "minutes": "15–25",
+    "name": {
+      "en": "Bishkek City Hall",
+      "ky": "Бишкек мэриясы",
+      "ru": "Мэрия Бишкека"
+    },
+    "intro": {
+      "en": "Use the public pavement on Chüy Avenue for a short look at the municipal facade, then continue west toward the philharmonic. Give the building entrance space during business hours.",
+      "ky": "Чүй проспектисиндеги тротуардан мэриянын маңдайкы бетин карап, андан соң филармонияга карай батышка басыңыз. Иш убактысында имаратка кирчү жолду тоспоңуз.",
+      "ru": "Осмотрите фасад мэрии с общедоступного тротуара проспекта Чуй, затем продолжите на запад к филармонии. В рабочее время оставляйте проход к главному входу свободным."
+    },
+    "image": "/images/nearby/bishkek-city-hall.webp",
+    "photo": "https://commons.wikimedia.org/wiki/File:%D0%91%D0%B8%D1%88%D0%BA%D0%B5%D0%BA%2C_%D0%BC%D1%8D%D1%80%D0%B8%D1%8F.jpg",
+    "source": "https://www.bishkek.gov.kg/"
+  },
+  {
+    "slug": "ala-archa-national-park",
+    "kind": "nature",
+    "zone": "chuy",
+    "minutes": "150–300",
+    "name": {
+      "en": "Ala-Archa National Park",
+      "ky": "Ала-Арча улуттук жаратылыш паркы",
+      "ru": "Национальный парк Ала-Арча"
+    },
+    "intro": {
+      "en": "Choose the riverside valley walk for a first visit. Set your turn-back point before leaving the trailhead and save the uphill trek toward Ak-Sai for a longer day with suitable conditions.",
+      "ky": "Биринчи сапарда дарыя боюндагы өрөөн жолун тандаңыз. Сокмокко чыгаарда кайрылчу жерди белгилеп, Ак-Сайга көтөрүлүүнү шарты ылайыктуу узагыраак күнгө калтырыңыз.",
+      "ru": "Для первого визита выберите прогулку по долине вдоль реки. Наметьте точку разворота перед выходом, а подъём к Ак-Саю оставьте на более длинный день с подходящими условиями."
+    },
+    "image": "/images/nearby/ala-archa-national-park.webp",
+    "photo": "https://commons.wikimedia.org/wiki/File:%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0%2C_%D0%B3%D0%BE%D1%80%D0%B0.jpg",
+    "source": "https://www.visitkyrgyzstan.org/things-to-do-bishkek/"
+  },
+  {
+    "slug": "burana-tower",
+    "kind": "museum",
+    "zone": "chuy",
+    "minutes": "60–100",
+    "name": {
+      "en": "Burana Tower",
+      "ky": "Бурана мунарасы",
+      "ru": "Башня Бурана"
+    },
+    "intro": {
+      "en": "Visit the minaret and the stone balbal figures as part of the same archaeological stop near Tokmok. Walk the grounds first for context, then decide at the entrance whether to climb the tower.",
+      "ky": "Токмокко жакын археологиялык жайда мунараны жана таш балбалдарды бир сапарда көрүңүз. Адегенде аймакты жөө кыдырып, андан соң мунарага чыгуу маселесин кире бериште чечиңиз.",
+      "ru": "У Токмока осмотрите минарет и каменные балбалы за один визит. Сначала обойдите территорию, затем у входа решите, подниматься ли на башню."
+    },
+    "image": "/images/nearby/burana-tower.webp",
+    "photo": "https://commons.wikimedia.org/wiki/File:Kyrgyzstan_Burana_tower.jpg",
+    "source": "https://whc.unesco.org/en/list/1442/"
+  },
+  {
+    "slug": "issyk-ata-gorge",
+    "kind": "nature",
+    "zone": "chuy",
+    "minutes": "120–240",
+    "name": {
+      "en": "Issyk-Ata Gorge",
+      "ky": "Ысык-Ата капчыгайы",
+      "ru": "Ущелье Иссык-Ата"
+    },
+    "intro": {
+      "en": "Use the resort area as your valley landmark and plan the waterfall as a walking stop. Keep time for the return and photograph from the bank in the photo rather than entering fast water.",
+      "ky": "Өрөөндө курорт аймагын багыт катары алып, шаркыратмага жөө барууну пландаңыз. Кайтууга убакыт калтырып, агын сууга кирбей, жээктен сүрөткө тартыңыз.",
+      "ru": "Ориентируйтесь в долине по курортной зоне и запланируйте пеший выход к водопаду. Оставьте время на обратный путь и снимайте с берега, избегая быстрого течения."
+    },
+    "image": "/images/nearby/issyk-ata-gorge.webp",
+    "photo": "https://commons.wikimedia.org/wiki/File:Ysyk_Ata_waterfall_view_from_the_river%2C_Ysyk_Ata_Gorge%2C_Kyrgyzstan.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Ysyk_Ata_waterfall_view_from_the_river,_Ysyk_Ata_Gorge,_Kyrgyzstan.jpg"
+  },
+  {
+    "slug": "kegeti-gorge",
+    "kind": "nature",
+    "zone": "chuy",
+    "minutes": "90–180",
+    "name": {
+      "en": "Kegeti Gorge",
+      "ky": "Кегети капчыгайы",
+      "ru": "Ущелье Кегеты"
+    },
+    "intro": {
+      "en": "Make the lower gorge the goal for a short visit. Park only where the road allows and use clearings for valley views. Set a turnaround before committing to any longer ascent.",
+      "ky": "Кыска сапар үчүн капчыгайдын төмөнкү бөлүгүн тандаңыз. Унааны жол уруксат берген жерге коюп, өрөөндү ачык жерлерден караңыз. Узун көтөрүлүүгө киришерден мурда кайрылчу чекитти белгилеңиз.",
+      "ru": "Для короткой поездки выберите нижнюю часть ущелья. Оставьте машину там, где это допускает дорога, и смотрите на долину с открытых площадок. Определите точку разворота перед долгим подъёмом."
+    },
+    "image": "/images/nearby/kegeti-gorge.webp",
+    "photo": "https://commons.wikimedia.org/wiki/File:Kegeti_george.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Kegeti_george.jpg"
+  },
+  {
+    "slug": "ata-beyit",
+    "kind": "square",
+    "zone": "chuy",
+    "minutes": "45–80",
+    "name": {
+      "en": "Ata-Beyit Memorial Complex",
+      "ky": "Ата-Бейит мемориалдык комплекси",
+      "ru": "Мемориальный комплекс Ата-Бейит"
+    },
+    "intro": {
+      "en": "Allow time to read the inscriptions for the victims of repression and visit Chingiz Aitmatov's grave. Walk quietly between the memorials and keep ceremonies clear.",
+      "ky": "Репрессия курмандыктарына арналган жазууларды окууга жана Чыңгыз Айтматовдун мүрзөсүнө барууга убакыт бөлүңүз. Эстеликтердин арасында тынч басып, азем өтчү жерди бош калтырыңыз.",
+      "ru": "Выделите время, чтобы прочесть надписи в память о жертвах репрессий и посетить могилу Чингиза Айтматова. Соблюдайте тишину и оставляйте свободным место для церемоний."
+    },
+    "image": "/images/nearby/ata-beyit.webp",
+    "photo": "https://commons.wikimedia.org/wiki/File:Ata-Beyit_Memorial_near_Bishkek_03-2016_img01.jpg",
+    "source": "https://commons.wikimedia.org/wiki/Category:Ata_Beyit"
+  },
+  {
+    "slug": "resurrection-cathedral",
+    "kind": "worship",
+    "zone": "east",
+    "minutes": "15–35",
+    "name": {
+      "en": "Holy Resurrection Cathedral",
+      "ky": "Ыйык Тирилүү собору",
+      "ru": "Свято-Воскресенский собор"
+    },
+    "intro": {
+      "en": "Look first at the blue roofs and the bell tower from the street. If going inside, dress for a place of worship, keep voices low and ask before taking photos.",
+      "ky": "Адегенде көчөдөн көк чатырларды жана коңгуроо мунарасын караңыз. Ичкери кирсеңиз, сыйынуучу жайга ылайык кийинип, акырын сүйлөп, сүрөткө тартууга уруксат сураңыз.",
+      "ru": "С улицы осмотрите синие кровли и колокольню. Для входа оденьтесь соответственно храму, говорите тихо и спросите разрешения на съёмку."
+    },
+    "image": "/images/nearby/resurrection-cathedral.webp",
+    "photo": "https://commons.wikimedia.org/wiki/File:Katedr%C3%A1ln%C3%AD_kostel_svat%C3%A9ho_Vzk%C5%99%C3%AD%C5%A1en%C3%AD%2C_Bi%C5%A1kek.jpg",
+    "source": "https://commons.wikimedia.org/wiki/Category:Church_of_the_Resurrection_of_Christ_(Bishkek)"
+  },
+  {
+    "slug": "bishkek-central-mosque",
+    "kind": "worship",
+    "zone": "east",
+    "minutes": "20–40",
+    "name": {
+      "en": "Imam Sarakhsi Central Mosque",
+      "ky": "Имам Сарахси атындагы борбордук мечит",
+      "ru": "Центральная мечеть имени Имама Сарахси"
+    },
+    "intro": {
+      "en": "Step back to frame the dome and minarets together. If visiting the prayer hall, check the entrance instructions and come outside the busiest prayer times.",
+      "ky": "Күмбөз менен мунараларды бир кадрга батыруу үчүн артка чегиниңиз. Намаз залына кирсеңиз, кире бериштеги көрсөтмөнү окуп, намазга көп киши чогулган убакыттан тышкары келиңиз.",
+      "ru": "Отойдите от фасада, чтобы снять купол вместе с минаретами. Для посещения молитвенного зала прочтите правила у входа и выберите время вне самых многолюдных молитв."
+    },
+    "image": "/images/nearby/bishkek-central-mosque.webp",
+    "photo": "https://commons.wikimedia.org/wiki/File:Bishkek_Central_Mosque_Main_Dome.jpg",
+    "source": "https://commons.wikimedia.org/wiki/Category:Bishkek_Central_Mosque"
+  },
+  {
+    "slug": "karagach-grove",
+    "kind": "park",
+    "zone": "north",
+    "minutes": "40–90",
+    "name": {
+      "en": "Karagach Grove",
+      "ky": "Кара-Жыгач токою",
+      "ru": "Карагачёвая роща"
+    },
+    "intro": {
+      "en": "Choose a short out-and-back among the trees. Keep the entrance saved on your map and return there rather than trying unmarked paths along the canal.",
+      "ky": "Бак-дарактардын арасынан барып-кайтчу кыска жолду тандаңыз. Кире беришти картада сактап, канал жанындагы белгисиз сокмокко түшпөй, ошол жерге кайтыңыз.",
+      "ru": "Выберите короткую прогулку между деревьями с возвращением тем же путём. Сохраните вход на карте и возвращайтесь к нему по знакомой дорожке, избегая немаркированных троп у канала."
+    },
+    "image": "/images/nearby/karagach-grove.webp",
+    "photo": "https://commons.wikimedia.org/wiki/File:Entrance_to_the_Karagach_grove_from_the_side.jpg",
+    "source": "https://commons.wikimedia.org/wiki/Category:Karagach_grove"
+  },
+  {
+    "slug": "national-library",
+    "kind": "square",
+    "zone": "east",
+    "minutes": "20–35",
+    "name": {
+      "en": "Alykul Osmonov National Library",
+      "ky": "Алыкул Осмонов атындагы Улуттук китепкана",
+      "ru": "Национальная библиотека имени Алыкула Осмонова"
+    },
+    "intro": {
+      "en": "Look at the formal entrance and the library’s lettering before continuing to the opera theatre. If you want to use a reading room, ask about reader registration at the library.",
+      "ky": "Опера театрына өтөрдөн мурда башкы кире беришти жана китепкананын жазуусун караңыз. Окуу залын пайдалангыңыз келсе, китепканадан окурман катары катталуу тартибин сураңыз.",
+      "ru": "Посмотрите на парадный вход и надписи на библиотеке, затем продолжите прогулку к театру оперы. Для работы в читальном зале узнайте порядок регистрации читателей в библиотеке."
+    },
+    "image": "/images/nearby/national-library.webp",
+    "photo": "https://commons.wikimedia.org/wiki/File:National_Library_of_the_Kyrgyz_Republic.jpg",
+    "source": "https://commons.wikimedia.org/wiki/Category:National_Library_of_the_Kyrgyz_Republic"
+  },
+  {
+    "slug": "alley-of-youth",
+    "kind": "park",
+    "zone": "west",
+    "minutes": "20–40",
+    "name": {
+      "en": "Alley of Youth",
+      "ky": "Жаштар аллеясы",
+      "ru": "Аллея Молодёжи"
+    },
+    "intro": {
+      "en": "Join the promenade beside the university district and walk toward Ryskulov Street. Use the long straight view through the trees as the main photo rather than stopping in the crossings.",
+      "ky": "Университет аймагындагы аллеяга чыгып, Рыскулов көчөсүн көздөй басыңыз. Сүрөт үчүн өтмөктө токтобой, дарактардын арасындагы узун түз көрүнүштү тандаңыз.",
+      "ru": "Выйдите на аллею у университетского квартала и идите к улице Рыскулова. Для фотографии выберите прямую перспективу между деревьями и не задерживайтесь на переходах."
+    },
+    "image": "/images/nearby/alley-of-youth.webp",
+    "photo": "https://commons.wikimedia.org/wiki/File:%D0%91%D0%B8%D1%88%D0%BA%D0%B5%D0%BA%2C_%D0%B2%D0%B8%D0%B4_%D0%B2%D0%B2%D0%B5%D1%80%D1%85_%D0%BF%D0%BE_%D0%B0%D0%BB%D0%BB%D0%B5%D0%B5_%D0%9C%D0%BE%D0%BB%D0%BE%D0%B4%D1%91%D0%B6%D0%B8.jpg",
+    "source": "https://commons.wikimedia.org/wiki/Category:Alley_of_Youth_(Bishkek)"
+  },
+  {
+    "slug": "ala-too-cinema",
+    "kind": "theatre",
+    "zone": "central",
+    "minutes": "15–25",
+    "name": {
+      "en": "Ala-Too Cinema",
+      "ky": "Ала-Тоо кинотеатры",
+      "ru": "Кинотеатр Ала-Тоо"
+    },
+    "intro": {
+      "en": "Look up at the relief above the cinema entrance for a quick architecture stop. If you plan to watch a film, check the current listing for the screening and language.",
+      "ky": "Кыска архитектуралык сапарда кинотеатрдын кире беришинин үстүндөгү бедерди караңыз. Тасма көргүңүз келсе, афишадан сеансты жана тилин караңыз.",
+      "ru": "Во время короткой архитектурной остановки рассмотрите рельеф над входом. Если хотите посмотреть фильм, проверьте в афише сеанс и язык."
+    },
+    "image": "/images/nearby/ala-too-cinema.webp",
+    "photo": "https://commons.wikimedia.org/wiki/File:Ala-Too_Cinema_with_Relief_in_Bishkek.jpg",
+    "source": "https://commons.wikimedia.org/wiki/Category:Ala-Too_cinema"
+  },
+  {
+    "slug": "bishkek-i-station",
+    "kind": "station",
+    "zone": "west",
+    "minutes": "15–25",
+    "name": {
+      "en": "Bishkek I Railway Station",
+      "ky": "Бишкек I темир жол бекети",
+      "ru": "Вокзал Бишкек I"
+    },
+    "intro": {
+      "en": "View the older station from the public approach in western Bishkek. Match the station number on your ticket before travelling: the city also has a separate Bishkek II station near Erkindik.",
+      "ky": "Бишкектин батышындагы эски бекетти жалпы өтмөктөн караңыз. Сапар алдында билеттеги бекеттин номерин салыштырыңыз: Эркиндикке жакын өзүнчө Бишкек II бекети бар.",
+      "ru": "Осмотрите старое здание с общедоступного подхода на западе Бишкека. Перед поездкой сверьте номер вокзала в билете: у Эркиндика находится отдельный вокзал Бишкек II."
+    },
+    "image": "/images/nearby/bishkek-i-station.webp",
+    "photo": "https://commons.wikimedia.org/wiki/File:%D0%91%D0%B8%D1%88%D0%BA%D0%B5%D0%BA-1%2C_%D0%B2%D0%BE%D0%BA%D0%B7%D0%B0%D0%BB_%281%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/Category:Bishkek-1_Railway_Station_building"
+  },
+  {
+    "slug": "chon-kemin-valley",
+    "kind": "nature",
+    "zone": "chuy",
+    "minutes": "150–300",
+    "name": {
+      "en": "Chon Kemin Valley",
+      "ky": "Чоң-Кемин өрөөнү",
+      "ru": "Долина Чон-Кемин"
+    },
+    "intro": {
+      "en": "Plan a valley day with the river and open slopes as your landmarks. If you book a local guide or horse ride, agree on the meeting point and return time before leaving Bishkek.",
+      "ky": "Өрөөнгө бир күн бөлүп, дарыя менен ачык капталдарды багыт катары алыңыз. Жергиликтүү гид же ат менен сейил тандасаңыз, Бишкектен чыга электе жолугушуу жерин жана кайтуу убактысын сүйлөшүңүз.",
+      "ru": "Выделите день на долину, ориентируясь по реке и открытым склонам. Для встречи с гидом или конной прогулки договоритесь о месте встречи и времени возвращения перед выездом из Бишкека."
+    },
+    "image": "/images/nearby/chon-kemin-valley.webp",
+    "photo": "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%B5%D0%BC%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D0%B9_%D1%80%D0%B0%D0%B9%D0%BE%D0%BD%2C_%D1%83%D1%89%D0%B5%D0%BB%D1%8C%D0%B5_%D0%A7%D0%BE%D0%BD-%D0%9A%D0%B5%D0%BC%D0%B8%D0%BD.jpg",
+    "source": "https://commons.wikimedia.org/wiki/Category:Chong-Kemin_River"
+  },
+  {
+    "slug": "bishkek-botanical-garden",
+    "kind": "park",
+    "zone": "west",
+    "minutes": "45–90",
+    "name": {
+      "en": "Bishkek Botanical Garden of the National Academy of Sciences",
+      "ky": "Улуттук илимдер академиясынын ботаникалык багы",
+      "ru": "Ботанический сад Национальной академии наук Бишкека"
+    },
+    "intro": {
+      "en": "Set aside a slower walk for the plant collections. Look for identification labels, keep to the paths and use a close-up for small seasonal flowers growing beside the path.",
+      "ky": "Өсүмдүк коллекциясын шашпай кыдырууга убакыт бөлүңүз. Аталыш такталарын карап, жолдон чыкпаңыз жана жанындагы майда гүлдөрдү жакындан тартыңыз.",
+      "ru": "Выделите время на неспешный осмотр коллекций растений. Ищите таблички с названиями, держитесь дорожек и снимайте мелкие сезонные цветы рядом с ними крупным планом."
+    },
+    "image": "/images/nearby/bishkek-botanical-garden.webp",
+    "photo": "https://commons.wikimedia.org/wiki/File:%22%D0%A7%D0%B8%D1%81%D1%82%D0%B5%D1%86%22.jpg",
+    "source": "https://commons.wikimedia.org/wiki/Category:Bishkek_Botanical_Garden"
+  },
+  {
+    "slug": "kyrgyzstan-azerbaijan-friendship-park",
+    "kind": "park",
+    "zone": "east",
+    "minutes": "30–60",
+    "name": {
+      "en": "Kyrgyzstan–Azerbaijan Friendship Park",
+      "ky": "Кыргызстан–Азербайжан достук паркы",
+      "ru": "Парк дружбы Кыргызстана и Азербайджана"
+    },
+    "intro": {
+      "en": "Take a short loop from the entrance along the landscaped walkways. Frame the park sign and approach together before continuing into the grounds.",
+      "ky": "Кире бериштен жашылдандырылган жолдор менен кыска айлампа жасаңыз. Ичкери өтөрдөн мурда парктын жазуусун жана ага келген жолду бир кадрга батырыңыз.",
+      "ru": "Сделайте короткий круг от входа по благоустроенным дорожкам. Перед прогулкой вглубь парка снимите указатель вместе с подходом к нему."
+    },
+    "image": "/images/nearby/kyrgyzstan-azerbaijan-friendship-park.webp",
+    "photo": "https://commons.wikimedia.org/wiki/File:The_Kyrgyzstan-Azerbaijan_Friendship_Park_has_today_opened_in_Bishkek_01.jpg",
+    "source": "https://azerbaijan.az/en/news/10418"
+  },
+  {
+    "slug": "fuchik-park",
+    "kind": "park",
+    "zone": "west",
+    "minutes": "30–60",
+    "name": {
+      "en": "Julius Fučík Park",
+      "ky": "Юлиус Фучик атындагы парк",
+      "ru": "Парк имени Юлиуса Фучика"
+    },
+    "intro": {
+      "en": "Take a short loop through the western neighbourhood park. For a wide photograph, stand to the side where the paths open out and keep the passage clear for walkers.",
+      "ky": "Батыштагы райондук паркта кыска айлампа жасап алыңыз. Кең сүрөт үчүн жолдор кеңейген жерде четке туруп, сейилдегендердин өтүшүнө тоскоол болбоңуз.",
+      "ru": "Пройдите коротким кругом по районному парку на западе города. Для общего плана встаньте сбоку там, где дорожки расходятся, оставив проход свободным."
+    },
+    "image": "/images/nearby/fuchik-park.webp",
+    "photo": "https://commons.wikimedia.org/wiki/File:%D0%91%D0%B8%D1%88%D0%BA%D0%B5%D0%BA%2C_%D0%BF%D0%B0%D1%80%D0%BA_%D0%A4%D1%83%D1%87%D0%B8%D0%BA%D0%B0%2C_%D1%81%D1%84%D0%B5%D1%80%D0%BE%D0%BF%D0%B0%D0%BD%D0%BE%D1%80%D0%B0%D0%BC%D0%B0.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Бишкек,_парк_Фучика,_сферопанорама.jpg"
+  }
+]

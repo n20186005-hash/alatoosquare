@@ -8,7 +8,7 @@ export default {
     }
     if (request.method !== 'GET' && request.method !== 'HEAD') return env.ASSETS.fetch(request);
     const clean = u.pathname.replace(/index\.html$/, '').replace(/\/+$/, '') + '/';
-    if (routes.has(clean) && clean !== u.pathname) return new Response(null, { status: 308, headers: { Location: clean + u.search } });
+    if ((routes.has(clean) || /^\/(?:ru\/|en\/)?places\/[a-z0-9-]+\/$/.test(clean)) && clean !== u.pathname) return new Response(null, { status: 308, headers: { Location: clean + u.search } });
     const response = await env.ASSETS.fetch(request);
     const errorAlias = /^\/(?:en\/|ru\/)?404(?:\.html|\/)?$/.test(u.pathname);
     if (response.status !== 404 && !errorAlias) return request.method === 'HEAD' ? new Response(null, response) : response;
