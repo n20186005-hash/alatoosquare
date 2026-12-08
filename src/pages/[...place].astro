@@ -5,6 +5,7 @@ import { placeAuthorities, placeCoordinates, placeEditorial, placeExtraPhotos, p
 import { content } from '../content';
 import { guideCopy, type GuideCopy } from '../content/nearby';
 import { googleMapTargets, googleMapsCheckedOn, googleMapsRatings, places, visitorFacts, type Place } from '../data/nearby';
+import { entryLabel, entrySourceLabel, placeArrival } from '../content/arrival-details';
 import { localArea, placeAddresses, stayByPlace, stayByZone, transitByPlace, visitByKind, visitByPlace, visitLabels } from '../content/visit-details';
 import { attraction } from '../data/site';
 import { locales, localizedPath, type Locale } from '../i18n';
@@ -32,7 +33,9 @@ const zone = record.zone as keyof GuideCopy['zones'];
 const kind = record.kind as keyof GuideCopy['kinds'];
 const facts = visitorFacts[record.slug];
 const address = placeAddresses[record.slug]?.[locale] ?? facts?.address?.[locale];
-const visit = visitByPlace[record.slug] ?? visitByKind[kind];
+const arrival = placeArrival[record.slug];
+const access = visitByPlace[record.slug] ?? visitByKind[kind];
+const visit = { ...access, ...arrival, source: arrival?.admission ? arrival.source ?? access.source : access.source };
 const area = localArea[record.slug]?.[locale] ?? copy.zones[zone];
 const stay = (stayByPlace[record.slug] ?? stayByZone[zone])[locale];
 const [background, ...historyDetails] = editorial.history.split(/(?<=[.!?])\s+/);
@@ -88,7 +91,7 @@ const article = {
   faqTitle: copy.faq,
   faq: [
     { q: copy.when, a: duration },
-    { q: copy.where, a: editorial.walk },
+    { q: copy.where, a: arrival?.entry[locale] ?? editorial.walk },
     { q: copy.ticket, a: visit.admission[locale] },
     { q: copy.standout, a: intro },
     { q: labels.accessQuestion, a: editorial.tip },
@@ -142,6 +145,13 @@ const article = {
     <section id="getting-there">
       <h2 class="display text-3xl font-bold md:text-4xl">{labels.transport}</h2>
       <p class="mt-4 text-lg leading-relaxed text-black/75">{transitByPlace[record.slug]?.[locale] ?? copy.transit[zone]}</p>
+      {arrival && (
+        <div class="mt-4">
+          <h3 class="text-xl font-bold">{entryLabel[locale]}</h3>
+          <p class="mt-2 text-lg leading-relaxed text-black/75">{arrival.entry[locale]}</p>
+          {arrival.source && <a class="mt-2 inline-block underline underline-offset-4" href={arrival.source}>{entrySourceLabel[locale]}</a>}
+        </div>
+      )}
       <p class="mt-3"><a class="font-bold underline underline-offset-4" href={directions}>{labels.choose} · {copy.access}</a></p>
     </section>
     <section id="discover">

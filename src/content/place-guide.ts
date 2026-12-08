@@ -37,7 +37,23 @@ export const placeAuthorities: Readonly<Partial<Record<string, {
     name: { en: 'Ata-Beyit National Historical Memorial Complex', ky: '«Ата-Бейит» улуттук тарыхый-мемориалдык комплекси', ru: 'Национальный историко-мемориальный комплекс «Ата-Бейит»' },
     source: 'https://kabar.kg/news/abdraxmanov-taryxtagy-zhetishkendikter-menen-katar-tragediyaluu-okuyalardy-da-unutpashybyz-kerek/',
   },
-  'osh-bazaar': { name: city, source: 'https://www.bishkek.gov.kg/ru/post/26808', role: 'contact' },
+  'osh-bazaar': {
+    name: { en: 'Osh-Bazary shopping centre administration', ky: '«Ош-Базары» соода борборунун администрациясы', ru: 'Администрация торгового центра «Ош-Базары»' },
+    source: 'https://www.bishkek.gov.kg/ru/post/23966',
+    role: 'contact',
+  },
+  'national-library': {
+    name: { en: 'Alykul Osmonov National Library of the Kyrgyz Republic', ky: 'Алыкул Осмонов атындагы Кыргыз Республикасынын Улуттук китепканасы', ru: 'Национальная библиотека Кыргызской Республики имени Алыкула Осмонова' },
+    source: 'https://nlkr.gov.kg/',
+  },
+  'ala-too-cinema': {
+    name: { en: 'Ala-Too Cinema', ky: '«Ала-Тоо» кинотеатры', ru: 'Кинотеатр «Ала-Тоо»' },
+    source: 'https://alatoocinema.com/contacts',
+  },
+  'national-philharmonic': {
+    name: { en: 'Toktogul Satylganov Kyrgyz National Philharmonic', ky: 'Токтогул Сатылганов атындагы Кыргыз улуттук филармониясы', ru: 'Кыргызская национальная филармония имени Токтогула Сатылганова' },
+    source: 'https://ticketon.kg/place/nacionalnaya-filarmoniya-kr',
+  },
   'bishkek-i-station': { name: railway, source: 'https://railway.kg/' },
   'ala-archa-national-park': {
     name: { en: 'Ala-Archa State Nature Park administration', ky: 'Ала-Арча мамлекеттик жаратылыш паркынын администрациясы', ru: 'Администрация государственного природного парка Ала-Арча' },
@@ -49,7 +65,7 @@ export const placeAuthorities: Readonly<Partial<Record<string, {
   },
   'resurrection-cathedral': {
     name: { en: 'Orthodox Diocese of Bishkek', ky: 'Бишкек православ епархиясы', ru: 'Бишкекская епархия Русской православной церкви' },
-    source: 'https://orthodox-world.org/ru/i/28168/kyrgyzstan/bishkek/bishkek/собор/holy-resurrection-orthodox-cathedral',
+    source: 'https://pravoslavie.kg/blagochiniya/1',
   },
   'chon-kemin-valley': {
     name: { en: 'Ministry of Natural Resources, Ecology and Technical Supervision · nature park information', ky: 'Жаратылыш ресурстары, экология жана техникалык көзөмөл министрлиги · жаратылыш паркы боюнча маалымат', ru: 'Министерство природных ресурсов, экологии и технического надзора · сведения о природном парке' },
