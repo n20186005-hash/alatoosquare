@@ -3,7 +3,7 @@ import ArticleLayout from '../layouts/ArticleLayout.astro';
 import { walkCopy, walkPath, walkStops } from '../content/half-day-walk';
 import { content } from '../content';
 import { guideCopy, type GuideCopy } from '../content/nearby';
-import { places, visitorFacts, type Place } from '../data/nearby';
+import { googleMapsCheckedOn, googleMapsRatings, places, visitorFacts, type Place } from '../data/nearby';
 import { attraction } from '../data/site';
 import { locales, localizedPath, type Locale } from '../i18n';
 
@@ -26,7 +26,16 @@ const kind = record.kind as keyof GuideCopy['kinds'];
 const facts = visitorFacts[record.slug];
 const location = zone === 'chuy' ? 'Chüy Region, Kyrgyzstan' : 'Bishkek, Kyrgyzstan';
 const target = [name, facts?.address?.[locale], location].filter(Boolean).join(', ');
-const map = 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(target);
+const googleRating = googleMapsRatings[record.slug];
+const map = googleRating
+  ? 'https://www.google.com/maps?cid=' + googleRating.cid
+  : 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(target);
+const numbers = new Intl.NumberFormat(locale);
+const scores = new Intl.NumberFormat(locale, { minimumFractionDigits: 1, maximumFractionDigits: 1 });
+const ratings = [
+  ...(googleRating ? [{ ...googleRating, provider: 'Google Maps', source: map, date: googleMapsCheckedOn }] : []),
+  ...(facts?.rating ? [{ ...facts.rating, provider: 'Yandex Maps' }] : []),
+];
 const directions = 'https://www.google.com/maps/dir/?api=1&origin=' +
   encodeURIComponent(`${attraction.geo.latitude},${attraction.geo.longitude}`) + '&destination=' + encodeURIComponent(target);
 const nearby = localizedPath(locale, content[locale].articles.nearby.slug);
@@ -76,7 +85,21 @@ const article = {
       <div class="grid grid-cols-2 gap-3 py-3"><dt>{copy.duration}</dt><dd>{duration}</dd></div>
       {facts?.address && <div class="grid grid-cols-2 gap-3 py-3"><dt>{copy.address}</dt><dd>{facts.address[locale]}</dd></div>}
       {facts?.organization && <div class="grid grid-cols-2 gap-3 py-3"><dt>{copy.management}</dt><dd><a class="underline" href={facts.organizationSource ?? record.source}>{facts.organization[locale]}</a></dd></div>}
-      {facts?.rating && <div class="grid grid-cols-2 gap-3 py-3"><dt>{copy.rating}</dt><dd><a class="underline" href={facts.rating.source}>Yandex Maps · {facts.rating.value.toFixed(1)}/5 ({facts.rating.count}) · {facts.rating.date}</a></dd></div>}
+      {ratings.length > 0 && (
+        <div class="grid grid-cols-2 gap-3 py-3">
+          <dt>{copy.rating}</dt>
+          <dd>
+            <ul class="space-y-2">
+              {ratings.map((rating) => (
+                <li>
+                  <a class="underline" href={rating.source}>{rating.provider} · {scores.format(rating.value)}/5 ({numbers.format(rating.count)})</a>
+                  <span class="block text-sm">{copy.ratingChecked} · <time datetime={rating.date}>{rating.date}</time></span>
+                </li>
+              ))}
+            </ul>
+          </dd>
+        </div>
+      )}
     </dl>
   </section>
   <section slot="after-sections">

@@ -1,0 +1,137 @@
+{
+  "ala-archa-national-park": {
+    "value": 4.7,
+    "count": 3932,
+    "cid": "11336398581013958226"
+  },
+  "ala-too-cinema": {
+    "value": 5.0,
+    "count": 1,
+    "cid": "4859564742486803777"
+  },
+  "alley-of-youth": {
+    "value": 4.5,
+    "count": 19,
+    "cid": "11977951232194097452"
+  },
+  "ata-beyit": {
+    "value": 4.7,
+    "count": 567,
+    "cid": "436563644068903143"
+  },
+  "bishkek-botanical-garden": {
+    "value": 4.3,
+    "count": 2624,
+    "cid": "13924482204497388930"
+  },
+  "bishkek-central-mosque": {
+    "value": 4.9,
+    "count": 1632,
+    "cid": "1629702527161935982"
+  },
+  "bishkek-city-hall": {
+    "value": 3.7,
+    "count": 262,
+    "cid": "7480911332512283929"
+  },
+  "bishkek-i-station": {
+    "value": 3.5,
+    "count": 35,
+    "cid": "13685449152690538223"
+  },
+  "bishkek-ii-station": {
+    "value": 4.1,
+    "count": 169,
+    "cid": "2740110354520788"
+  },
+  "burana-tower": {
+    "value": 4.5,
+    "count": 2945,
+    "cid": "4599035552081274942"
+  },
+  "dordoy-bazaar": {
+    "value": 4.1,
+    "count": 22848,
+    "cid": "7321291033542887468"
+  },
+  "fine-arts-museum": {
+    "value": 4.5,
+    "count": 967,
+    "cid": "7758281447336834772"
+  },
+  "frunze-museum": {
+    "value": 4.4,
+    "count": 311,
+    "cid": "2715134841077978058"
+  },
+  "fuchik-park": {
+    "value": 4.2,
+    "count": 1663,
+    "cid": "16673321696025781733"
+  },
+  "karagach-grove": {
+    "value": 4.4,
+    "count": 3493,
+    "cid": "9326503571257768758"
+  },
+  "kyrgyz-state-circus": {
+    "value": 4.8,
+    "count": 61,
+    "cid": "1042749610060787798"
+  },
+  "kyrgyzstan-azerbaijan-friendship-park": {
+    "value": 4.7,
+    "count": 70,
+    "cid": "6371788488793481456"
+  },
+  "national-library": {
+    "value": 4.6,
+    "count": 329,
+    "cid": "8695020137768746119"
+  },
+  "national-philharmonic": {
+    "value": 4.5,
+    "count": 8441,
+    "cid": "17000323767918332388"
+  },
+  "oak-park": {
+    "value": 4.6,
+    "count": 4197,
+    "cid": "13347086245808762153"
+  },
+  "opera-ballet-theatre": {
+    "value": 4.7,
+    "count": 1647,
+    "cid": "1696904876819117461"
+  },
+  "osh-bazaar": {
+    "value": 3.6,
+    "count": 39323,
+    "cid": "13570134465821691857"
+  },
+  "panfilov-park": {
+    "value": 4.4,
+    "count": 13268,
+    "cid": "13125135462384437038"
+  },
+  "resurrection-cathedral": {
+    "value": 4.8,
+    "count": 793,
+    "cid": "6766064546803579111"
+  },
+  "russian-drama-theatre": {
+    "value": 4.5,
+    "count": 1110,
+    "cid": "330672951032225864"
+  },
+  "state-history-museum": {
+    "value": 4.6,
+    "count": 2157,
+    "cid": "7751487664728937813"
+  },
+  "victory-square": {
+    "value": 4.6,
+    "count": 5364,
+    "cid": "4391678566025142634"
+  }
+}

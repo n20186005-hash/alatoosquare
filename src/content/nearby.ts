@@ -8,7 +8,7 @@ export const guideCopy = {
     route: 'Plan your visit', first: 'Open directions to the place and choose your arrival point.',
     photo: 'Photo source', details: 'Visitor information source', reviews: 'Visitor reviews on Google Maps', faq: 'Frequently asked questions',
     when: 'How much time should I set aside?', where: 'Where can I find the location?', ticket: 'How do I plan admission?',
-    rating: 'Visitor rating', fullGuide: 'More nearby attractions', standout: 'What should I see first?',
+    rating: 'Visitor rating', ratingChecked: 'Checked', fullGuide: 'More nearby attractions', standout: 'What should I see first?',
     ticketing: {
       museum: 'Check the museum or site’s hours, ticket prices and last admission before you go.',
       theatre: 'Check the programme and ticket office for a performance. The time suggested here is for the exterior stop.',
@@ -36,7 +36,7 @@ export const guideCopy = {
     route: 'Порядок посещения', first: 'Откройте маршрут к месту и выберите точку прибытия.',
     photo: 'Источник фотографии', details: 'Информация для посетителей', reviews: 'Отзывы посетителей на Google Картах', faq: 'Частые вопросы',
     when: 'Сколько времени выделить на посещение?', where: 'Где найти это место?', ticket: 'Как спланировать вход?',
-    rating: 'Оценка посетителей', fullGuide: 'Другие места поблизости', standout: 'Что посмотреть в первую очередь?',
+    rating: 'Оценка посетителей', ratingChecked: 'Дата проверки', fullGuide: 'Другие места поблизости', standout: 'Что посмотреть в первую очередь?',
     ticketing: {
       museum: 'Перед визитом посмотрите часы работы, стоимость билетов и время последнего входа.',
       theatre: 'Для посещения представления проверьте афишу и кассу. Указанное время рассчитано на осмотр снаружи.',
@@ -64,7 +64,7 @@ export const guideCopy = {
     route: 'Сапардын тартиби', first: 'Картадан багытты ачып, келе турган чекитти тандаңыз.',
     photo: 'Сүрөттүн булагы', details: 'Келүүчүлөр үчүн маалымат булагы', reviews: 'Google Карталардагы пикирлер', faq: 'Көп берилген суроолор',
     when: 'Сапарга канча убакыт бөлүү керек?', where: 'Бул жерди кайдан тапсам болот?', ticket: 'Кирүүнү кантип пландасам болот?',
-    rating: 'Келүүчүлөрдүн баасы', fullGuide: 'Башка жакынкы жайлар', standout: 'Адегенде эмнени көрүү керек?',
+    rating: 'Келүүчүлөрдүн баасы', ratingChecked: 'Текшерилген күн', fullGuide: 'Башка жакынкы жайлар', standout: 'Адегенде эмнени көрүү керек?',
     ticketing: {
       museum: 'Барардан мурда иш убактысын, билет баасын жана акыркы кирүү саатын караңыз.',
       theatre: 'Көрсөтүү үчүн афишаны жана кассаны караңыз. Көрсөтүлгөн убакыт имаратты сыртынан көрүүгө арналган.',

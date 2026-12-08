@@ -1,7 +1,15 @@
+import googleRatings from './google-maps-ratings.json';
 import records from './nearby.json';
 
 export const places = records;
 export type Place = typeof places[number];
+
+export const googleMapsCheckedOn = '2026-12-08';
+export const googleMapsRatings: Readonly<Partial<Record<string, {
+  value: number;
+  count: number;
+  cid: string;
+}>>> = googleRatings;
 
 export const visitorFacts: Record<string, {
   address?: Record<'ky' | 'ru' | 'en', string>;
