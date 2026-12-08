@@ -5,6 +5,7 @@ import { placeAuthorities, placeCoordinates, placeEditorial, placeExtraPhotos, p
 import { content } from '../content';
 import { guideCopy, type GuideCopy } from '../content/nearby';
 import { googleMapTargets, googleMapsCheckedOn, googleMapsRatings, places, visitorFacts, type Place } from '../data/nearby';
+import { localArea, placeAddresses, stayByPlace, stayByZone, transitByPlace, visitByKind, visitByPlace, visitLabels } from '../content/visit-details';
 import { attraction } from '../data/site';
 import { locales, localizedPath, type Locale } from '../i18n';
 
@@ -24,16 +25,23 @@ const name = record.name[locale];
 const editorial = placeEditorial[record.slug][locale];
 const labels = placeGuideLabels[locale];
 const authority = placeAuthorities[record.slug];
+const visitWords = visitLabels[locale];
 const extraPhoto = placeExtraPhotos[record.slug];
 const intro = record.intro[locale];
 const zone = record.zone as keyof GuideCopy['zones'];
 const kind = record.kind as keyof GuideCopy['kinds'];
 const facts = visitorFacts[record.slug];
+const address = placeAddresses[record.slug]?.[locale] ?? facts?.address?.[locale];
+const visit = visitByPlace[record.slug] ?? visitByKind[kind];
+const area = localArea[record.slug]?.[locale] ?? copy.zones[zone];
+const stay = (stayByPlace[record.slug] ?? stayByZone[zone])[locale];
+const [background, ...historyDetails] = editorial.history.split(/(?<=[.!?])\s+/);
 const location = zone === 'chuy' ? 'Chüy Region, Kyrgyzstan' : 'Bishkek, Kyrgyzstan';
-const target = [name, facts?.address?.[locale], location].filter(Boolean).join(', ');
+const target = [name, address, location].filter(Boolean).join(', ');
 const googleRating = googleMapsRatings[record.slug];
 const mapTarget = googleMapTargets[record.slug];
-const mapQuery = mapTarget?.point ?? placeCoordinates[record.slug] ?? target;
+const coordinates = mapTarget?.point ?? placeCoordinates[record.slug];
+const mapQuery = coordinates ?? target;
 const mapSearch = new URLSearchParams({ api: '1', query: mapQuery });
 if (mapTarget?.placeId) mapSearch.set('query_place_id', mapTarget.placeId);
 const map = googleRating
@@ -48,6 +56,7 @@ const ratings = [
 const directions = 'https://www.google.com/maps/dir/?api=1&origin=' +
   encodeURIComponent(`${attraction.geo.latitude},${attraction.geo.longitude}`) + '&destination=' + encodeURIComponent(mapQuery);
 const nearby = localizedPath(locale, content[locale].articles.nearby.slug);
+const localPlaces = places.filter((candidate) => candidate.zone === zone && candidate.slug !== record.slug).slice(0, 3);
 const duration = record.minutes + ' ' + copy.minutes;
 const authorityName = authority?.name[locale] ?? facts?.organization?.[locale];
 const authorityLabel = authority?.role === 'maintenance' ? labels.maintenance
@@ -65,65 +74,81 @@ const place = {
   address: {
     '@type': 'PostalAddress',
     ...(zone === 'chuy' ? { addressRegion: copy.zones[zone] } : { addressLocality: content[locale].home.breadcrumb.city }),
-    ...(facts?.address ? { streetAddress: facts.address[locale] } : {}),
+    ...(address && zone !== 'chuy' ? { streetAddress: address } : {}),
     addressCountry: 'KG',
   },
 };
 const article = {
   slug: 'places/' + record.slug,
-  title: name + ' · ' + copy.zones[zone],
+  title: name + ' · ' + area,
   description: intro.split(/(?<=[.!?])\s/)[0],
   h1: name,
-  lead: copy.kinds[kind] + ' · ' + copy.zones[zone] + ' · ' + duration,
-  sections: [
-    { heading: copy.standout, paragraphs: [intro] },
-    { heading: labels.transport, paragraphs: [copy.transit[zone]] },
-  ],
+  lead: intro.split(/(?<=[.!?])\s/)[0],
+  sections: [],
   faqTitle: copy.faq,
   faq: [
     { q: copy.when, a: duration },
     { q: copy.where, a: editorial.walk },
-    { q: copy.ticket, a: copy.ticketing[kind] },
+    { q: copy.ticket, a: visit.admission[locale] },
     { q: copy.standout, a: intro },
     { q: labels.accessQuestion, a: editorial.tip },
+    { q: visitWords.hoursQuestion, a: visit.hours[locale] },
+    { q: visitWords.photoQuestion, a: editorial.photo },
+    { q: visitWords.baseQuestion, a: stay },
   ],
 };
 ---
 <ArticleLayout {locale} {article} {place} heroImage={record.image} heroAlt={name} updated="2026-12-08">
-  <a slot="hero-extra" href={map} class="mt-6 inline-block font-bold text-[#e6b95f] underline underline-offset-4">{content[locale].home.labels.openMap}</a>
+  <div slot="hero-extra" class="mt-6 flex flex-wrap items-center gap-x-5 gap-y-3 font-bold">
+    {googleRating && <a class="text-[#e6b95f] underline underline-offset-4" href="#visitor-reviews">Google Maps · {scores.format(googleRating.value)}/5 ({numbers.format(googleRating.count)})</a>}
+    <a class="text-[#e6b95f] underline underline-offset-4" href="#opening-hours">{visit.shortHours?.[locale] ?? visitWords.access}</a>
+    <a class="text-[#e6b95f] underline underline-offset-4" href={map}>{content[locale].home.labels.openMap}</a>
+  </div>
   <div slot="before-sections" class="space-y-12">
-    <section class="card-stone rounded-3xl p-6 md:p-8">
+    <section id="explore">
+      <h2 class="display text-3xl font-bold md:text-4xl">{visitWords.intro}</h2>
+      <p class="mt-4 text-lg leading-relaxed text-black/75">{intro}</p>
+      <h3 class="mt-6 text-xl font-bold">{visitWords.tips}</h3>
+      <p class="mt-2 text-lg leading-relaxed text-black/75">{editorial.tip}</p>
+      <h3 class="mt-6 text-xl font-bold">{visitWords.highlights}</h3>
+      <p class="mt-2 text-lg leading-relaxed text-black/75">{historyDetails.join(' ') || background}</p>
+    </section>
+    <section id="about" class="card-stone rounded-3xl p-6 md:p-8">
       <h2 class="display text-3xl font-bold md:text-4xl">{labels.about} · {name}</h2>
-      <p class="mt-4 text-lg leading-relaxed text-black/75">{editorial.history}</p>
+      <p class="mt-4 text-lg leading-relaxed text-black/75">{background}</p>
       <p class="mt-4 font-bold">{authorityLabel} · <a class="underline underline-offset-4" href={authoritySource}>{authorityName ?? copy.details}</a></p>
     </section>
-    <section>
+    <section id="visitor-information">
       <h2 class="display text-3xl font-bold md:text-4xl">{copy.facts}</h2>
       <dl class="mt-5 divide-y divide-black/15 border-y border-black/15">
-        <div class="grid grid-cols-2 gap-3 py-3"><dt>{copy.area}</dt><dd>{copy.zones[zone]}</dd></div>
         <div class="grid grid-cols-2 gap-3 py-3"><dt>{copy.kind}</dt><dd>{copy.kinds[kind]}</dd></div>
+        <div class="grid grid-cols-2 gap-3 py-3"><dt>{visitWords.country}</dt><dd>{content[locale].home.breadcrumb.country}</dd></div>
+        <div class="grid grid-cols-2 gap-3 py-3"><dt>{copy.area}</dt><dd>{area}</dd></div>
+        {address && <div class="grid grid-cols-2 gap-3 py-3"><dt>{copy.address}</dt><dd>{address}</dd></div>}
         <div class="grid grid-cols-2 gap-3 py-3"><dt>{copy.duration}</dt><dd>{duration}</dd></div>
-        {facts?.address && <div class="grid grid-cols-2 gap-3 py-3"><dt>{copy.address}</dt><dd>{facts.address[locale]}</dd></div>}
-        {ratings.length > 0 && (
-          <div class="grid grid-cols-2 gap-3 py-3">
-            <dt>{copy.rating}</dt>
-            <dd>
-              <ul class="space-y-2">
-                {ratings.map((rating) => (
-                  <li>
-                    <a class="underline" href={rating.source}>{rating.provider} · {scores.format(rating.value)}/5 ({numbers.format(rating.count)})</a>
-                    <span class="block text-sm">{copy.ratingChecked} · <time datetime={rating.date}>{rating.date}</time></span>
-                  </li>
-                ))}
-              </ul>
-            </dd>
-          </div>
-        )}
+        {coordinates && <div class="grid grid-cols-2 gap-3 py-3"><dt>{visitWords.coordinate}</dt><dd class="break-words">{coordinates}</dd></div>}
       </dl>
     </section>
-  </div>
-  <div slot="after-sections" class="space-y-12">
-    <section>
+    <section id="opening-hours">
+      <h2 class="display text-3xl font-bold md:text-4xl">{visitWords.access}</h2>
+      <p class="mt-4 text-lg leading-relaxed text-black/75">{visit.hours[locale]}</p>
+      {visit.hoursSource && <a class="mt-3 inline-block font-bold underline underline-offset-4" href={visit.hoursSource}>{visitWords.hoursSource}</a>}
+    </section>
+    <section id="admission">
+      <h2 class="display text-3xl font-bold md:text-4xl">{visitWords.admission}</h2>
+      <p class="mt-4 text-lg leading-relaxed text-black/75">{visit.admission[locale]}</p>
+      {visit.source && <a class="mt-3 inline-block font-bold underline underline-offset-4" href={visit.source}>{visitWords.visitSource}</a>}
+    </section>
+    <section id="getting-there">
+      <h2 class="display text-3xl font-bold md:text-4xl">{labels.transport}</h2>
+      <p class="mt-4 text-lg leading-relaxed text-black/75">{transitByPlace[record.slug]?.[locale] ?? copy.transit[zone]}</p>
+      <p class="mt-3"><a class="font-bold underline underline-offset-4" href={directions}>{labels.choose} · {copy.access}</a></p>
+    </section>
+    <section id="discover">
+      <h2 class="display text-3xl font-bold md:text-4xl">{visitWords.discover}</h2>
+      <p class="mt-4 text-lg leading-relaxed text-black/75">{editorial.history}</p>
+    </section>
+    <section id="walk-plan">
       <h2 class="display text-3xl font-bold md:text-4xl">{labels.plan}</h2>
       <ol class="mt-4 list-decimal space-y-3 pl-6 text-lg text-black/75">
         <li>{copy.first}</li>
@@ -131,11 +156,11 @@ const article = {
         <li>{editorial.tip}</li>
       </ol>
     </section>
-    <section>
+    <section id="visitor-tips">
       <h2 class="display text-3xl font-bold md:text-4xl">{labels.practical}</h2>
       <p class="mt-4 text-lg leading-relaxed text-black/75">{copy.ticketing[kind]}</p>
     </section>
-    <section>
+    <section id="photo-spots">
       <h2 class="display text-3xl font-bold md:text-4xl">{labels.photo}</h2>
       <p class="mt-4 text-lg leading-relaxed text-black/75">{editorial.photo}</p>
       <figure class="mt-6">
@@ -149,18 +174,46 @@ const article = {
         </figure>
       )}
     </section>
-    <section>
+    <section id="where-to-stay">
+      <h2 class="display text-3xl font-bold md:text-4xl">{visitWords.stay}</h2>
+      <p class="mt-4 text-lg leading-relaxed text-black/75">{stay}</p>
+    </section>
+    <section id="visitor-reviews">
+      <h2 class="display text-3xl font-bold md:text-4xl">{visitWords.reviews}</h2>
+      {ratings.length > 0 && (
+        <ul class="mt-4 space-y-3">
+          {ratings.map((rating) => (
+            <li>
+              <a class="font-bold underline underline-offset-4" href={rating.source}>{rating.provider} · {scores.format(rating.value)}/5 ({numbers.format(rating.count)})</a>
+              <span class="block text-sm">{copy.ratingChecked} · <time datetime={rating.date}>{rating.date}</time></span>
+            </li>
+          ))}
+        </ul>
+      )}
+      <p class="mt-4"><a class="underline underline-offset-4" href={map}>{copy.reviews}</a></p>
+    </section>
+    <section id="location">
       <h2 class="display text-3xl font-bold md:text-4xl">{labels.mapDetails}</h2>
-      <p class="mt-4">{facts?.address?.[locale] ?? copy.zones[zone]}</p>
-      <p class="mt-2"><a class="underline" href={directions}>{labels.choose} · {copy.first}</a></p>
-      <ul class="mt-5 flex flex-wrap gap-x-6 gap-y-2 font-bold">
-        <li><a class="underline" href={map}>{copy.reviews}</a></li>
-        <li><a class="underline" href={record.source}>{copy.details}</a></li>
-        {walkStops.some((stop) => stop.slug === record.slug) && (
-          <li><a class="underline" href={localizedPath(locale, walkPath) + '#' + record.slug}>{walkCopy[locale].title}</a></li>
-        )}
-        <li><a class="underline" href={nearby}>{copy.fullGuide}</a></li>
-      </ul>
+      <p class="mt-4">{address ?? name + ' · ' + area}</p>
+      <div class="mt-3 flex flex-wrap gap-x-6 gap-y-2 font-bold">
+        <a class="underline underline-offset-4" href={map}>{content[locale].home.labels.openMap}</a>
+        <a class="underline underline-offset-4" href={directions}>{labels.choose} · {copy.access}</a>
+        <a class="underline underline-offset-4" href={record.source}>{copy.details}</a>
+      </div>
     </section>
   </div>
+  <section slot="after-faq" id="related-places">
+    <h2 class="display text-3xl font-bold md:text-4xl">{copy.fullGuide}</h2>
+    <ul class="mt-4 grid gap-3 sm:grid-cols-2">
+      {localPlaces.map((candidate) => (
+        <li><a class="card-stone block h-full rounded-2xl p-4 font-bold underline underline-offset-4" href={localizedPath(locale, 'places/' + candidate.slug)}>{candidate.name[locale]}</a></li>
+      ))}
+    </ul>
+    <div class="mt-5 flex flex-wrap gap-x-6 gap-y-2 font-bold">
+      {walkStops.some((stop) => stop.slug === record.slug) && (
+        <a class="underline underline-offset-4" href={localizedPath(locale, walkPath) + '#' + record.slug}>{walkCopy[locale].title}</a>
+      )}
+      <a class="underline underline-offset-4" href={nearby + '#places'}>{labels.directory}</a>
+    </div>
+  </section>
 </ArticleLayout>
