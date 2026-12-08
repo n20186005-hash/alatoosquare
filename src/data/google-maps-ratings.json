@@ -5,7 +5,7 @@
     "cid": "11336398581013958226"
   },
   "ala-too-cinema": {
-    "value": 5.0,
+    "value": 5,
     "count": 1,
     "cid": "4859564742486803777"
   },
@@ -53,6 +53,11 @@
     "value": 4.1,
     "count": 22848,
     "cid": "7321291033542887468"
+  },
+  "erkindik-boulevard": {
+    "value": 4.6,
+    "count": 159,
+    "cid": "3439536288446302536"
   },
   "fine-arts-museum": {
     "value": 4.5,

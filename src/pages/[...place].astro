@@ -3,7 +3,7 @@ import ArticleLayout from '../layouts/ArticleLayout.astro';
 import { walkCopy, walkPath, walkStops } from '../content/half-day-walk';
 import { content } from '../content';
 import { guideCopy, type GuideCopy } from '../content/nearby';
-import { googleMapsCheckedOn, googleMapsRatings, places, visitorFacts, type Place } from '../data/nearby';
+import { googleMapTargets, googleMapsCheckedOn, googleMapsRatings, places, visitorFacts, type Place } from '../data/nearby';
 import { attraction } from '../data/site';
 import { locales, localizedPath, type Locale } from '../i18n';
 
@@ -27,9 +27,12 @@ const facts = visitorFacts[record.slug];
 const location = zone === 'chuy' ? 'Chüy Region, Kyrgyzstan' : 'Bishkek, Kyrgyzstan';
 const target = [name, facts?.address?.[locale], location].filter(Boolean).join(', ');
 const googleRating = googleMapsRatings[record.slug];
-const map = googleRating
-  ? 'https://www.google.com/maps?cid=' + googleRating.cid
-  : 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(target);
+const mapTarget = googleMapTargets[record.slug];
+const mapQuery = mapTarget?.point ?? target;
+const cid = googleRating?.cid ?? mapTarget?.cid;
+const map = cid
+  ? 'https://www.google.com/maps?cid=' + cid
+  : 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(mapQuery);
 const numbers = new Intl.NumberFormat(locale);
 const scores = new Intl.NumberFormat(locale, { minimumFractionDigits: 1, maximumFractionDigits: 1 });
 const ratings = [
@@ -37,7 +40,7 @@ const ratings = [
   ...(facts?.rating ? [{ ...facts.rating, provider: 'Yandex Maps' }] : []),
 ];
 const directions = 'https://www.google.com/maps/dir/?api=1&origin=' +
-  encodeURIComponent(`${attraction.geo.latitude},${attraction.geo.longitude}`) + '&destination=' + encodeURIComponent(target);
+  encodeURIComponent(`${attraction.geo.latitude},${attraction.geo.longitude}`) + '&destination=' + encodeURIComponent(mapQuery);
 const nearby = localizedPath(locale, content[locale].articles.nearby.slug);
 const duration = record.minutes + ' ' + copy.minutes;
 const site = Astro.site?.origin ?? 'https://alatoosquare.com';
