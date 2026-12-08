@@ -11,13 +11,13 @@ export const googleMapsRatings: Readonly<Partial<Record<string, {
   cid: string;
 }>>> = googleRatings;
 
-// Use the lower-gorge approaches as navigation points for the two canyon guides.
-export const googleMapTargets: Readonly<Partial<Record<string, { point: string; cid?: string }>>> = {
+// Use practical arrival points for the gorge and valley guides.
+export const googleMapTargets: Readonly<Partial<Record<string, { point: string; placeId?: string }>>> = {
   'erkindik-boulevard': { point: '42.8814186,74.6070033' },
-  'old-square': { point: '42.87917,74.60444', cid: '221054447521526375' },
+  'old-square': { point: '42.87917,74.60444', placeId: 'ChIJ7XD8gsi3njgRZ3KKTNlXEQM' },
   'issyk-ata-gorge': { point: '42.6010768,74.9089824' },
   'kegeti-gorge': { point: '42.564523,75.119103' },
-  'chon-kemin-valley': { point: '42.744176,76.127787', cid: '1483362862193053678' },
+  'chon-kemin-valley': { point: '42.735348,76.079077' },
 };
 
 export const visitorFacts: Record<string, {

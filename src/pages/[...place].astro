@@ -29,10 +29,11 @@ const target = [name, facts?.address?.[locale], location].filter(Boolean).join('
 const googleRating = googleMapsRatings[record.slug];
 const mapTarget = googleMapTargets[record.slug];
 const mapQuery = mapTarget?.point ?? target;
-const cid = googleRating?.cid ?? mapTarget?.cid;
-const map = cid
-  ? 'https://www.google.com/maps?cid=' + cid
-  : 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(mapQuery);
+const mapSearch = new URLSearchParams({ api: '1', query: mapQuery });
+if (mapTarget?.placeId) mapSearch.set('query_place_id', mapTarget.placeId);
+const map = googleRating
+  ? 'https://www.google.com/maps?cid=' + googleRating.cid
+  : 'https://www.google.com/maps/search/?' + mapSearch.toString();
 const numbers = new Intl.NumberFormat(locale);
 const scores = new Intl.NumberFormat(locale, { minimumFractionDigits: 1, maximumFractionDigits: 1 });
 const ratings = [
