@@ -36,7 +36,7 @@ export const en: LocaleContent = {
     "hero": {
       "eyebrow": "Central square of Bishkek · Historical Landmark",
       "title": "Ala-Too Square",
-      "subtitle": "Ала-Тоо аянты · Bishkek, Kyrgyzstan · Ala-Too Square Bishkek",
+      "subtitle": "Bishkek, Kyrgyzstan",
       "lead": "Start with the square, then decide whether to add the National Historical Museum or another central Bishkek stop. Use the reviewed map point and check arrangements for the particular place you want to enter.",
       "ctaMap": "Open in Google Maps ↗",
       "ctaHistory": "History and meaning",

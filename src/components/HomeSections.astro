@@ -3,7 +3,7 @@ import { places } from '../data/nearby';
 import { placeGuideLabels } from '../content/place-guide';
 import { attraction, imageSources, sources, contentUpdated } from '../data/site';
 import { content } from '../content';
-import { localizedPath, type Locale } from '../i18n';
+import { interfaceLabels, localizedPath, type Locale } from '../i18n';
 
 interface Props {
   locale: Locale;
@@ -11,6 +11,7 @@ interface Props {
 
 const { locale } = Astro.props;
 const c = content[locale].home;
+const ui = interfaceLabels[locale];
 const guardHref = localizedPath(locale, content[locale].articles.guard.slug);
 const transportHref = localizedPath(locale, content[locale].articles.transport.slug);
 const featuredSlugs = ['state-history-museum', 'oak-park', 'fine-arts-museum', 'opera-ballet-theatre', 'victory-square', 'osh-bazaar'];
@@ -18,13 +19,13 @@ const featuredPlaces = featuredSlugs.map((slug) => places.find((place) => place.
 const nearbyGuide = placeGuideLabels[locale];
 const nearbyHref = localizedPath(locale, content[locale].articles.nearby.slug);
 const ratingLine = `${attraction.rating.value} / 5`;
-const ratingCountLine = `${attraction.rating.count.toLocaleString('en-US')}`;
+const ratingCountLine = `${attraction.rating.count.toLocaleString(locale)}`;
 ---
 
 <section id="top" class="hero-mask relative min-h-[92vh] overflow-hidden bg-[#332820] text-white">
   <img
     src={imageSources[0].src}
-    alt={imageSources[0].alt}
+    alt={imageSources[0].alt[locale]}
     width="1280"
     height="960"
     fetchpriority="high"
@@ -54,7 +55,7 @@ const ratingCountLine = `${attraction.rating.count.toLocaleString('en-US')}`;
             <dt>{f.label}</dt><dd class="text-right font-bold text-white">{f.value}</dd>
           ))}
         </dl>
-        <p class="mt-4 text-xs text-white/55">Google Maps · {ratingLine} · {ratingCountLine} · 2026-10-26</p>
+        <p class="mt-4 text-xs text-white/55">{ui.mapProvider} · {ratingLine} · {ratingCountLine} · 2026-10-26</p>
         <p class="mt-4 text-xs text-white/70">{imageSources[0].credit} · <a class="underline" href={imageSources[0].sourceUrl}>Commons</a> · <a class="underline" href={imageSources[0].licenseUrl}>{imageSources[0].license}</a></p>
       </aside>
     </div>
@@ -64,7 +65,7 @@ const ratingCountLine = `${attraction.rating.count.toLocaleString('en-US')}`;
 
 <section id="about" class="grid-paper px-5 py-20 md:px-10 md:py-28">
   <div class="mx-auto max-w-[1360px]">
-    <nav aria-label="Breadcrumb" class="mb-10 flex flex-wrap items-center gap-2 text-sm font-bold text-black/55">
+    <nav aria-label={ui.breadcrumb} class="mb-10 flex flex-wrap items-center gap-2 text-sm font-bold text-black/55">
       <span class="text-black/70">{c.breadcrumb.home}</span>
       <span aria-hidden="true">›</span>
       <span class="text-black/40">{c.breadcrumb.city}</span>
@@ -190,12 +191,12 @@ const ratingCountLine = `${attraction.rating.count.toLocaleString('en-US')}`;
     </div>
     <div class="grid gap-5 lg:grid-cols-[1.35fr_.65fr]">
       <figure class="relative min-h-[520px] overflow-hidden rounded-[2rem] bg-black">
-        <img src={imageSources[1].src} alt={imageSources[1].alt} loading="lazy" width="1280" height="960" class="absolute inset-0 h-full w-full object-cover" />
+        <img src={imageSources[1].src} alt={imageSources[1].alt[locale]} loading="lazy" width="1280" height="960" class="absolute inset-0 h-full w-full object-cover" />
         <figcaption class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/80 to-transparent p-7 pt-20 text-sm text-white">{imageSources[1].credit} · <a class="underline" href={imageSources[1].sourceUrl}>Commons</a> · <a class="underline" href={imageSources[1].licenseUrl}>{imageSources[1].license}</a></figcaption>
       </figure>
       <div class="grid gap-5">
         <figure class="relative min-h-[300px] overflow-hidden rounded-[2rem] bg-black">
-          <img src={imageSources[2].src} alt={imageSources[2].alt} loading="lazy" width="1280" height="943" class="absolute inset-0 h-full w-full object-cover" />
+          <img src={imageSources[2].src} alt={imageSources[2].alt[locale]} loading="lazy" width="1280" height="943" class="absolute inset-0 h-full w-full object-cover" />
           <figcaption class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/80 to-transparent p-6 pt-16 text-sm text-white">{imageSources[2].credit} · <a class="underline" href={imageSources[2].sourceUrl}>Commons</a> · <a class="underline" href={imageSources[2].licenseUrl}>{imageSources[2].license}</a></figcaption>
         </figure>
         <div class="card-stone rounded-[2rem] p-7">
@@ -371,7 +372,7 @@ const ratingCountLine = `${attraction.rating.count.toLocaleString('en-US')}`;
     <ul class="grid gap-4 md:grid-cols-2">
       {sources.map((s) => (
         <li class="card-stone flex items-start justify-between gap-4 rounded-2xl p-6">
-          <span class="text-sm font-bold leading-relaxed text-black/70">{s.label}</span>
+          <span class="text-sm font-bold leading-relaxed text-black/70">{s.label[locale]}</span>
           <a
             href={s.url}
             target="_blank"

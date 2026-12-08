@@ -8,7 +8,7 @@ import { googleMapTargets, googleMapsCheckedOn, googleMapsRatings, places, visit
 import { entryLabel, entrySourceLabel, placeArrival } from '../content/arrival-details';
 import { localArea, placeAddresses, stayByPlace, stayByZone, transitByPlace, visitByKind, visitByPlace, visitLabels } from '../content/visit-details';
 import { attraction } from '../data/site';
-import { locales, localizedPath, type Locale } from '../i18n';
+import { interfaceLabels, locales, localizedPath, type Locale } from '../i18n';
 
 export const prerender = true;
 
@@ -53,7 +53,7 @@ const map = googleRating
 const numbers = new Intl.NumberFormat(locale);
 const scores = new Intl.NumberFormat(locale, { minimumFractionDigits: 1, maximumFractionDigits: 1 });
 const ratings = [
-  ...(googleRating ? [{ ...googleRating, provider: 'Google Maps', source: map, date: googleMapsCheckedOn }] : []),
+  ...(googleRating ? [{ ...googleRating, provider: interfaceLabels[locale].mapProvider, source: map, date: googleMapsCheckedOn }] : []),
   ...(facts?.rating ? [{ ...facts.rating, provider: 'Yandex Maps' }] : []),
 ];
 const directions = 'https://www.google.com/maps/dir/?api=1&origin=' +
@@ -103,7 +103,7 @@ const article = {
 ---
 <ArticleLayout {locale} {article} {place} heroImage={record.image} heroAlt={name} updated="2026-12-08">
   <div slot="hero-extra" class="mt-6 flex flex-wrap items-center gap-x-5 gap-y-3 font-bold">
-    {googleRating && <a class="text-[#e6b95f] underline underline-offset-4" href="#visitor-reviews">Google Maps · {scores.format(googleRating.value)}/5 ({numbers.format(googleRating.count)})</a>}
+    {googleRating && <a class="text-[#e6b95f] underline underline-offset-4" href="#visitor-reviews">{interfaceLabels[locale].mapProvider} · {scores.format(googleRating.value)}/5 ({numbers.format(googleRating.count)})</a>}
     <a class="text-[#e6b95f] underline underline-offset-4" href="#opening-hours">{visit.shortHours?.[locale] ?? visitWords.access}</a>
     <a class="text-[#e6b95f] underline underline-offset-4" href={map}>{content[locale].home.labels.openMap}</a>
   </div>

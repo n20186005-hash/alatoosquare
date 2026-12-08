@@ -1,4 +1,4 @@
-import { attraction, attractionNames, contentUpdated, imageSources, sources, SITE_NAME } from '../data/site';
+import { attraction, attractionNames, attractionStreet, contentUpdated, imageSources, sources, SITE_NAME } from '../data/site';
 import { localizedPath, localeMeta, type Locale } from '../i18n';
 import { content, type ArticleContent, type FaqItem } from '../content';
 
@@ -29,9 +29,9 @@ export function attractionSchema(locale: Locale, site: string, path = '/'): Reco
     image: imageSources.map((img) => absUrl(site, img.src)),
     address: {
       '@type': 'PostalAddress',
-      streetAddress: attraction.address.streetAddressEn,
-      addressLocality: attraction.address.addressLocalityEn,
-      addressRegion: attraction.address.addressRegion,
+      streetAddress: attractionStreet[locale],
+      addressLocality: c.breadcrumb.city,
+      addressRegion: c.breadcrumb.city,
       addressCountry: attraction.address.addressCountry,
     },
     geo: {
@@ -42,10 +42,10 @@ export function attractionSchema(locale: Locale, site: string, path = '/'): Reco
     hasMap: attraction.mapsUrl,
     containedInPlace: {
       '@type': 'City',
-      name: attraction.address.addressLocalityEn,
+      name: c.breadcrumb.city,
     },
     sameAs: [attraction.mapsUrl],
-    subjectOf: sources.filter(s => s.url !== attraction.mapsUrl).map(s => ({ '@type': 'WebPage', url: s.url, name: s.label })),
+    subjectOf: sources.filter(s => s.url !== attraction.mapsUrl).map(s => ({ '@type': 'WebPage', url: s.url, name: s.label[locale] })),
   };
 }
 

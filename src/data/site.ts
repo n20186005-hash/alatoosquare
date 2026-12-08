@@ -52,17 +52,35 @@ export const attraction = {
 
 export const contentUpdated = '2026-10-26';
 
+export const attractionStreet: Record<Locale, string> = {
+  ky: attraction.address.streetAddress,
+  ru: 'ул. Раззакова, 51',
+  en: attraction.address.streetAddressEn,
+};
+
 export const sources = [
-  {label: 'Мэрия Бишкека · 2024 reconstruction', url: 'https://www.bishkek.gov.kg/ru/post/30036'},
-  {label: 'Мэрия Бишкека · Эркиндик', url: 'https://www.bishkek.gov.kg/ru/post/22593'},
-  {label: 'National Historical Museum · separate visitor information', url: 'https://historymuseum.kg/'},
-  {label: 'Google Maps · Ala-Too Square · checked 2026-10-26', url: attraction.mapsUrl},
+  {
+    label: { ky: 'Бишкек мэриясы · 2024-жылкы реконструкция', ru: 'Мэрия Бишкека · реконструкция 2024 года', en: 'Bishkek City Hall · 2024 reconstruction' },
+    url: 'https://www.bishkek.gov.kg/ru/post/30036',
+  },
+  {
+    label: { ky: 'Бишкек мэриясы · Эркиндик бульвары', ru: 'Мэрия Бишкека · бульвар Эркиндик', en: 'Bishkek City Hall · Erkindik Boulevard' },
+    url: 'https://www.bishkek.gov.kg/ru/post/22593',
+  },
+  {
+    label: { ky: 'Улуттук тарых музейи · келүүчүлөр үчүн маалымат', ru: 'Национальный исторический музей · информация для посетителей', en: 'National Historical Museum · visitor information' },
+    url: 'https://historymuseum.kg/',
+  },
+  {
+    label: { ky: 'Google Карталар · Ала-Тоо аянты · 2026-10-26да текшерилген', ru: 'Google Карты · площадь Ала-Тоо · проверено 26.10.2026', en: 'Google Maps · Ala-Too Square · checked 2026-10-26' },
+    url: attraction.mapsUrl,
+  },
 ] as const;
 
 export const imageSources = [
   {
     src: '/images/ala-too-square-hero.jpg',
-    alt: 'Тарыхый сүрөт / Historical photograph — Ала-Тоо аянты (Ala-Too Square) — Бишкек, Кыргызстан: фонтандар, мамлекеттик желеги жана Манас эстелиги',
+    alt: { ky: 'Ала-Тоо аянтынын тарыхый сүрөтү: фонтандар, мамлекеттик желек жана Манас эстелиги', ru: 'Историческая фотография площади Ала-Тоо: фонтаны, государственный флаг и памятник Манасу', en: 'Historic photograph of Ala-Too Square with its fountains, national flag and Manas monument' },
     credit: 'Emil.akhmatbekov · 2021-08-25 · Wikimedia Commons',
     license: 'CC BY-SA 4.0',
     licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/',
@@ -70,7 +88,7 @@ export const imageSources = [
   },
   {
     src: '/images/ala-too-square-wide.jpg',
-    alt: 'Тарыхый сүрөт / Historical photograph — Бишкектеги Ала-Тоо аянтынын кең көрүнүшү (Ala-Too Square wide view)',
+    alt: { ky: 'Бишкектеги Ала-Тоо аянтынын кең көрүнүшү, тарыхый сүрөт', ru: 'Историческая панорама площади Ала-Тоо в Бишкеке', en: 'Historic wide view of Ala-Too Square in Bishkek' },
     credit: 'Radosław Botev / Fundacja Nomos · 2017-08-13 · Wikimedia Commons',
     license: 'CC BY 3.0 PL',
     licenseUrl: 'https://creativecommons.org/licenses/by/3.0/pl/deed.en',
@@ -78,7 +96,7 @@ export const imageSources = [
   },
   {
     src: '/images/state-history-museum.jpg',
-    alt: 'Тарыхый сүрөт / Historical photograph — Ала-Тоо аянтындагы Кыргыз мамлекеттик тарых музейи (State History Museum)',
+    alt: { ky: 'Ала-Тоо аянтындагы Кыргыз мамлекеттик тарых музейинин тарыхый сүрөтү', ru: 'Историческая фотография Государственного исторического музея Кыргызстана на площади Ала-Тоо', en: 'Historic photograph of Kyrgyzstan’s State History Museum on Ala-Too Square' },
     credit: 'Vilya Shoni · 2015-09-04 · Wikimedia Commons',
     license: 'CC BY 4.0',
     licenseUrl: 'https://creativecommons.org/licenses/by/4.0/',

@@ -12,6 +12,12 @@ export const localeMeta: Record<
   en: { htmlLang: 'en', ogLocale: 'en_US', hreflang: 'en', label: 'English', short: 'EN', prefix: '/en' },
 };
 
+export const interfaceLabels = {
+  ky: { languages: 'Тилдер', breadcrumb: 'Барактын жолу', navigation: 'Негизги меню', photoCredits: 'Сүрөттөрдүн авторлору', mapProvider: 'Google Карталар' },
+  ru: { languages: 'Языки', breadcrumb: 'Навигационная цепочка', navigation: 'Основное меню', photoCredits: 'Авторы фотографий', mapProvider: 'Google Карты' },
+  en: { languages: 'Languages', breadcrumb: 'Breadcrumb', navigation: 'Main navigation', photoCredits: 'Photo credits', mapProvider: 'Google Maps' },
+} satisfies Record<Locale, Record<string, string>>;
+
 const routeGroups: Record<Locale, string>[] = [
   { ky: '', ru: '', en: '' },
   { ky: 'karuul-almashuu', ru: 'smena-karaula', en: 'guard-changing-ceremony' },

@@ -1,9 +1,9 @@
 ---
 import '../styles/global.css';
-import { attraction, contentUpdated, imageSources } from '../data/site';
+import { attraction, attractionStreet, contentUpdated, imageSources } from '../data/site';
 import { content } from '../content';
 import disclosures from '../data/disclosures.json';
-import { localeMeta, locales, localizedPath, hreflangAlternates, type Locale } from '../i18n';
+import { interfaceLabels, localeMeta, locales, localizedPath, hreflangAlternates, type Locale } from '../i18n';
 
 interface Props {
   locale: Locale;
@@ -30,13 +30,15 @@ const ogImageAbs = new URL(ogImagePath, siteUrl).toString();
 const navItems = c.nav.map((item) => ({ href: `${homeHref}${item.href}`, label: item.label }));
 const langLinks = locales.map((l) => ({
   href: `${siteUrl}${localizedPath(l, path)}`,
+  locale: l,
   short: localeMeta[l].short,
   label: localeMeta[l].label,
   current: l === locale,
 }));
 const otherOgLocales = locales.filter((l) => l !== locale).map((l) => localeMeta[l].ogLocale);
 const updatedLine = `${c.labels.updated} ${contentUpdated}`;
-const brandLine = `${attraction.alternateName} · ${attraction.address.streetAddressEn}, ${attraction.address.addressLocalityEn}, ${attraction.countryEn}`;
+const ui = interfaceLabels[locale];
+const brandLine = `${c.breadcrumb.home} · ${attractionStreet[locale]}, ${c.breadcrumb.city}, ${c.breadcrumb.country}`;
 ---
 
 <!doctype html>
@@ -58,13 +60,13 @@ const brandLine = `${attraction.alternateName} · ${attraction.address.streetAdd
     <meta property="og:description" content={description} />
     <meta property="og:url" content={selfUrl} />
     <meta property="og:image" content={ogImageAbs} />
-    <meta property="og:image:alt" content={heroAlt ?? imageSources[0].alt} />
+    <meta property="og:image:alt" content={heroAlt ?? imageSources[0].alt[locale]} />
     {otherOgLocales.map((l) => <meta property="og:locale:alternate" content={l} />)}
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content={title} />
     <meta name="twitter:description" content={description} />
     <meta name="twitter:image" content={ogImageAbs} />
-    <meta name="twitter:image:alt" content={heroAlt ?? imageSources[0].alt} />
+    <meta name="twitter:image:alt" content={heroAlt ?? imageSources[0].alt[locale]} />
 
     <link rel="icon" type="image/svg+xml" href="/icons/favicon.svg" />
     <link rel="icon" type="image/png" sizes="32x32" href="/icons/favicon-32.png" />
@@ -108,13 +110,16 @@ const brandLine = `${attraction.alternateName} · ${attraction.address.streetAdd
           <span class="text-sm tracking-[.16em] uppercase">{c.breadcrumb.home} · {c.breadcrumb.city}</span>
         </a>
         <div class="flex items-center gap-6">
-          <nav aria-label={c.nav.length > 0 ? c.breadcrumb.home : c.breadcrumb.home} class="hidden gap-6 text-sm font-semibold md:flex">
+          <nav aria-label={ui.navigation} class="hidden gap-6 text-sm font-semibold md:flex">
             {navItems.map((item) => <a href={item.href} class="hover:opacity-70">{item.label}</a>)}
           </nav>
-          <nav aria-label="Languages" class="flex items-center gap-2 text-xs font-bold">
+          <nav aria-label={ui.languages} class="flex items-center gap-2 text-xs font-bold">
             {langLinks.map((l) => (
               <a
                 href={l.href}
+                lang={l.locale}
+                hreflang={l.locale}
+                aria-label={l.label}
                 aria-current={l.current ? 'page' : undefined}
                 class={l.current
                   ? 'rounded-full bg-[#e6b95f] px-3 py-1 text-[#201b17]'
@@ -155,7 +160,7 @@ const brandLine = `${attraction.alternateName} · ${attraction.address.streetAdd
             <p class="mt-3 text-white/30">{updatedLine}</p>
           </div>
           <p class="md:text-right">
-            {c.footer.credits} <a href="/IMAGE_CREDITS.txt" class="underline">IMAGE_CREDITS.txt</a>.
+            {c.footer.credits} <a href="/IMAGE_CREDITS.txt" class="underline">{ui.photoCredits}</a>.
           </p>
         </div>
       </div>

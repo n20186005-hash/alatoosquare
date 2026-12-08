@@ -6,7 +6,7 @@ import BaseLayout from './BaseLayout.astro';
 import { content } from '../content';
 import { attraction, contentUpdated } from '../data/site';
 import type { ArticleContent, ArticleKey } from '../content';
-import { localizedPath, type Locale } from '../i18n';
+import { interfaceLabels, localizedPath, type Locale } from '../i18n';
 import { articleSchema, breadcrumbSchema, faqSchema, pageUrl } from '../lib/schema';
 
 interface Props {
@@ -51,7 +51,7 @@ if (article.faq && article.faq.length > 0) {
   <article>
     <section class="bg-[#201b17] px-5 py-16 text-white md:px-10 md:py-24">
       <div class="mx-auto max-w-[1100px]">
-        <nav aria-label="Breadcrumb" class="mb-6 flex flex-wrap items-center gap-2 text-xs font-bold text-white/55">
+        <nav aria-label={interfaceLabels[locale].breadcrumb} class="mb-6 flex flex-wrap items-center gap-2 text-xs font-bold text-white/55">
           <a href={homeHref} class="hover:text-white">{c.breadcrumb.home}</a>
           <span aria-hidden="true">›</span>
           {place && <><a href={localizedPath(locale, nearbyArticle.slug)} class="hover:text-white">{nearbyArticle.h1}</a><span aria-hidden="true">›</span></>}
