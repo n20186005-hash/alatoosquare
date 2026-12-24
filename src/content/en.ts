@@ -287,7 +287,7 @@ export const en: LocaleContent = {
       "eyebrow": "Sources · Sources",
       "title": "Official and reliable sources",
       "note": "Sources and visit planning checked 26 October 2026. Operational information can change; confirm directly before travelling.",
-      "disclaimer": "Independent, unofficial, nonprofit educational travel guide. Not the city administration, museum, ceremony organiser or a booking service."
+      "disclaimer": "Independent, unofficial, educational travel guide. Not the city administration, museum, ceremony organiser or a booking service."
     },
     "footer": {
       "tagline": "Start understanding central Bishkek at Ala-Too Square: history, scale and everyday city life in one place.",
