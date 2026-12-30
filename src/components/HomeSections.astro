@@ -1,4 +1,5 @@
 ---
+import mapGuide from '../content/bishkek-map.json';
 import { places } from '../data/nearby';
 import { placeGuideLabels } from '../content/place-guide';
 import { attraction, imageSources, sources, contentUpdated } from '../data/site';
@@ -313,6 +314,7 @@ const ratingCountLine = `${attraction.rating.count.toLocaleString(locale)}`;
         ))}
       </ul>
       <a href={nearbyHref + '#places'} class="mt-5 inline-block font-bold text-[var(--red)] underline underline-offset-4">{nearbyGuide.directory}</a>
+      <a href={localizedPath(locale, 'routes/bishkek-travel-map')} class="mt-2 flex min-h-12 items-center font-bold text-[var(--red)] underline underline-offset-4">{mapGuide[locale].heading}</a>
     </div>
   </div>
 </section>

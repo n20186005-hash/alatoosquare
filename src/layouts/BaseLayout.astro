@@ -13,10 +13,11 @@ interface Props {
   schema: Record<string, unknown>[];
   heroImage?: string;
   heroAlt?: string;
+  analytics?: boolean;
   variant?: 'hero' | 'solid';
 }
 
-const { locale, path = '/', title, description, schema, heroImage, heroAlt, variant = 'hero' } = Astro.props;
+const { locale, path = '/', title, description, schema, heroImage, heroAlt, analytics = true, variant = 'hero' } = Astro.props;
 
 const siteUrl = (Astro.site ? Astro.site.toString() : 'https://alatoosquare.com').replace(/\/$/, '');
 const selfUrl = `${siteUrl}${localizedPath(locale, path)}`;
@@ -91,6 +92,7 @@ const brandLine = `${c.breadcrumb.home} · ${attractionStreet[locale]}, ${c.brea
       }
     </script>
 
+    {analytics && <Fragment>
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-HXM22WWPKP"></script>
     <script is:inline>
       window.dataLayer = window.dataLayer || [];
@@ -98,6 +100,7 @@ const brandLine = `${c.breadcrumb.home} · ${attractionStreet[locale]}, ${c.brea
       gtag('js', new Date());
       gtag('config', 'G-HXM22WWPKP');
     </script>
+    </Fragment>}
   </head>
   <body>
     <a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:bg-white focus:px-4 focus:py-2">{c.skip}</a>
@@ -159,7 +162,11 @@ const brandLine = `${c.breadcrumb.home} · ${attractionStreet[locale]}, ${c.brea
         <div class="mt-8 grid gap-4 text-xs text-white/45 md:grid-cols-2">
           <div>
             <p>{c.sources.disclaimer}</p>
-            <p class="mt-4 leading-relaxed">{disclosures[locale].privacy} <a class="underline" href="https://policies.google.com/privacy">Google</a> · <a class="underline" href="https://developers.cloudflare.com/web-analytics/data-metrics/data-origin-and-collection/">Cloudflare</a></p>
+            <p class="mt-4 leading-relaxed">{analytics ? disclosures[locale].privacy : ({
+              en: 'This guide omits Google Analytics. Other pages may load it without a preference control. Your browser may cache site pages offline until site data is cleared. Hosting may add Cloudflare analytics independently. External links open third-party services.',
+              ru: 'На этой странице нет кода Google Analytics. На других страницах он может загружаться без переключателя. Браузер может хранить страницы офлайн до очистки данных сайта. Хостинг может добавлять аналитику Cloudflare. Внешние ссылки ведут к сторонним сервисам.',
+              ky: 'Бул баракта Google Analytics коду жок. Башка барактарда ал тандоо баскычысыз жүктөлүшү мүмкүн. Сайттын дайындары тазаланганга чейин браузер барактарды офлайн сакташы мүмкүн. Хостинг Cloudflare аналитикасын кошушу мүмкүн. Тышкы шилтемелер башка кызматтарга алып барат.',
+            })[locale]} <a class="underline" href="https://policies.google.com/privacy">Google</a> · <a class="underline" href="https://developers.cloudflare.com/web-analytics/data-metrics/data-origin-and-collection/">Cloudflare</a></p>
             <p class="mt-3 text-white/30">{updatedLine}</p>
           </div>
           <p class="md:text-right">

@@ -1,5 +1,5 @@
 const origin = 'https://alatoosquare.com';
-const routes = new Set(['/', '/karuul-almashuu/', '/kantip-jetuu/', '/jakynky-jerler/', '/ru/', '/ru/smena-karaula/', '/ru/kak-dobratsya/', '/ru/chto-ryadom/', '/en/', '/en/guard-changing-ceremony/', '/en/how-to-get-there/', '/en/nearby-attractions/', '/routes/bishkek-half-day-walk/', '/ru/routes/bishkek-half-day-walk/', '/en/routes/bishkek-half-day-walk/']);
+const routes = new Set(['/routes/bishkek-travel-map/', '/ru/routes/bishkek-travel-map/', '/en/routes/bishkek-travel-map/', '/', '/karuul-almashuu/', '/kantip-jetuu/', '/jakynky-jerler/', '/ru/', '/ru/smena-karaula/', '/ru/kak-dobratsya/', '/ru/chto-ryadom/', '/en/', '/en/guard-changing-ceremony/', '/en/how-to-get-there/', '/en/nearby-attractions/', '/routes/bishkek-half-day-walk/', '/ru/routes/bishkek-half-day-walk/', '/en/routes/bishkek-half-day-walk/']);
 export default {
   async fetch(request, env) {
     const u = new URL(request.url);

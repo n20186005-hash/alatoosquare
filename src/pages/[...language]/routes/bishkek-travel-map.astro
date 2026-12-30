@@ -1,0 +1,129 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import { places } from '../../../data/nearby';
+import { attractionNames } from '../../../data/site';
+import { walkCopy, walkPath } from '../../../content/half-day-walk';
+import guides from '../../../content/bishkek-map.json';
+import { defaultLocale, localeMeta, locales, localizedPath, type Locale } from '../../../i18n';
+
+export function getStaticPaths() {
+  return locales.map((locale) => ({
+    params: { language: localeMeta[locale].prefix.slice(1) || undefined },
+    props: { locale },
+  }));
+}
+
+const { locale = defaultLocale } = Astro.props as { locale: Locale };
+const copy = guides[locale];
+const path = 'routes/bishkek-travel-map';
+const url = new URL(localizedPath(locale, path), Astro.site ?? 'https://alatoosquare.com').href;
+const hour = { en:'h', ru:'ч', ky:'саат' }[locale];
+const minute = { en:'min', ru:'мин', ky:'мүнөт' }[locale];
+const tourUrl = 'https://www.viator.com/tours/Bishkek/A-stunning-one-day-Bishkek-city-tour/d50202-185368P1?pid=P00339361&mcid=42383&medium=link&campaign=alatoosquare-com';
+const lines = [
+  { color:'#922820', hours:'2½–3½', points:[[26,86],[193,88],[259,71]], stops:['national-philharmonic','oak-park','fine-arts-museum'], stay:['15–20','20–30','60–90'] },
+  { color:'#176247', hours:'4–5', points:[[155,23],[89,63],[235,137]], stops:['karagach-grove','erkindik-boulevard','bishkek-botanical-garden'], stay:['35–45','25–35','60–90'] },
+  { color:'#195c85', hours:'6–9', points:[[195,68],[212,23],[39,136]], stops:['ala-too-square','old-square','ala-archa-national-park'], stay:['15–20','10–15','75–105'] },
+  { color:'#704083', hours:'2–3½', points:[[28,29],[145,81],[263,128]], stops:['panfilov-park','state-history-museum','ala-too-cinema'], stay:['30–45','45–60','10–15'] },
+  { color:'#884607', hours:'9–12', points:[[29,42],[132,104],[266,117]], stops:['victory-square','burana-tower','chon-kemin-valley'], stay:['10–15','45–60','120–150'] },
+];
+const routes = lines.map((line,i) => ({
+  ...line, title:copy.themes[i], advice:copy.advice[i],
+  entries:line.stops.map((slug,j) => {
+    const home = slug === 'ala-too-square';
+    const name = home ? attractionNames[locale] : places.find(p => p.slug === slug)?.name[locale];
+    if (!name) throw new Error('Missing stop ' + slug);
+    return { name, href:localizedPath(locale,home ? '/' : 'places/'+slug), stay:line.stay[j], note:copy.notes[i*3+j] };
+  }),
+}));
+const schema = [
+  { '@context':'https://schema.org','@type':'Article',headline:copy.heading,description:copy.description,url,inLanguage:locale },
+  { '@context':'https://schema.org','@type':'FAQPage',mainEntity:copy.faq.map(item => ({
+    '@type':'Question',name:item.question,acceptedAnswer:{'@type':'Answer',text:item.answer}
+  })) },
+];
+---
+<BaseLayout {locale} {path} title={copy.title} description={copy.description} {schema} variant="solid" analytics={false}>
+  <article class="atlas mx-auto max-w-6xl px-5 py-12 md:px-10">
+    <a href={localizedPath(locale)}>{attractionNames[locale]}</a>
+    <h1 class="display mt-5 max-w-4xl text-4xl font-bold md:text-7xl">{copy.heading}</h1>
+    <p class="mt-6 max-w-3xl text-xl">{copy.intro}</p>
+    <nav class="mt-6 grid gap-2 md:grid-cols-5" aria-label={copy.heading}>
+      {routes.map((r,i) => <a class="jump" style={{backgroundColor:r.color}} href={'#route-'+(i+1)}>{i+1} · {r.title}</a>)}
+    </nav>
+    <p class="mt-4">{copy.caption}</p>
+    {routes.map((r,i) => (
+      <section class="section-rule mt-10 pt-8" id={'route-'+(i+1)} style={'--tone:'+r.color}>
+        <h2 class="display text-3xl font-bold md:text-5xl">{i+1} · {r.title}</h2>
+        <p class="mt-4 max-w-3xl"><strong>{r.hours} {hour}</strong> · {r.advice}</p>
+        <div class="mt-6 grid items-start gap-6 md:grid-cols-[2fr_3fr]">
+          <figure class="card-stone overflow-hidden rounded-3xl">
+            <svg class="grid-paper h-auto w-full" viewBox="0 0 310 164" width="310" height="164" role="img" aria-labelledby={'sketch-'+i}>
+              <title id={'sketch-'+i}>{r.title} · {r.entries.map(s=>s.name).join(' → ')}</title>
+              <path d="M0 151L48 109L70 129L106 96L150 136L176 117L220 143L260 108L310 145V164H0Z" fill="#c59545" opacity=".2"/>
+              <path d="M278 36L286 12L294 36L286 30Z" fill="#171410"/>
+              <text x="286" y="51" font-size="14" text-anchor="middle">{({ky:'Т',ru:'С',en:'N'})[locale]}</text>
+              {i===2 && <path d="M0 113Q52 96 81 132T190 160" stroke="#6aaec9" stroke-width="7" fill="none"/>}
+              <polyline points={r.points.map(p=>p.join(',')).join(' ')} stroke={r.color} stroke-dasharray="7 7" stroke-linecap="round" stroke-width="4" fill="none"/>
+              {r.points.map(([x,y],j) => (
+                <g transform={'translate('+x+' '+y+')'}>
+                  <circle r="17" fill={r.color} stroke="white" stroke-width="2"/>
+                  <text y="6" text-anchor="middle" font-weight="bold" font-size="18" fill="white">{j+1}</text>
+                </g>
+              ))}
+            </svg>
+            <figcaption class="p-5">{r.entries.map((s,j)=><div><strong>{j+1}</strong> · {s.name}</div>)}</figcaption>
+          </figure>
+          <ol class="space-y-6">
+            {r.entries.map((s,j) => (
+              <li>
+                <h3 class="text-xl font-bold">{j+1} · <a href={s.href}>{s.name}</a></h3>
+                <p class="mt-2"><strong>{s.stay} {minute}</strong> · {s.note}</p>
+              </li>
+            ))}
+          </ol>
+        </div>
+        {i===0 && (
+          <aside class="red-panel mt-8 rounded-3xl p-5 md:p-8">
+            <p>{copy.tour}</p>
+            <p class="my-4 text-sm">{copy.disclosure}{' '}
+              <a href="https://www.viator.com/support/privacyPolicy" rel="noreferrer">{({
+                en: 'Viator privacy policy',
+                ru: 'Политика конфиденциальности Viator',
+                ky: 'Viator кызматынын купуялык саясаты',
+              })[locale]}</a>
+            </p>
+            <a class="tour" rel="sponsored noopener noreferrer" href={tourUrl}>{copy.button}</a>
+          </aside>
+        )}
+      </section>
+    ))}
+    <section class="section-rule mt-10 space-y-4 pt-8">
+      <h2 class="display text-3xl font-bold">{copy.tipsHeading}</h2>
+      {copy.tips.map(tip=><p>{tip}</p>)}
+      <h3 class="text-xl font-bold">{copy.sources}</h3>
+      <ul class="space-y-3">
+        <li><a href="https://www.artmuseum.kg/">{routes[0].entries[2].name}</a></li>
+        <li><a href="https://historymuseum.kg/">{routes[3].entries[1].name}</a></li>
+        <li><a href="https://kruia.gov.kg/content_list/show/61/ru">{routes[1].entries[2].name}</a></li>
+        <li><a href="https://www.bishkek.gov.kg/ru/post/33553">{copy.fountains}</a> · <a href="https://www.bishkek.gov.kg/ru/post/32036">{copy.bus}</a></li>
+        <li><a href="https://www.gov.uk/foreign-travel-advice/kyrgyzstan/getting-help">{copy.help}</a></li>
+        <li><a href={localizedPath(locale,walkPath)}>{walkCopy[locale].title}</a></li>
+      </ul>
+    </section>
+    <section class="section-rule mt-10 pt-8">
+      <h2 class="display mb-5 text-3xl font-bold">{copy.faqHeading}</h2>
+      {copy.faq.map(item=><details class="section-rule py-4"><summary class="cursor-pointer font-bold">{item.question}</summary><p class="mt-3">{item.answer}</p></details>)}
+    </section>
+  </article>
+</BaseLayout>
+<style>
+  .atlas { overflow-wrap:anywhere }
+  .atlas a { text-decoration:underline; text-underline-offset:.2em }
+  .atlas :is(a,summary):focus-visible { outline:3px solid #121212; outline-offset:3px; box-shadow:0 0 0 7px white }
+  .atlas .jump,.atlas .tour { display:flex; align-items:center; justify-content:center; width:100%; min-height:64px; padding:.75rem; color:white; text-align:center; font-weight:700; border-radius:1rem; text-decoration:none }
+  .atlas .tour { background:#ffda84; color:#26150c; font-size:1.125rem }
+  .atlas :is(.jump,.tour):hover { text-decoration:underline }
+  section { scroll-margin-top:1.5rem }
+  section h2,figcaption strong { color:var(--tone,var(--red-deep)) }
+</style>
